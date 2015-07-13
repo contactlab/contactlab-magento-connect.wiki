@@ -10,10 +10,10 @@ See [Queue options](Queue options) for more details.
 
 ## Available fields
 
-### Interval between send attempts
+### Interval between sending attempts
 Enter the delay before the system tries to send again.
 
-### Number of send attempts
+### Number of sending attempts
 Enter the number of send attempts.
 
 ### Interval between check attempts
