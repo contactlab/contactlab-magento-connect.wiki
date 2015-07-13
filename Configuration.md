@@ -9,7 +9,7 @@ The **CONTACTLAB** entry in the **Magento Configuration** panel provides access 
 
 - [Setup](Setup (plug in))
   - General
-  - File Transfer Configuration
+  - File Transfer configuration
   - SOAP configuration
   - SOAP options
   - Behavior
@@ -23,7 +23,7 @@ The **CONTACTLAB** entry in the **Magento Configuration** panel provides access 
   - Cron configuration example
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
   - Setup
-  - Manage Queue
+  - Manage queue
 - [Transactional emails](Transactional emails)
   - Transactional email configuration
   - Queue parameters
@@ -31,7 +31,7 @@ The **CONTACTLAB** entry in the **Magento Configuration** panel provides access 
   - Templates configuration
   - Generic email campaign
   - XML Delivery parameters
-  - XML Delivery Queue
+  - XML Delivery queue
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
   - Abandoned cart
 - [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
