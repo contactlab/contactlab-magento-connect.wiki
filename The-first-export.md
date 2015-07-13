@@ -11,7 +11,7 @@ Carry out these checks, before starting the export process:
 Do the following:
 
 1. Open the  **ContactLab** > **Setup** page. 
-2. Check the settings in the **File Transfer Configuration** dialog and the **SOAP configuration** dialog
+2. Check the settings in the **File Transfer configuration** dialog and the **SOAP configuration** dialog
 
 See [Setup](Setup (plug in)) for more details.
 
