@@ -1,0 +1,62 @@
+# Recurring Email – Wishlist Remind
+
+The **Recurring Email – Wishlist Remind** page is used to configure reminder email settings for customers who have set up a wish list. You can adjust the default settings as required. The page only contains the **Wishlist remind** dialog.
+
+## Wishlist remind
+
+**Placeholder...** image23.png
+
+**Figure 23: The Wishlist remind dialog on the Recurring Email – Wishlist Remind page**
+
+The **Wishlist remind** dialog allows you to define the parameters that are applied to wish list reminder emails.
+
+## Available fields
+
+### Enable Wishlist remind
+If one or more **Wishlist Remind** templates have been configured, and **Yes** is selected, Wishlist remind emails using ContactLab **XML Delivery** are enabled. See [Template information](Template information) for more details.
+
+### Send Wishlist remind email to not subscribed customers
+If **Yes** is selected, Wishlist remind emails are also sent to customers who do not subscribe to the newsletter. 
+
+### Minimum  minutes value to consider a Wishlist in email sending
+The minimum delay before Wishlist remind emails are sent. 
+
+### Maximum minutes value to consider a Wishlist in email sending
+The maximum delay before Wishlist remind emails are sent.
+
+### Wishlist minimum amount value
+The minimum wishlist monetary value before emails are sent.
+
+### Wishlist maximum amount value
+The maximum wishlist monetary  value before emails are sent.
+
+### Wishlist minimum item number
+The minimum number of products in the wishlist before emails are sent.
+
+### Wishlist maximum item number
+The maximum number of products in the wishlist before emails are sent.
+
+### And / Or conditions value
+Take into account the value ***and*** the number of products, or take into account the value ***or*** the number of products when retrieving email data.
+
+The defined options are used as the default values for all **Wishlist Remind** templates that are created.
+
+***Next page:***  
+[Cron configuration](Cron configuration)
+
+----------
+
+## Related Pages:
+
+- [Managing Recurring emails](Managing Recurring emails)
+- [Setup (plug in)](Setup (plug in))
+- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
+- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
+- [Transactional emails](Transactional emails)
+- [Recurring Email](Recurring Email)
+- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
+
+### Other links:
+- [Quick Start Guide](Quick Start Guide)
+- [User Guide](User Guide)
+- [ContactLab Connect Plug-in for Magento Integration](Home)

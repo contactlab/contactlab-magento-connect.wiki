@@ -1,1 +1,96 @@
-Welcome to the contactlab-magento-connect wiki!
+# ContactLab Connect Plug-in for Magento Integration
+
+***
+
+## Introduction 
+
+This guide describes how to use the **ContactLab Connect** plug-in to integrate Magento with the ContactLab platform. The plug-in enables, for example, subscriber data to be sent to the ContactLab database.  
+
+## Using this guide
+These pages provide three levels of information:
+
+- A **[Quick Start Guide](Quick Start Guide)** 
+  - Includes basic installation and quick start steps only. 
+- A full **[User Guide](User Guide)** 
+  - Provides full installation, configuration, debugging and day-to-day operational details.
+- Reference material 
+  - Further information **[about the plug-in](Plug in overview)** and its use.
+
+Each page has a **Related Pages** section with links to other relevant topics in the guide.
+
+The **Related Pages** section of this page is a **Table of Contents** for all pages in this guide. It can be used to quickly find any information you may need. The sidebar also includes links to all pages.
+
+You can navigate back to this page at any time, by clicking the **ContactLab Connect Plug-in for Magento Integration** link that appears in all  **Related Pages** sections. 
+
+Click the appropriate link to go to the **Quick Start Guide** or the **User Guide**, or use the **Related Pages** links to navigate to individual pages, including **Copyright** information.
+
+***Next page:***  
+[Quick Start Guide](Quick Start Guide)  
+[User Guide](User Guide)
+
+----------
+
+## Related Pages:
+
+**Reference:**
+- [Plug-in overview](Plug in overview)
+- [Plug-in modules](Plug in modules)
+- [Task management](Task management)
+- [DataExporter](DataExporter)
+- [Show plug-in version](Show plugin version)
+- [Plug-in Release Notes](Plug in Release Notes)
+- [Copyright](Copyright)  
+  
+**Installation, configuration and day-to-day use:**
+- [Quick Start Guide](Quick Start Guide)
+- [User Guide](User Guide)
+- [System requirements](System requirements)
+- [Before you start](Before you start)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Setup](Setup (plug in))
+  - [General](General)
+  - [File Transfer Configuration](File Transfer Configuration)
+  - [SOAP configuration](SOAP configuration)
+  - [SOAP options](SOAP options)
+  - [Behavior](Behavior)
+  - [Error notify email](Error notify email)
+  - [Cron configuration example](Cron configuration example (Setup))
+- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
+  - [Setup](Setup (Magento to ContactLab Configuration))
+  - [Custom fields](Custom fields)
+  - [Aggregated fields (Statistics)](Aggregated fields (Statistics))
+  - [Queue parameters](Queue parameters (Magento to ContactLab Configuration))
+  - [Cron configuration example](Cron configuration example (Magento to ContactLab Configuration))
+- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
+  - [Setup](Setup (ContactLab to Magento Configuration))
+  - [Manage queue](Manage Queue)
+- [Transactional emails](Transactional emails)
+  - [Transactional email configuration](Transactional email configuration)
+  - [Queue parameters](Queue parameters (Transactional emails))
+- [Recurring Email](Recurring Email)
+  - [Template configuration](Template configuration)
+  - [Generic email campaign](Generic email campaign)
+  - [XML Delivery parameters](XML Delivery parameters)
+  - [XML Delivery Queue](XML Delivery Queue)
+- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
+- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Cron configuration](Cron configuration)
+- [Queue options](Queue options)
+- [Tasks page - Managing the task queue](Tasks page Managing the task queue)
+  - [Events page](Events page)
+- [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)
+- [Newsletter subscribers export format](Newsletter subscribers export format)
+- [View logs](View logs)
+- [Export operation details](Export operation details)
+- [UK table](UK table)
+- [The first export](The first export)
+- [Synchronize the subscription status in real-time](Synchronize the subscription status in real time)
+- [Managing Recurring emails](Managing Recurring emails)
+  - [Template information](Template information)
+  - [Product templates](Product templates)
+  - [Customer filter options](Customer filter options)
+  - [Cron information](Cron information)
+  - [Template text](Template text)
+  - [Preview](Preview)
+  - [Debug extraction queries](Debug extraction queries)

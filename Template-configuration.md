@@ -1,0 +1,39 @@
+# Template configuration
+
+**Placeholder...** image18.png
+
+**Figure 18: The Template configuration dialog on the Recurring Email page**
+
+The **Template configuration** dialog allows your system administrator to configure ContactLab **XML Delivery** to send campaigns for the selected store using Cron.
+
+## Available fields
+
+### Enable Cron sending for this store
+If **Yes** is selected, ContactLab **XML Delivery** is enabled and Cron is used to send recurring email. If disabled, the Magento default behavior is used.
+
+### Test recipient
+Enter a comma separated list of email addresses for test mails, which will be sent if configured in the **Template information** > **Send to test recipients** field.
+
+***Next page:***  
+[Generic email campaign](Generic email campaign)
+
+----------
+
+## Related Pages:
+
+- [Recurring Email](Recurring Email)
+- [Generic email campaign](Generic email campaign)
+- [XML Delivery parameters](XML Delivery parameters)
+- [XML Delivery queue](XML Delivery Queue)
+- [Setup (plug in)](Setup (plug in))
+- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
+- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
+- [Transactional emails](Transactional emails)
+- [Recurring Email](Recurring Email)
+- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
+- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+
+### Other links:
+- [Quick Start Guide](Quick Start Guide)
+- [User Guide](User Guide)
+- [ContactLab Connect Plug-in for Magento Integration](Home)

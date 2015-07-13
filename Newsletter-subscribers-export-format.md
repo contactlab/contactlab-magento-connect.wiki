@@ -1,0 +1,61 @@
+# Newsletter subscribers export format
+
+## XML document root
+
+**Placeholder...** image26.png
+
+**Figure 26: An XML document root used to export a newsletter subscriber**
+
+The example shows an XML document root used to export a newsletter subscriber. The root tree consists of the main data for an individual customer.
+
+If a newsletter subscriber is not a customer, the relevant XML document root only contains the subscriber email. The other tags are left empty.
+
+## Billing and shipping address data
+
+**Placeholder...** image27.png
+
+**Figure 27: Customer billing and shipping address data**
+
+The example shows the billing and shipping address data for an individual customer, which is added to the XML document root.  
+  
+If the customer has either a billing or shipping address, or both, the data is added. If address data does not exist for the customer, the XML tags are left empty.
+
+## Website specific data
+
+**Placeholder...** image28.png
+
+**Figure 28: Website specific data for a customer**
+
+If a newsletter subscriber has a customer account, Website specific data, such as the store, Website, group and language, are added to the XML document root. If the newsletter subscriber does not have a customer account, the tags are left empty.
+
+## Transactional data
+
+**Placeholder...** image29.png
+
+**Figure 29: Transactional data for a customer**
+
+If customer has transactional data associated with their account, the data is added to the XML document root.
+
+## Optional custom fields
+
+**Placeholder...** image30.png
+
+**Figure 30: Optional custom fields for a customer**
+
+If custom fields are defined and activated, and the newsletter subscriber also has a customer account, the data is added to the XML document root. In this example, three fields have been used. See [Custom fields](Custom fields) for more details. 
+
+***Next page:***  
+[View logs](View logs)
+
+----------
+
+## Related Pages:
+
+- [Cron configuration](Cron configuration)
+- [Custom fields](Custom fields)
+- [View logs](View logs)
+
+### Other links:
+- [Quick Start Guide](Quick Start Guide)
+- [User Guide](User Guide)
+- [ContactLab Connect Plug-in for Magento Integration](Home)

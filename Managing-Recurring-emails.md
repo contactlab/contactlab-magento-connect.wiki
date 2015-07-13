@@ -1,0 +1,47 @@
+# Managing Recurring emails
+
+Once recurring email has been configured, you need to create one or more email templates.
+
+## Template management
+
+**Placeholder...** image36.png
+
+**Figure 36: The Newsletter Templates page** 
+
+The ContactLab plug-in modifies the standard **Newsletter Templates** page to include information about **XML Delivery** activity. As a result, the **XML Delivery Status** column displays all **XML Delivery** tasks related to each email template.
+
+## Newsletter template attributes
+
+To configure a template for **XML Delivery**, the following panels in the **Newsletter Template** page need to be completed:
+
+- [Template information](Template information)  
+  General template details. 
+- [Product templates](Product templates)  
+  Template text and html for product snippets. 
+- [Customer filter options](Customer filter options)  
+  Options that define how customer or subscriber data is filtered and processed. 
+- [Cron information](Cron information)  
+  Options that define the automated sending process.
+
+***Next page:***  
+[Template information](Template information)
+
+----------
+
+## Related Pages:
+
+- [Template text](Template text)
+- [Preview](Preview)
+- [Debug extraction queries](Debug extraction queries)
+- [Setup (plug in)](Setup (plug in))
+- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
+- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
+- [Transactional emails](Transactional emails)
+- [Recurring Email](Recurring Email)
+- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
+- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+  
+### Other links:
+- [Quick Start Guide](Quick Start Guide)
+- [User Guide](User Guide)
+- [ContactLab Connect Plug-in for Magento Integration](Home)
