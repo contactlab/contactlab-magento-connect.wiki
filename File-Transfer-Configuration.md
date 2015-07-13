@@ -17,18 +17,18 @@ Select the connection type:
 #### Local server
 If **Local server** is selected, enter the path to the appropriate local folder where imported and exported newsletter subscriber data is to be stored under:
 
-- Local path for import 
-- Local path for export
+- **Local path for import** 
+- **Local path for export**
 
 The default path is **/tmp**, which should be changed to the appropriate one.
 
 #### Remote server
 If **Remote server** is selected, complete the following fields:
 
-- Remote server (SFTP)  
+- **Remote server (SFTP)**  
   Enter the Remote server address where imported and exported newsletter subscriber data is to be stored. 
-- SFTP Username
-- SFTP password
+- **SFTP Username**
+- **SFTP password**
 
 
 ***Next page:***  
