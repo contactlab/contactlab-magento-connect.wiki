@@ -14,10 +14,10 @@ If **Yes** is selected, Soap calls are enabled, as well as event synchronization
 ### WSDL URL
 Preconfigured, but can be changed if required.
 
-### UID
+### Uid
 Provided to you when you set-up ContactLab.
 
-### API key
+### Api key
 Provided to you when you set-up ContactLab.
 
 ***Next page:***  
