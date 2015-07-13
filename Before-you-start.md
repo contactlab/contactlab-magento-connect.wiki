@@ -4,7 +4,7 @@
 Before you install the plug-in modules, make sure that you have the following files:
 
 - **contactlab_x.y.z_step1.tgz**  
-  - Plugin resources
+  - Plug-in resources
 - **contactlab_x.y.z_step2.tgz**  
   - Magento plug-in activation files
 - **contactlab.xml**  
