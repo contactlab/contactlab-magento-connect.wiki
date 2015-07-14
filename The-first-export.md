@@ -68,8 +68,6 @@ Once the task is complete, check the status by clicking the corresponding row in
 
 **Figure 33: The Events page** 
 
-In this example, there has been an error during file transfer.
-
 See [Tasks page - Managing the task queue](Tasks page Managing the task queue), [Events page](Events page) and [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
 
 ## Retrying a failed export
