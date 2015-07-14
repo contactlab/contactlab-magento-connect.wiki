@@ -2,7 +2,7 @@
 
 ## ContactLab to Magento
 
-**Placeholder...** image34.png
+![Figure 34](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image34.png)
 
 **Figure 34: Subscriber requests and subscription status data flow** 
 
@@ -10,7 +10,7 @@ If **Receive subscription states using SOAP calls** has been enabled under **CON
 
 ## Magento to ContactLab
 
-**Placeholder...** image35.png
+![Figure 35](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image35.png)
 
 **Figure 35: Subscriber updates and subscription status data flow** 
 
