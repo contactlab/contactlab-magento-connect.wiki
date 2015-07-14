@@ -2,8 +2,8 @@
 
 ## XML document root
 
-**Placeholder...** image26.png
-
+![Figure 26](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image26.png)   
+ 
 **Figure 26: An XML document root used to export a newsletter subscriber**
 
 The example shows an XML document root used to export a newsletter subscriber. The root tree consists of the main data for an individual customer.
@@ -12,7 +12,7 @@ If a newsletter subscriber is not a customer, the relevant XML document root onl
 
 ## Billing and shipping address data
 
-**Placeholder...** image27.png
+![Figure 27](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image27.png)
 
 **Figure 27: Customer billing and shipping address data**
 
@@ -22,7 +22,7 @@ If the customer has either a billing or shipping address, or both, the data is a
 
 ## Website specific data
 
-**Placeholder...** image28.png
+![Figure 28](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image28.png)
 
 **Figure 28: Website specific data for a customer**
 
@@ -30,7 +30,7 @@ If a newsletter subscriber has a customer account, Website specific data, such a
 
 ## Transactional data
 
-**Placeholder...** image29.png
+![Figure 29](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image29.png)
 
 **Figure 29: Transactional data for a customer**
 
@@ -38,7 +38,7 @@ If customer has transactional data associated with their account, the data is ad
 
 ## Optional custom fields
 
-**Placeholder...** image30.png
+![Figure 30](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image30.png)
 
 **Figure 30: Optional custom fields for a customer**
 
