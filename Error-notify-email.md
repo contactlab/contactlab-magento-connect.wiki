@@ -1,4 +1,4 @@
-# Error notify email
+# Error notification email
 
 **Placeholder...** image7.png
 
@@ -8,7 +8,7 @@ The **Error notify email** dialog allows you to send notification emails, which 
 
 ## Available fields
 
-### Enable error notify email
+### Enable error notification email
 If **Yes** is selected, error notification emails are sent.
 
 ### Sender email
@@ -17,7 +17,7 @@ The email address of the sender.
 ### Sender name
 The name of the sender
 
-### Recipients email
+### Recipient email
 The email addresses of the recipients. If the email is to be sent to more than one recipient, the email addresses should be separated using **;** as the delimiter.
 
 ### Email Template
