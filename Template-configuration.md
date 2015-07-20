@@ -8,10 +8,10 @@ The **Template configuration** dialog allows your system administrator to config
 
 ## Available fields
 
-### Enable Cron sending for this store
+### Enable Cron to send from this store
 If **Yes** is selected, ContactLab **XML Delivery** is enabled and Cron is used to send recurring email. If disabled, the Magento default behavior is used.
 
-### Test recipient
+### Test recipients
 Enter a comma separated list of email addresses for test mails, which will be sent if configured in the **Template information** > **Send to test recipients** field.
 
 ***Next page:***  
