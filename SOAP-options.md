@@ -1,6 +1,6 @@
 # SOAP options
 
-**Placeholder...** image5.png
+![SOAP options dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_SOAP_Options.png)
 
 **Figure 5: The SOAP options dialog on the ContactLab Setup page**
 
