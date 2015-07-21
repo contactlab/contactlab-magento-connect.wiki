@@ -2,7 +2,7 @@
 
 In a production environment, Cron executed recurring email is sent automatically. During set-up, you can set the debug option to check that the data extraction filters are working.
 
-**Placeholder...** image41.png
+![Debugging data extraction](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Debug_Extraction.png)
 
 **Figure 41: Debugging data extraction** 
 
