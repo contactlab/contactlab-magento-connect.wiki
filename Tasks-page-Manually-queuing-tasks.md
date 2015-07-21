@@ -1,6 +1,6 @@
 # Tasks page - Manually queuing tasks
 
-Events.png
+![Manual Operations panels](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Tasks_Manual_Panels.png)
 
 **Figure 25: The Manual Operations panels on the Tasks page**
 
