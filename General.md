@@ -1,6 +1,6 @@
 # General
 
-**Placeholder...** image2.png
+![General dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_General.png)
 
 **Figure 2: The General dialog on the ContactLab Setup page**
 
