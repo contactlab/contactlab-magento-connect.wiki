@@ -75,6 +75,7 @@ See [Tasks page - Managing the task queue](Tasks page Managing the task queue), 
 If an export fails, do the following:
 
 1. Identify and correct the cause of the error. 
+1. Open the **ContactLab** > **Magento to ContactLab Configuration** > **Setup** dialog.
 2. Set the **Export policy** field to **All subscribers only for the next export**. 
 3. Check the setting used for the **Always export non-subscribed users**. 
 4. Set the **Reset export dates before next export** field to **Yes**. 
