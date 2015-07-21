@@ -1,6 +1,6 @@
 # Cron configuration example
 
-**Placeholder...** image13.png
+![Cron Configuration example dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Cron_Config.png)
 
 **Figure 13: The Cron Configuration example dialog on the Magento to ContactLab Configuration page**
 
