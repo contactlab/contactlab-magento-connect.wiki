@@ -1,6 +1,6 @@
 # XML Delivery queue
 
-**Placeholder...** image21.png
+![XML Delivery queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Queue.png)
 
 **Figure 21: The XML Delivery queue dialog on the Recurring Email page**
 
