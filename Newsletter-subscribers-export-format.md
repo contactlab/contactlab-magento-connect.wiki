@@ -4,7 +4,7 @@
 
 ![Export Subscriber](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Export_Subscriber.png)   
  
-**Figure 26: An XML document root used to export a newsletter subscriber**
+**Figure 27: An XML document root used to export a newsletter subscriber**
 
 The example shows an XML document root used to export a newsletter subscriber. The root tree consists of the main data for an individual customer.
 
@@ -14,7 +14,7 @@ If a newsletter subscriber is not a customer, the relevant XML document root onl
 
 ![Billing and Shipping](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Billing_Shipping.png)
 
-**Figure 27: Customer billing and shipping address data**
+**Figure 28: Customer billing and shipping address data**
 
 The example shows the billing and shipping address data for an individual customer, which is added to the XML document root.  
   
@@ -24,7 +24,7 @@ If the customer has either a billing or shipping address, or both, the data is a
 
 ![Web Specific](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Web_Specific.png)
 
-**Figure 28: Website specific data for a customer**
+**Figure 29: Website specific data for a customer**
 
 If a newsletter subscriber has a customer account, Website specific data, such as the store, Website, group and language, are added to the XML document root. If the newsletter subscriber does not have a customer account, the tags are left empty.
 
@@ -32,7 +32,7 @@ If a newsletter subscriber has a customer account, Website specific data, such a
 
 ![Transactional Data](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Transactional_Data.png)
 
-**Figure 29: Transactional data for a customer**
+**Figure 30: Transactional data for a customer**
 
 If customer has transactional data associated with their account, the data is added to the XML document root.
 
@@ -40,7 +40,7 @@ If customer has transactional data associated with their account, the data is ad
 
 ![Optional Custom Fields](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Optional_Custom_Fields.png)
 
-**Figure 30: Optional custom fields for a customer**
+**Figure 31: Optional custom fields for a customer**
 
 If custom fields are defined and activated, and the newsletter subscriber also has a customer account, the data is added to the XML document root. In this example, three fields have been used. See [Custom fields](Custom fields) for more details. 
 
