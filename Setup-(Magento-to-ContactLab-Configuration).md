@@ -22,7 +22,7 @@ If **Yes** is selected, the shipping address for each customer who subscribes to
 ### Export billing address
 If **Yes** is selected, the billing address for each customer who subscribes to the newsletter is exported. If a customer does not have a billing address, an empty XML tag is created. 
 
-### Export Policy
+### Export policy
 There are three options that determine the subscriber data that is exported:
 - Always all subscribers 
 - All subscribers only for the next export 
@@ -31,10 +31,10 @@ There are three options that determine the subscriber data that is exported:
 
 See [Export operation details](Export operation details) for more information.
 
-### Last export's date and time
+### Last export date and time
 Displays the last export date and time, which is automatically updated after every export. You can modify this field to force any subscriber data that has changed since the last export to be re-exported. 
 
-### Always export not subscribed users
+### Always export non-subscribed users
 Selected by default, so that customers who have not subscribed to the newsletter are exported along with with subscribers. If **No** is selected, only customers who are subscribers are exported.  
   
 **Note:**  
@@ -44,7 +44,7 @@ Customers who are not newsletter subscribers should be exported so that they can
 Mainly used during set-up operations. Only available if debug is enabled. See [General](General) for more details.  
 If **Yes** is selected, every exported record is regarded as new during the next export job and the **_cls** field is always exported as a result. 
 
-### Check UK Table consistency before every export
+### Check UK table consistency before every export
 There are three options available: 
 - No 
 - Only check
