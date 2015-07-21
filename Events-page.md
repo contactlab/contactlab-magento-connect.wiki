@@ -1,6 +1,6 @@
 # Events page
 
-**Placeholder...** image24a.png
+![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)
 
 **Figure 24a: The Events page**
 
