@@ -14,7 +14,7 @@
 [SOAP configuration](SOAP configuration)  
 [SOAP options](SOAP options)  
 [Behavior](Behavior)  
-[Error notify email](Error notify email)  
+[Error notification email](Error notify email)  
 [Cron configuration example](Cron configuration example (Setup))  
 [**Magento to ContactLab Configuration**](Magento to ContactLab Configuration)  
 [Setup](Setup (Magento to ContactLab Configuration))  
