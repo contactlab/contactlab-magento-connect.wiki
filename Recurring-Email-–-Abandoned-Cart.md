@@ -15,19 +15,19 @@ The **Abandoned cart** dialog allows you to define the parameters that are appli
 ### Enable Abandoned Cart
 If one or more **Abandoned Cart** templates have been configured, and **Yes** is selected, Abandoned Cart emails using ContactLab **XML Delivery** are enabled. See [Template information](Template information) for more details.
 
-### Send Abandoned Cart email to not subscribed customers
+### Send Abandoned Cart email to non-subscribed customers
 If **Yes** is selected, Abandoned Cart emails are also sent to customers who do not subscribe to the newsletter. 
 
-### Minimum  minutes value to consider a Abandoned Cart in email sending
+### Minimum number of minutes before sending an Abandoned Cart email
 The minimum delay before Abandoned Cart emails are sent. 
 
-### Maximum minutes value to consider a Abandoned Cart in email sending
+### Maximum number of minutes before sending an Abandoned Cart email
 The maximum delay before Abandoned Cart emails are sent.
 
-### Cart minimum amount value
+### Cart minimum value
 The minimum cart monetary value before emails are sent.
 
-### Cart maximum amount value
+### Cart maximum value
 The maximum cart monetary value before emails are sent.
 
 ### Minimum number of products in cart
@@ -36,7 +36,7 @@ The minimum number of products in the cart before emails are sent.
 ### Maximum number of products in cart
 The maximum number of products in the cart before emails are sent.
 
-### And / Or conditions value
+### And/or conditions value
 Take into account the value ***and*** the number of products, or take into account the value ***or*** the number of products when retrieving email data.
 
 The defined options are used as the default values for all **Abandoned Cart** templates that are created.
