@@ -1,6 +1,6 @@
 # XML Delivery parameters
 
-**Placeholder...** image20.png
+![XML Delivery parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Params.png)
 
 **Figure 20: The XML Delivery parameters dialog on the Recurring Email page**
 
