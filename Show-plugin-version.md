@@ -1,6 +1,6 @@
 # Show plug-in version
 
-**Placeholder...** image42.png
+![Installed version panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Installed_Version_Panel.png)
 
 **Figure 42: The Installed version panel** 
 
