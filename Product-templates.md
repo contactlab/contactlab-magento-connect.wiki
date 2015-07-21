@@ -2,7 +2,7 @@
 
 ![Product templates panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Product_Templates.png)
 
-**Figure 38: The Product templates panel** 
+**Figure 39: The Product templates panel** 
 
 The **Product templates** panel is where you enter product snippets that are to be included in the relevant email template.
 
