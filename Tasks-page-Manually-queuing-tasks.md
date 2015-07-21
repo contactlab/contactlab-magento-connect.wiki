@@ -1,6 +1,6 @@
 # Tasks page - Manually queuing tasks
 
-**Placeholder...** image25.png
+Events.png
 
 **Figure 25: The Manual Operations panels on the Tasks page**
 
