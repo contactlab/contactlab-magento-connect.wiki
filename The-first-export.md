@@ -49,7 +49,7 @@ See [Magento to ContactLab Configuration](Magento to ContactLab Configuration) f
 
 ## Queue and run the export
 
-**Placeholder...** image32.png
+![Import/export subscribers panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Import_Export_Panel.png)
 
 **Figure 32: The Import/export subscribers panel on the Tasks page** 
 
@@ -64,7 +64,7 @@ To run the export if Cron has not been configured for Magento:
 
 Once the task is complete, check the status by clicking the corresponding row in the **Tasks** table to open the **Events** page.
 
-**Placeholder...** image33.png
+![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)
 
 **Figure 33: The Events page** 
 
