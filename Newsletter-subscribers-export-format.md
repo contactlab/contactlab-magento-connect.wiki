@@ -2,7 +2,7 @@
 
 ## XML document root
 
-![Figure 26](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image26.png)   
+![Export Subscriber](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Export_Subscriber.png)   
  
 **Figure 26: An XML document root used to export a newsletter subscriber**
 
@@ -12,7 +12,7 @@ If a newsletter subscriber is not a customer, the relevant XML document root onl
 
 ## Billing and shipping address data
 
-![Figure 27](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image27.png)
+![Billing and Shipping](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Billing_Shipping.png)
 
 **Figure 27: Customer billing and shipping address data**
 
@@ -22,7 +22,7 @@ If the customer has either a billing or shipping address, or both, the data is a
 
 ## Website specific data
 
-![Figure 28](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image28.png)
+![Web Specific](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Web_Specific.png)
 
 **Figure 28: Website specific data for a customer**
 
@@ -30,7 +30,7 @@ If a newsletter subscriber has a customer account, Website specific data, such a
 
 ## Transactional data
 
-![Figure 29](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image29.png)
+![Transactional Data](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Transactional_Data.png)
 
 **Figure 29: Transactional data for a customer**
 
@@ -38,7 +38,7 @@ If customer has transactional data associated with their account, the data is ad
 
 ## Optional custom fields
 
-![Figure 30](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image30.png)
+![Optional Custom Fields](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Optional_Custom_Fields.png)
 
 **Figure 30: Optional custom fields for a customer**
 
