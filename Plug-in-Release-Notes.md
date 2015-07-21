@@ -1,6 +1,6 @@
 # Plug-in Release Notes
 
-**Placeholder...** image43.png
+![Release Notes page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Release_Notes.png)
 
 **Figure 43: The Release Notes page** 
 
