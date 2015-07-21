@@ -41,8 +41,8 @@ Do the following:
 1. Open the **ContactLab** > **Magento to ContactLab Configuration** > **Setup** dialog.
 2. In the **Enable** field, check that **Yes** is selected to enable export operations.
 3. Check the settings used for the **Export shipping address** and **Export billing address** fields.
-4. Set the **Export Policy** field to **All subscribers only for the next export**. 
-5. Check the setting used for the **Always export not subscribed users field**. 
+4. Set the **Export policy** field to **All subscribers only for the next export**. 
+5. Check the setting used for the **Always export non-subscribed users**. 
 6. Set the **Reset export dates before next export** field to **Yes**.
 
 See [Magento to ContactLab Configuration](Magento to ContactLab Configuration) for more details.
@@ -75,8 +75,8 @@ See [Tasks page - Managing the task queue](Tasks page Managing the task queue), 
 If an export fails, do the following:
 
 1. Identify and correct the cause of the error. 
-2. Set the **Export Policy** field to **All subscribers only for the next export**. 
-3. Check the setting used for the **Always export not subscribed users field**. 
+2. Set the **Export policy** field to **All subscribers only for the next export**. 
+3. Check the setting used for the **Always export non-subscribed users**. 
 4. Set the **Reset export dates before next export** field to **Yes**. 
 5. Remove any other export task from the queue.
 6. Manually queue the export again and if there is no Cron, click **Run now**.
