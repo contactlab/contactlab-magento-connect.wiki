@@ -1,6 +1,6 @@
 # Queue parameters
 
-**Placeholder...** image12.png
+![Queue parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Queue_Params.png)
 
 **Figure 12: The Queue parameters dialog on the Magento to ContactLab Configuration page**
 
