@@ -11,7 +11,7 @@ The **Generic email campaign** dialog allows your system administrator to config
 ### Enable generic campaign email
 If **Yes** is selected, ContactLab **XML Delivery** is enabled for generic campaigns.
 
-### Send campaign to not subscribed customers
+### Send generic campaign to non-subscribed customers
 If **Yes** is selected, emails are also sent to customers who do not subscribe to the newsletter.
 
 ***Next page:***  
