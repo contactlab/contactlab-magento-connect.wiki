@@ -4,7 +4,7 @@
 
 **Figure 43: The Release Notes page** 
 
-You can view the plug-in **Release Notes** by going to **Newsletter** > **Contactlab** > **Release notes**.
+You can view the plug-in **Release Notes** by going to **Newsletter** > **ContactLab** > **Release notes**.
 
 ***Next page:***  
 [ContactLab Connect Plug-in for Magento Integration](Home)
