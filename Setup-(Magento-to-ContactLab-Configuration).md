@@ -1,6 +1,6 @@
 # Setup
 
-**Placeholder...** image9.png
+![Setup dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Setup.png)
 
 **Figure 9: The Setup dialog on the Magento to ContactLab Configuration page**
 
