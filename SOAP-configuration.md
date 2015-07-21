@@ -17,7 +17,7 @@ Preconfigured, but can be changed if required.
 ### Uid
 Provided to you when you set-up ContactLab.
 
-### Api key
+### API key
 Provided to you when you set-up ContactLab.
 
 ***Next page:***  
