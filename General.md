@@ -15,7 +15,7 @@ The **General** dialog allows you to:
 ### Enable
 If **Yes** is selected, the **ContactLab Commons** module is enabled. 
 
-### Number of days to consider a task as an obsolete task
+### Days before a task becomes obsolete
 The number of days after which a completed task will be removed from the queue, using the Cron job configuration. See [Cron configuration example](Cron configuration example (Setup)) for more details. 
 
 ### Enable debug  
