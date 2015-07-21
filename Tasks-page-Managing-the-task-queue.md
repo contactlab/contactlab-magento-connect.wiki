@@ -41,17 +41,17 @@ The following actions are available, listed in the order that they appear in the
 *Tip:*
 Hover your mouse over each icon in the **Actions** column for a description.
 
-- Cancel task  
+- **Cancel task**  
 Stops the task from running. 
-- Delete  
+- **Delete task**  
 Removes the task from the queue.
-- Suspend task  
+- **Suspend task**  
 Pauses a running task.
-- Unsuspend task  
+- **Unsuspend task**  
 Restarts a running task after it has been paused.
-- Retry  
+- **Retry**  
 Runs a failed export task again.
-- Run now  
+- **Run now**  
 The task is started.
 
 If you click a task row, the **Events** page displays. This includes the details of all events related to the selected task.
