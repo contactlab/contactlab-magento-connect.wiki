@@ -19,24 +19,28 @@ Every operation in the task queue is intended to be run by the Magento Cron. If 
 ## Import/export subscribers
 Manually queue import, export and statistics update tasks.
 
-### Available fields
+### Available buttons
 
-#### Queue import subscribers task 
+#### Queue Subscribers import job 
 Import subscribers immediately.
 
-#### Queue export subscribers task
+#### Queue Subscribers export job
 Export subscribers immediately.
 
-#### Queue statistics update task
+#### Fill statistics
 Truncate the statistics table and recalculate the whole table. Carry out this operation before the first export, or when the statistics configuration is changed. See [Aggregated fields (Statistics)](Aggregated fields (Statistics)) for more details.
 
 ## Recurring email
+
+### Available buttons
+
+#### Scan templates
 Manually scan every configured **Abandoned Cart** and **Wishlist Remind** template. See [Debug extraction queries](Debug extraction queries) for more details.
 
 ## UK table
 Carry out **UK table** management tasks. See [UK table](UK table) for more details.
 
-## Available fields
+## Available buttons
 
 ### Truncate unique Keys
 Completely remove all the associated UK records. After this operation, you must queue a **UK table** update task.
