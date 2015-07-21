@@ -3,7 +3,7 @@ The task queue can be monitored and managed by selecting **Newsletter** > **Cont
 
 ## Task queue operations
 
-**Placeholder...** image24.png
+![Tasks page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Tasks.png)
 
 **Figure 24: The Tasks page**
 
