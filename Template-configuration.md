@@ -1,6 +1,6 @@
 # Template configuration
 
-**Placeholder...** image18.png
+![Template configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_Temp_Config.png)
 
 **Figure 18: The Template configuration dialog on the Recurring Email page**
 
