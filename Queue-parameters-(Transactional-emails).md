@@ -1,6 +1,6 @@
 # Queue parameters
 
-**Placeholder...** image17.png
+![Queue parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/TransMail_Queue_Params.png)
 
 **Figure 17: The Queue parameters dialog on the Transactional emails page**
 
