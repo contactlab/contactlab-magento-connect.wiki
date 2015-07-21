@@ -15,19 +15,19 @@ The **Wishlist remind** dialog allows you to define the parameters that are appl
 ### Enable Wishlist remind
 If one or more **Wishlist Remind** templates have been configured, and **Yes** is selected, Wishlist remind emails using ContactLab **XML Delivery** are enabled. See [Template information](Template information) for more details.
 
-### Send Wishlist remind email to not subscribed customers
+### Send Wishlist remind email to non-subscribed customers
 If **Yes** is selected, Wishlist remind emails are also sent to customers who do not subscribe to the newsletter. 
 
-### Minimum  minutes value to consider a Wishlist in email sending
+### Minimum number of minutes before sending a Wishlist Reminder email
 The minimum delay before Wishlist remind emails are sent. 
 
-### Maximum minutes value to consider a Wishlist in email sending
+### Maximum number of minutes before sending a Wishlist Reminder email
 The maximum delay before Wishlist remind emails are sent.
 
-### Wishlist minimum amount value
+### Wishlist minimum value
 The minimum wishlist monetary value before emails are sent.
 
-### Wishlist maximum amount value
+### Wishlist maximum value
 The maximum wishlist monetary  value before emails are sent.
 
 ### Wishlist minimum item number
@@ -36,7 +36,7 @@ The minimum number of products in the wishlist before emails are sent.
 ### Wishlist maximum item number
 The maximum number of products in the wishlist before emails are sent.
 
-### And / Or conditions value
+### And/or conditions value
 Take into account the value ***and*** the number of products, or take into account the value ***or*** the number of products when retrieving email data.
 
 The defined options are used as the default values for all **Wishlist Remind** templates that are created.
