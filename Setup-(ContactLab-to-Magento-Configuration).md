@@ -16,10 +16,10 @@ You must set the file name for subscriber import operations.
 The file name format should be, for example, `filename_(Ymd).xml`.  
 You can also include a user-formatted date (Ymd) in the file name. The date format should be the same as the one required for the PHP date function. See [http://php.net/manual/it/function.date.php](http://php.net/manual/it/function.date.php) for more details.
 
-### Path server importer
+### Server importer path
 The relative path that is used during import operations. The default setting is **incoming/exporter**.
 
-### DataExporter Configuration Id
+### DataExporter configuration ID
 Provided to you when you set-up ContactLab (*ID DataExporter*).
 
 ***Next page:***  
