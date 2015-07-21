@@ -4,7 +4,7 @@ In a production environment, Cron executed recurring email is sent automatically
 
 ![Debugging data extraction](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Debug_Extraction.png)
 
-**Figure 41: Debugging data extraction** 
+**Figure 42: Debugging data extraction** 
 
 If the debug has been enabled under **Setup** > **General** > **Enable debug**, go to **Newsletter** > **ContactLab** > **Tasks** and click **Scan templates** on the **Recurring email** panel. The list of filters displays for each **XML Delivery** template and enabled store, together with the number of customers before and after applying the filter.
 
