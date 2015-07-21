@@ -1,6 +1,6 @@
 # Custom fields
 
-**Placeholder...** image10.png
+![Custom fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Custom_Fields.png)
 
 **Figure 10: The Custom fields dialog on the Magento to ContactLab Configuration page**
 
