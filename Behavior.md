@@ -1,6 +1,6 @@
 # Behavior
 
-**Placeholder...** image6.png
+![Behavior dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Behavior.png)
 
 **Figure 6: The Behavior dialog on the ContactLab Setup page**
 
