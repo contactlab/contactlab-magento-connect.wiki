@@ -1,6 +1,6 @@
 # Generic email campaign
 
-**Placeholder...** image19.png
+![Generic email campaign dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_Generic_Mail.png)
 
 **Figure 19: The Generic email campaign dialog on the Recurring Email page**
 
