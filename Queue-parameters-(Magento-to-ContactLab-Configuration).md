@@ -16,10 +16,10 @@ Enter the delay before the system tries to export again.
 ### Number of export attempts
 Enter the number of export attempts.
 
-### Interval between StartSubscriberDataExchangeRunner SOAP Calls
+### Interval between StartSubscriberDataExchangeRunner SOAP calls
 Enter the delay before the system tries to run the SOAP Calls again.
 
-### Number of StartSubscriberDataExchangeRunner SOAP Calls attempts
+### Number of StartSubscriberDataExchangeRunner SOAP call attempts
 Enter the number of SOAP Call attempts.
 
 ***Next page:***  
