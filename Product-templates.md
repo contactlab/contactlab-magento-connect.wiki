@@ -1,6 +1,6 @@
 # Product templates
 
-**Placeholder...** image38.png
+![Product templates panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Product_Templates.png)
 
 **Figure 38: The Product templates panel** 
 
