@@ -1,6 +1,6 @@
 # Template information
 
-**Placeholder...** image37.png
+![Template information panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Information.png)
 
 **Figure 37: The Template information panel of the Edit Newsletter Template page** 
 
