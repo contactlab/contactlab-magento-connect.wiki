@@ -28,7 +28,7 @@ The minimum number of products before customer wishlist or cart emails can be se
 ### Maximum number of products
 The maximum number of products before customer wishlist or cart emails are sent. Based upon the date and time of the last wishlist or cart changes.
 
-### And / Or condition values
+### And/or condition values
 Take into account the value ***and*** the number of products, or take into account the value ***or*** the number of products when extracting email data.
 
 ***Next page:***  
