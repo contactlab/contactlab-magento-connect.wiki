@@ -1,6 +1,6 @@
 # Cron Information
 
-**Placeholder...** image40.png
+![Cron Information panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Cron_Information.png)
 
 **Figure 40: The Cron Information panel** 
 
