@@ -1,6 +1,6 @@
 # View logs
 
-**Placeholder...** image31.png
+![Logs page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Logs.png)
 
 **Figure 31: The Logs page**
 
