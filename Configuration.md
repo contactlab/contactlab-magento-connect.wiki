@@ -1,6 +1,6 @@
 # Configuration
 
-![ContactLab entry](https://github.com/contactlab/contactlab-magento-connect/wiki/image/image1.png)
+![ContactLab entry](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Config_Panel.png)
 
 **Figure 1: The CONTACTLAB entry in the Magento Configuration panel**
 
