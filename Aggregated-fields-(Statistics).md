@@ -1,6 +1,6 @@
 # Aggregated fields (Statistics)
 
-**Placeholder...** image11.png
+![Aggregated fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Agg_Fields_Stats.png)
 
 **Figure 11: The Aggregated fields (Statistics) dialog on the Magento to ContactLab Configuration page**
 
