@@ -1,6 +1,6 @@
 # Error notification email
 
-**Placeholder...** image7.png
+![Error notify email dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Error_Note_Mail.png)
 
 **Figure 7: The Error notify email dialog on the ContactLab Setup page**
 
