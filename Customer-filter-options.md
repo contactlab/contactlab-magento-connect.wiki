@@ -1,6 +1,6 @@
 # Customer filter options
 
-**Placeholder...** image39.png
+![Customer filter options panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Customer_Filter.png)
 
 **Figure 39: The Customer filter options panel** 
 
