@@ -4,7 +4,7 @@ Once recurring email has been configured, you need to create one or more email t
 
 ## Template management
 
-**Placeholder...** image36.png
+![Newsletter Templates page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/News_Templates.png)
 
 **Figure 36: The Newsletter Templates page** 
 
