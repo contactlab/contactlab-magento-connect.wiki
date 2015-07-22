@@ -55,8 +55,8 @@
 [Template text](Template text)  
 [Preview](Preview)  
 [Debug extraction queries](Debug extraction queries)  
-[**Template Types**](Template Types)  
-[Editing Template Types](Editing Template Types)  
+[**Template types**](Template Types)  
+[Editing Template types](Editing Template Types)  
 
 **Reference:**  
 [**Plug-in overview**](Plug in overview)  
