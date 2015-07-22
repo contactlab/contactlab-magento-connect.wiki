@@ -16,6 +16,7 @@ You can view the available template types by selecting **Newsletter** > **Contac
 ## Related Pages:
 
 - [Editing Template types](Editing Template Types)
+- [Adding a new Template type](Adding a new Template type)
 - [Managing Recurring emails](Managing Recurring emails)
 - [Template information](Template information)
 - [Product templates](Product templates)
