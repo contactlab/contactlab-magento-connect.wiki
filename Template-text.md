@@ -60,6 +60,7 @@ The following are examples of how product attributes are output in product snipp
 - [Cron information](Cron information)
 - [Preview](Preview)
 - [Debug extraction queries](Debug extraction queries)
+- [Template types](Template Types)
 - [Setup (plug in)](Setup (plug in))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
