@@ -12,7 +12,7 @@ The ContactLab plug-in modifies the standard **Newsletter Templates** page to in
 
 ## Newsletter template attributes
 
-To configure a template for **XML Delivery**, the following panels in the **Newsletter Template** page need to be completed:
+To configure a template for **XML Delivery**, click the appropriate template entry in the **Newsletter Template** page to display the **Edit Newsletter Template** page. The following panels need to be completed:
 
 - [Template information](Template information)  
   General template details. 
