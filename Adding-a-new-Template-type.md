@@ -1,0 +1,1 @@
+# Adding a new Template type
