@@ -21,7 +21,10 @@ The Cron configuration check page is for information purposes only.
 
 ## Related Pages:
 
-
+- [Configuration](Configuration)
+- [Cron configuration example (Setup)](Cron configuration example (Setup))
+- [Cron configuration example (Magento to ContactLab Configuration)](Cron configuration example (Magento to ContactLab Configuration))
+- [Cron information](Cron information)
 
 
 ### Other links:
