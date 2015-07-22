@@ -2,7 +2,7 @@
 
 ![New Template Type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/New_Template_Type.png)
 
-**Figure 46: The New Template Type page**
+**The New Template Type page**
 
 The New Template Type page allows you to define additonal Template types.
 
