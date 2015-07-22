@@ -51,7 +51,7 @@ See [Magento to ContactLab Configuration](Magento to ContactLab Configuration) f
 
 ![Import/export subscribers panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Import_Export_Panel.png)
 
-**Figure 33: The Import/export subscribers panel on the Tasks page** 
+**The Import/export subscribers panel on the Tasks page** 
 
 To manually queue the export, do the following:
 
@@ -66,7 +66,7 @@ Once the task is complete, check the status by clicking the corresponding row in
 
 ![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)
 
-**Figure 34: The Events page** 
+**The Events page** 
 
 See [Tasks page - Managing the task queue](Tasks page Managing the task queue), [Events page](Events page) and [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
 
