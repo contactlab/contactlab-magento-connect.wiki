@@ -11,7 +11,7 @@ You can view the available template types
 
 ## Related Pages:
 
-- [Editing Template Types](Editing Template Types)
+- [Editing Template types](Editing Template Types)
 - [Managing Recurring emails](Managing Recurring emails)
 - [Template information](Template information)
 - [Product templates](Product templates)
