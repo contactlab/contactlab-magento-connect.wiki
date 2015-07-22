@@ -2,7 +2,7 @@
 
 ![Error notify email dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Error_Note_Mail.png)
 
-**Figure 7: The Error notify email dialog on the ContactLab Setup page**
+**The Error notify email dialog on the ContactLab Setup page**
 
 The **Error notify email** dialog allows you to send notification emails, which list failed tasks, to defined addresses. The failed tasks listed in the email are the ones that are accumulated between Cron jobs.
 
