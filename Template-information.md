@@ -41,7 +41,7 @@ If you select **Generic template**, the **Customer filter options** panel is hid
 
 See [Generic email campaign](Generic email campaign) for more details.
 
-The selected template type is also used to manage the product snippets that are used in the template. You can see the available template types by
+The selected template type is also used to manage the product snippets that are used in the template. You can see the available template types by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu. 
 
 ### Template (html format)
 Defines the template text in html.
@@ -78,6 +78,7 @@ See [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for
 - [Template text](Template text)
 - [Preview](Preview)
 - [Debug extraction queries](Debug extraction queries)
+- [Template Types](Template Types)
 - [Generic email campaign](Generic email campaign)
 - [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)
 - [Setup (plug in)](Setup (plug in))
