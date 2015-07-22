@@ -4,7 +4,32 @@
 
 **Figure 46: The Template types page**
 
-You can view the available template types by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
+You can view, edit and create new template types by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
+
+The **Template types** page displays a list of available types. You can:
+
+- View all template types
+- Filter the list
+
+To filter the list:
+
+1. Use the fields in the row beneath the column titles, highlighted in blue, to enter or select the filter criteria.
+2. Click **Search** to filter the template types.
+3. Click **Reset Filter** to display all template types.
+
+Each row displays:
+
+-   The ID 
+-   The Template type name  
+-   The code for the Template type
+-   Whether the Template type is defined by the system
+-   The do not disturb (Dnd) period length
+-   The do not disturb (Dnd) maximum mail number 
+-   Whether Cron execution is enabled for the Template type
+-   A link to the appropriate page to configure the default values, if available
+
+
+
 
 
 
