@@ -6,7 +6,7 @@ The **Recurring Email – Abandoned Cart** page is used to configure Abandoned C
 
 ![Abandoned cart dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Aband_Cart.png)
 
-**Figure 22: The Abandoned cart dialog on the Recurring Email – Abandoned Cart page**
+**The Abandoned cart dialog on the Recurring Email – Abandoned Cart page**
 
 The **Abandoned cart** dialog allows you to define the parameters that are applied to abandoned cart emails.
 
