@@ -1,6 +1,6 @@
 # Template types
 
-You can view the available template types 
+You can view the available template types by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
 
 
 
