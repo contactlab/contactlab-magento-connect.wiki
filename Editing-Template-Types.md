@@ -10,8 +10,9 @@ sdksdfksnf
 
 
 
-***Next page:***
+***Next page:***  
 [Adding a new Template type](Adding a new Template type)
+
 ----------
 
 ## Related Pages:
