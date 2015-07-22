@@ -14,11 +14,11 @@ The **Tasks** page displays a list of queued tasks. You can:
 
 To filter the list:
 
-1. Use the fields in the row beneath the column titles, highlighted in blue, to enter or select the filter criteria
+1. Use the fields in the row beneath the column titles, highlighted in blue, to enter or select the filter criteria.
 2. Click **Search** to filter the tasks.
 3. Click **Reset Filter** to display all tasks.
 
-Each row includes:
+Each row displays:
 
 -   The task ID 
 -   The task code  
