@@ -10,14 +10,14 @@ sdksdfksnf
 
 
 
-***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)
-
+***Next page:***
+[Adding a new Template type](Adding a new Template type)
 ----------
 
 ## Related Pages:
 
 - [Template types](Template Types)
+- [Adding a new Template type](Adding a new Template type)
 - [Managing Recurring emails](Managing Recurring emails)
 - [Template information](Template information)
 - [Product templates](Product templates)
