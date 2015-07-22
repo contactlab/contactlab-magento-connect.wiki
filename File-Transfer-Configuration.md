@@ -2,7 +2,7 @@
 
 ![File Transfer configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_File_Trans_Con.png)
 
-**Figure 3: The File Transfer configuration dialog on the ContactLab Setup page**
+**The File Transfer configuration dialog on the ContactLab Setup page**
 
 The **File Transfer configuration** dialog enables you to select the correct type of server connection and enter the relevant operational parameters.
 
