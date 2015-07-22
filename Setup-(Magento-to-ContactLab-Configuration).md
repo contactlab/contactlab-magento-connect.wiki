@@ -2,7 +2,7 @@
 
 ![Setup dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Setup.png)
 
-**Figure 9: The Setup dialog on the Magento to ContactLab Configuration page**
+**The Setup dialog on the Magento to ContactLab Configuration page**
 
 The **Setup** dialog allows you to enable the **ContactLab Subscribers** module, and complete the basic Magento to ContactLab configuration tasks.
 
