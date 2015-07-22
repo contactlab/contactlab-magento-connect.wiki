@@ -2,7 +2,7 @@
 
 ![Aggregated fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Agg_Fields_Stats.png)
 
-**Figure 11: The Aggregated fields (Statistics) dialog on the Magento to ContactLab Configuration page**
+**The Aggregated fields (Statistics) dialog on the Magento to ContactLab Configuration page**
 
 The **Aggregated fields (Statistics)** dialog allows you to export newsletter subscriber statistics for two different time periods, for example, daily and weekly.
 
