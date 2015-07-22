@@ -11,7 +11,7 @@ If the debug has been enabled under **Setup** > **General** > **Enable debug**, 
 If you enter an email address in the **Debug an email address** field on the the **Recurring email** panel, the system limits the extraction query to the relevant address. This helps you to identify which filter has excluded the address from the possible recipients.
 
 ***Next page:***  
-[Template Types](Template Types)
+[Template types](Template Types)
 
 ----------
 
