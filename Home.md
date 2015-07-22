@@ -91,7 +91,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
   - [Product templates](Product templates)
   - [Customer filter options](Customer filter options)
   - [Cron information](Cron information)
-  - Cron configuration check
+  - [Cron configuration check](Cron configuration check)
   - [Template text](Template text)
   - [Preview](Preview)
   - [Debug extraction queries](Debug extraction queries)
