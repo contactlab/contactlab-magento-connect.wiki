@@ -2,7 +2,7 @@
 
 ![Custom fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Custom_Fields.png)
 
-**Figure 10: The Custom fields dialog on the Magento to ContactLab Configuration page**
+**The Custom fields dialog on the Magento to ContactLab Configuration page**
 
 The **Custom fields** dialog allows you to define additional fields that are then added to the XML document root. Two types of field are available: 
 - Text (5 fields)
