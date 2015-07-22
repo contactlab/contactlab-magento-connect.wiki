@@ -1,6 +1,6 @@
 # Cron configuration check
 
-**Placeholder...** image45.png
+![Cron configuration check page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Cron_Config_Check.png)
 
 **Figure 45: The Cron configuration check page**
 
@@ -8,8 +8,8 @@ The Cron configuration can be reviewed by selecting **Newsletter** > **ContactLa
 
 The **Cron configuration check** page displays:
 
-* A list of Cron tasks 
-* A description of each task, as appropriate 
+* A list of Cron jobs 
+* A description of each job, as appropriate 
 * How many times the task is scheduled
 
 The Cron configuration check page is for information purposes only.
