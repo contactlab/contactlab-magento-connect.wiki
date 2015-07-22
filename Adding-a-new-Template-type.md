@@ -18,7 +18,7 @@ Blaaa
 ## Related Pages:
 
 - [Template types](Template Types)
-- [Adding a new Template type](Adding a new Template type)
+- [Editing Template types](Editing Template Types)
 - [Managing Recurring emails](Managing Recurring emails)
 - [Template information](Template information)
 - [Product templates](Product templates)
