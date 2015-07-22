@@ -4,11 +4,11 @@
 
 **Figure 46: The New Template Type page**
 
-Blaaa
+The New Template Type page allows you to define new Template types.
 
 ## Available fields
 
-
+Template type name
 
 
 
