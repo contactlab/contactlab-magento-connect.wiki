@@ -2,7 +2,7 @@
 
 ![Manual Operations panels](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Tasks_Manual_Panels.png)
 
-**Figure 26: The Manual Operations panels on the Tasks page**
+**The Manual Operations panels on the Tasks page**
 
 
 The **Tasks** page includes three panels that control a range of manual operations:
