@@ -8,7 +8,7 @@ The New Template Type page allows you to define additonal Template types.
 
 ## Available fields
 
-### Template Type Information
+### Template Type Information panel
 
 #### Template type name
 The name of the Template type.
@@ -20,11 +20,15 @@ The code name of the Template type.
 Automatically set to **Custom**.
 
 #### Enable for Cron execution
-Defines the default setting for new templates based on this Template type.
+Defines the default Cron execution setting for new templates based on this Template type.
 
-### Do not disturb values
+### Do not disturb values panel
 
 #### Dnd period length
+The period of time, in days, over which mailings count towards the **Dnd max mail number**.
+
+#### Dnd max mail number
+The maximum number of mailings that can be sent to a single recipient within the **DND period length**.
 
 ***Next page:***  
 [ContactLab Connect Plug-in for Magento Integration](Home)
