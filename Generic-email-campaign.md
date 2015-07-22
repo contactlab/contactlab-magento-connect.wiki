@@ -2,7 +2,7 @@
 
 ![Generic email campaign dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_Generic_Mail.png)
 
-**Figure 19: The Generic email campaign dialog on the Recurring Email page**
+**The Generic email campaign dialog on the Recurring Email page**
 
 The **Generic email campaign** dialog allows your system administrator to configure email campaigns to be sent manually using ContactLab **XML Delivery**. Unlike **Abandoned Cart** or **Wishlist Remind** recurring email, Cron is not used fore this process.
 
