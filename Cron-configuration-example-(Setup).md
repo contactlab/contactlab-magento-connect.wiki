@@ -16,7 +16,7 @@ Two other Cron jobs should be configured manually:
 -   Start the daily export of newsletter subscriptions
 -   Import daily unsubscribe data from ContactLab
 
-See [Cron configuration](Cron configuration) for the configuration details related to these two jobs.
+See [Cron configuration](Cron configuration) for the configuration details related to these two jobs. You can review the Cron configuration on the [Cron configuration check](Cron configuration check) page.
 
 ***Next page:***  
 [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
