@@ -32,6 +32,7 @@ Enter a comma separated list of email addresses for test mails, which will be se
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
 - [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Template types](Template Types)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
