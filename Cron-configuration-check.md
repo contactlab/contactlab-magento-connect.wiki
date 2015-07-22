@@ -15,7 +15,7 @@ The **Cron configuration check** page displays:
 The Cron configuration check page only displays information and cannot be edited.
 
 ***Next page:***  
-
+[ContactLab Connect Plug-in for Magento Integration](Home)
 
 ----------
 
