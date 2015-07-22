@@ -31,6 +31,7 @@ Used to prepare resized images before emails are sent.
 - [Template text](Template text)
 - [Preview](Preview)
 - [Debug extraction queries](Debug extraction queries)
+- [Template types](Template Types)
 - [Setup (plug in)](Setup (plug in))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
