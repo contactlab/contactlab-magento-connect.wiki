@@ -95,3 +95,5 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
   - [Template text](Template text)
   - [Preview](Preview)
   - [Debug extraction queries](Debug extraction queries)
+- [Template types](Template Types)  
+  - [Editing Template types](Editing Template Types)
