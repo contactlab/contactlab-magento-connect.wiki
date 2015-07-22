@@ -12,7 +12,7 @@ The **Cron configuration check** page displays:
 * A description of each job, as appropriate 
 * How many times the task is scheduled
 
-The Cron configuration check page is for information purposes only.
+The Cron configuration check page only displays information and cannot be edited.
 
 ***Next page:***  
 
@@ -21,6 +21,7 @@ The Cron configuration check page is for information purposes only.
 
 ## Related Pages:
 
+- [Cron configuration](Cron configuration)
 - [Configuration](Configuration)
 - [Cron configuration example (Setup)](Cron configuration example (Setup))
 - [Cron configuration example (Magento to ContactLab Configuration)](Cron configuration example (Magento to ContactLab Configuration))
