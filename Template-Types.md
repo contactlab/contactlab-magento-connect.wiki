@@ -34,17 +34,13 @@ Each row displays:
 Click the appropriate Template type to open the **Edit Template Type** page. See [Editing Template types](Editing Template Types) for more details.
 
 ## Configuring the default values for a emplate type
-Click the **Configure** link in the template type row to open the appropriate page.
+Click the **Configure** link in the Template type row to open the appropriate page.
 
 **Note:**
-You can only configure the default values of **Abandoned Cart** and **Wishlist remind** template types.
+You can only configure the default values of **Abandoned Cart** and **Wishlist remind** Template types.
 
 ## Adding a new Template type
 Click the **Add New** button to open the **New Template Type** page.  See [Adding a new Template type](Adding a new Template type) for more details.
-
-
-
-
 
 ***Next page:***  
 [Editing Template types](Editing Template Types)
