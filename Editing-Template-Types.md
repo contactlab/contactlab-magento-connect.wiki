@@ -12,7 +12,7 @@ sdksdfksnf
 
 ## Related Pages:
 
-- [Template Types](Template Types)
+- [Template types](Template Types)
 - [Managing Recurring emails](Managing Recurring emails)
 - [Template information](Template information)
 - [Product templates](Product templates)
