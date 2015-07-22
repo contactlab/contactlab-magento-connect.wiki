@@ -1,8 +1,8 @@
 # Editing Template types
 
-![Edit Template type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Edit_Template_Type.png)
+![Edit Template Type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Edit_Template_Type.png)
 
-**Figure 47: The Edit Template type page**
+**Figure 47: The Edit Template Type page**
 
 
 sdksdfksnf
