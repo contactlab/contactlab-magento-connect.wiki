@@ -2,7 +2,7 @@
 
 ![Queue parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Queue_Params.png)
 
-**Figure 12: The Queue parameters dialog on the Magento to ContactLab Configuration page**
+**The Queue parameters dialog on the Magento to ContactLab Configuration page**
 
 The **Queue parameters** dialog allows you to define the queue settings for Magento to ContactLab synchronization operations, if the export process fails. All intervals are in minutes. 
 
