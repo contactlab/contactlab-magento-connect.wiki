@@ -6,7 +6,7 @@ The **Recurring Email – Wishlist Remind** page is used to configure reminder e
 
 ![Wishlist remind dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Wishlist_Remind.png)
 
-**Figure 23: The Wishlist remind dialog on the Recurring Email – Wishlist Remind page**
+**The Wishlist remind dialog on the Recurring Email – Wishlist Remind page**
 
 The **Wishlist remind** dialog allows you to define the parameters that are applied to wish list reminder emails.
 
