@@ -6,6 +6,8 @@
 
 The **Cron Configuration example** dialog displays a Cron configuration that is used to manage Magento to ContactLab synchronization jobs. This example shows an export subscriber job that is configured to run every day at 21:30.
 
+You can review the Cron configuration on the [Cron configuration check](Cron configuration check) page.
+
 ***Next page:***  
 [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 
@@ -25,6 +27,7 @@ The **Cron Configuration example** dialog displays a Cron configuration that is 
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
 - [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
 - [Cron configuration](Cron configuration)
+- [Cron configuration check](Cron configuration check)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
