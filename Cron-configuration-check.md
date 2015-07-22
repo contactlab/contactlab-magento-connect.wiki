@@ -4,7 +4,7 @@
 
 **Figure 45: The Cron configuration check page**
 
-The Cron configuration can be viewed by selecting **Newsletter** > **ContactLab** > **Cron configuration check** in the **Magento Admin Panel** main menu.
+You can view the the Cron configuration by selecting **Newsletter** > **ContactLab** > **Cron configuration check** in the **Magento Admin Panel** main menu.
 
 The **Cron configuration check** page displays:
 
