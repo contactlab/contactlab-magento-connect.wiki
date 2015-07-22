@@ -2,7 +2,7 @@
 
 ![Edit Template Type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Edit_Template_Type.png)
 
-**Figure 47: The Edit Template Type page**
+**The Edit Template Type page**
 
 The Edit Template Type page allows you to change the settings that are applied to the selected Template type. Changes are applied to all templates that are based on the appropriate type.
 
