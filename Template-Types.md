@@ -5,7 +5,7 @@ You can view the available template types by selecting **Newsletter** > **Contac
 
 
 ***Next page:***  
-[Editing Template Types](Editing Template Types)
+[Editing Template types](Editing Template Types)
 
 ----------
 
