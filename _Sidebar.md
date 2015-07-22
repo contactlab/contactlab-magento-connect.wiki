@@ -57,6 +57,7 @@
 [Debug extraction queries](Debug extraction queries)  
 [**Template types**](Template Types)  
 [Editing Template types](Editing Template Types)  
+[Adding a new Template type](Adding a new Template type)  
 
 **Reference:**  
 [**Plug-in overview**](Plug in overview)  
