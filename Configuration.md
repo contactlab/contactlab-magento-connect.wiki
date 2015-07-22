@@ -2,7 +2,7 @@
 
 ![ContactLab entry](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Config_Panel.png)
 
-**Figure 1: The CONTACTLAB entry in the Magento Configuration panel**
+**The CONTACTLAB entry in the Magento Configuration panel**
 
 ## Pages and dialogs
 The **CONTACTLAB** entry in the **Magento Configuration** panel provides access to a number of pages where you can configure the plug-in. Most of these pages include dialogs, which have a series of editable fields where you can make selections, or enter data as required. The following pages and dialogs are available:
