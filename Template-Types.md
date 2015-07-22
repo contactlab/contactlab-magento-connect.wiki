@@ -4,7 +4,7 @@
 
 **Figure 46: The Template types page**
 
-You can view, edit and create new template types by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
+You can view and edit  template types, and create new ones, by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
 
 The **Template types** page displays a list of available types. You can:
 
@@ -24,10 +24,23 @@ Each row displays:
 -   The code for the Template type
 -   Whether the Template type is defined by the system
 -   The do not disturb (Dnd) period length
--   The do not disturb (Dnd) maximum mail number 
+  - The period of time, in days, over which mailings count towards the **Dnd max mail number**
+-   The do not disturb (Dnd) maximum mail number
+  - The maximum number of mailings that can be sent to a single recipient within the **DND period length**
 -   Whether Cron execution is enabled for the Template type
 -   A link to the appropriate page to configure the default values, if available
 
+## Editing a Template type
+Click the appropriate Template type to open the **Edit Template Type** page. See [Editing Template types](Editing Template Types) for more details.
+
+## Configuring the default values for a emplate type
+Click the **Configure** link in the template type row to open the appropriate page.
+
+**Note:**
+You can only configure the default values of **Abandoned Cart** and **Wishlist remind** template types.
+
+## Adding a new Template type
+Click the **Add New** button to open the **New Template Type** page.  See [Adding a new Template type](Adding a new Template type) for more details.
 
 
 
