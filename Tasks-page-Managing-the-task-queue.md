@@ -5,7 +5,7 @@ You can view  and manage the task queue by selecting **Newsletter** > **ContactL
 
 ![Tasks page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Tasks.png)
 
-**Figure 24: The Tasks page**
+**The Tasks page**
 
 The **Tasks** page displays a list of queued tasks. You can:
 
