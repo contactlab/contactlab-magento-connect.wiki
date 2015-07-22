@@ -2,7 +2,7 @@
 
 ![Template types page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Types.png)
 
-**Figure 46: The Template types page**
+**The Template types page**
 
 You can view and edit  template types, and create new ones, by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
 
