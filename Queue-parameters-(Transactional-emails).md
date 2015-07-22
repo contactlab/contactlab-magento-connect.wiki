@@ -2,7 +2,7 @@
 
 ![Queue parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/TransMail_Queue_Params.png)
 
-**Figure 17: The Queue parameters dialog on the Transactional emails page**
+**The Queue parameters dialog on the Transactional emails page**
 
 The **Queue parameters** dialog allows you to define the queue settings for Transactional emails, if the process fails. All intervals are in minutes. 
 
