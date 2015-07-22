@@ -1,4 +1,4 @@
-# Editing Template Types
+# Editing Template types
 
 sdksdfksnf
 
