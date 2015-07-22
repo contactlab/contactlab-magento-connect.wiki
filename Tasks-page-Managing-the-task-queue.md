@@ -1,5 +1,5 @@
 # Tasks page - Managing the task queue
-The task queue can be monitored and managed by selecting **Newsletter** > **ContactLab** > **Tasks** in the **Magento Admin Panel** main menu.
+You can view  and manage the task queue by selecting **Newsletter** > **ContactLab** > **Tasks** in the **Magento Admin Panel** main menu.
 
 ## Task queue operations
 
