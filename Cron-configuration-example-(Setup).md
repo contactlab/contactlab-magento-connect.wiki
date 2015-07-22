@@ -39,6 +39,7 @@ See [Cron configuration](Cron configuration) for the configuration details relat
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
 - [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
 - [Cron configuration](Cron configuration)
+- [Cron configuration check](Cron configuration check)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
