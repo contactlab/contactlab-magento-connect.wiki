@@ -20,7 +20,7 @@ The code name of the Template type.
 Automatically set to **Custom**.
 
 #### Enable for Cron execution
-Defines the default Cron execution setting for new templates based on this Template type.
+Defines the default Cron execution setting for templates based on this Template type.
 
 ### Do not disturb values panel
 
