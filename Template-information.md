@@ -41,7 +41,7 @@ If you select **Generic template**, the **Customer filter options** panel is hid
 
 See [Generic email campaign](Generic email campaign) for more details.
 
-The selected template type is also used to manage the product snippets that are used in the template.
+The selected template type is also used to manage the product snippets that are used in the template. You can see the available template types by
 
 ### Template (html format)
 Defines the template text in html.
