@@ -4,13 +4,27 @@
 
 **Figure 46: The New Template Type page**
 
-The New Template Type page allows you to define new Template types.
+The New Template Type page allows you to define additonal Template types.
 
 ## Available fields
 
-Template type name
+### Template Type Information
 
+#### Template type name
+The name of the Template type.
 
+#### Code of template type
+The code name of the Template type.
+
+#### Is a system defined type
+Automatically set to **Custom**.
+
+#### Enable for Cron execution
+Defines the default setting for new templates based on this Template type.
+
+### Do not disturb values
+
+#### Dnd period length
 
 ***Next page:***  
 [ContactLab Connect Plug-in for Magento Integration](Home)
