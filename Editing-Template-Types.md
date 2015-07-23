@@ -6,7 +6,7 @@
 
 The Edit Template Type page allows you to change the settings that are applied to the selected Template type. Changes are applied to all templates that are based on the appropriate type.
 
-If you select a user created Template type, you can also use the **Delete Template Type** button to permanently remove the Template type. All templates that are based on the Template type are also deleted.
+If you select a user created Template type, you can permanently remove it by clicking the **Delete Template Type** button. If, however, a child template exists, the Template type cannot be deleted.
 
 **Note:**  
 If you try to edit a system defined Template type, you can only change:
