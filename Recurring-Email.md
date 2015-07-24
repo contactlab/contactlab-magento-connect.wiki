@@ -6,7 +6,7 @@ The **Recurring Email** page is used to configure the options that are common to
 
 It is subdivided into the following dialogs:
 
-- [Template configuration](Template configuration)
+- [Templates configuration](Template configuration)
 - [Generic email campaign](Generic email campaign)
 - [XML Delivery parameters](XML Delivery parameters)
 - [XML Delivery queue](XML Delivery Queue)
@@ -18,7 +18,7 @@ It is subdivided into the following dialogs:
 
 ## Related Pages:
 
-- [Template configuration](Template configuration)
+- [Templates configuration](Template configuration)
 - [Generic email campaign](Generic email campaign)
 - [XML Delivery parameters](XML Delivery parameters)
 - [XML Delivery queue](XML Delivery Queue)
