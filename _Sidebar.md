@@ -34,7 +34,7 @@
 [XML Delivery parameters](XML Delivery parameters)  
 [XML Delivery queue](XML Delivery Queue)  
 [**Recurring Email – Abandoned Cart**](Recurring Email – Abandoned Cart)  
-[**Recurring Email – Wishlist Remind**](Recurring Email – Wishlist Remind)  
+[**Recurring Email – Wishlist Reminder**](Recurring Email – Wishlist Remind)  
 [**Cron configuration**](Cron configuration)  
 [Cron configuration check](Cron configuration check)  
 [**Queue options**](Queue options)  
