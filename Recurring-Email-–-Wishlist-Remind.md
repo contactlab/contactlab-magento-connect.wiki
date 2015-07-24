@@ -1,28 +1,28 @@
-# Recurring Email – Wishlist Remind
+# Recurring Email – Wishlist Reminder
 
-The **Recurring Email – Wishlist Remind** page is used to configure reminder email settings for customers who have set up a wish list. You can adjust the default settings as required. The page only contains the **Wishlist remind** dialog.
+The **Recurring Email – Wishlist Reminder** page is used to configure reminder email settings for customers who have set up a wish list. You can adjust the default settings as required. The page only contains the **Wishlist Reminder** dialog.
 
-## Wishlist remind
+## Wishlist Reminder
 
-![Wishlist remind dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Wishlist_Remind.png)
+![Wishlist Reminder dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Wishlist_Remind.png)
 
-**The Wishlist remind dialog on the Recurring Email – Wishlist Remind page**
+**The Wishlist Reminder dialog on the Recurring Email – Wishlist Reminder page**
 
-The **Wishlist remind** dialog allows you to define the parameters that are applied to wish list reminder emails.
+The **Wishlist Reminder** dialog allows you to define the parameters that are applied to wish list reminder emails.
 
 ## Available fields
 
-### Enable Wishlist remind
-If one or more **Wishlist Remind** templates have been configured, and **Yes** is selected, Wishlist remind emails using ContactLab **XML Delivery** are enabled. See [Template information](Template information) for more details.
+### Enable Wishlist Reminder
+If one or more **Wishlist Remind** templates have been configured, and **Yes** is selected, Wishlist Reminder emails using ContactLab **XML Delivery** are enabled. See [Template information](Template information) for more details.
 
-### Send Wishlist remind email to non-subscribed customers
-If **Yes** is selected, Wishlist remind emails are also sent to customers who do not subscribe to the newsletter. 
+### Send Wishlist Reminder email to non-subscribed customers
+If **Yes** is selected, Wishlist Reminder emails are also sent to customers who do not subscribe to the newsletter. 
 
 ### Minimum number of minutes before sending a Wishlist Reminder email
-The minimum delay before Wishlist remind emails are sent. 
+The minimum delay before Wishlist Reminder emails are sent. 
 
 ### Maximum number of minutes before sending a Wishlist Reminder email
-The maximum delay before Wishlist remind emails are sent.
+The maximum delay before Wishlist Reminder emails are sent.
 
 ### Wishlist minimum value
 The minimum wishlist monetary value before emails are sent.
