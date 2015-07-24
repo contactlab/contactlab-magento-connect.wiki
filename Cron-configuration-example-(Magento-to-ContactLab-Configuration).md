@@ -25,7 +25,7 @@ You can review the Cron configuration on the [Cron configuration check](Cron con
 - [Transactional emails](Transactional emails)
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 - [Cron configuration](Cron configuration)
 - [Cron configuration check](Cron configuration check)
 
