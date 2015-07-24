@@ -23,6 +23,10 @@ To configure a template for **XML Delivery**, click the appropriate template ent
 - [Cron information](Cron information)  
   Options that define the automated sending process.
 
+The same panels must be completed on the **New Newsletter Template** page, which can be opened by clicking the **Add New Template** button.
+
+
+
 ***Next page:***  
 [Template information](Template information)
 
