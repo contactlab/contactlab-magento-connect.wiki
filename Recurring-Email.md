@@ -27,7 +27,7 @@ It is subdivided into the following dialogs:
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Transactional emails](Transactional emails)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 - [Managing Recurring emails](Managing Recurring emails)
 
 ### Other links:
