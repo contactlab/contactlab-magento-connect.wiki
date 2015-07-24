@@ -24,7 +24,7 @@ Follow the links below for a detailed guide to installing, configuring, and usin
 - [Transactional emails](Transactional emails)
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 - [Cron configuration](Cron configuration)
 - [Queue options](Queue options)
 - [Tasks page - Managing the task queue](Tasks page Managing the task queue)
