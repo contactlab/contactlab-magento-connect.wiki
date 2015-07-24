@@ -12,7 +12,7 @@ It is subdivided into the following dialogs:
 - [XML Delivery queue](XML Delivery Queue)
 
 ***Next page:***  
-[Template configuration](Template configuration)
+[Templates configuration](Template configuration)
 
 ----------
 
