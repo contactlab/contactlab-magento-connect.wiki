@@ -42,7 +42,7 @@ Take into account the value ***and*** the number of products, or take into accou
 The defined options are used as the default values for all **Abandoned Cart** templates that are created.
 
 ***Next page:***  
-[Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+[Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 
 ----------
 
@@ -54,7 +54,7 @@ The defined options are used as the default values for all **Abandoned Cart** te
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Transactional emails](Transactional emails)
 - [Recurring Email](Recurring Email)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
