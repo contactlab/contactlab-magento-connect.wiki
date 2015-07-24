@@ -21,7 +21,7 @@ The date when the template is disabled and no longer used to send email automati
 Send delay, in minutes, after the template is queued (optional).
 
 ### Priority
-If more than one valid template is available for **Abandoned cart** or **Wishlist remind** recurring emails, the template with the highest priority is used first.
+If more than one valid template is available for **Abandoned Cart** or **Wishlist Reminder** recurring emails, the template with the highest priority is used first.
 
 You can review the Cron configuration on the [Cron configuration check](Cron configuration check) page.
 
@@ -45,7 +45,7 @@ You can review the Cron configuration on the [Cron configuration check](Cron con
 - [Transactional emails](Transactional emails)
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 - [Cron configuration check](Cron configuration check)
   
 ### Other links:
