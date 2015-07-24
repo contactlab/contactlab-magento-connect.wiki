@@ -35,7 +35,7 @@ Select the template type:
 
 If you select **Abandoned cart** or **Wishlist remind**, the **Customer filter options** panel displays the customer collection-related settings, which are defined in the appropriate recurring email configuration page. You also have the option to automatically activate Cron.
 
-See [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart) or [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind) for more details.
+See [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart) or [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind) for more details.
 
 If you select **Generic template**, the **Customer filter options** panel is hidden and Cron is deactivated. See [Generic email campaign](Generic email campaign) for more details.
 
@@ -79,7 +79,7 @@ If **Yes** is selected, the template is used to send test email, Cron is disable
 - [Transactional emails](Transactional emails)
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
