@@ -7,7 +7,7 @@ The **Setup** page is used to configure the basic operating parameters of the pl
 - [SOAP configuration](SOAP configuration)
 - [SOAP options](SOAP options)
 - [Behavior](Behavior)
-- [Error notify email](Error notify email)
+- [Error notification email](Error notify email)
 - [Cron configuration example](Cron configuration example (Setup))
 
 ***Next page:***  
