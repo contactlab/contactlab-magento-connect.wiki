@@ -22,7 +22,7 @@ If **Yes** is selected, emails are also sent to customers who do not subscribe t
 ## Related Pages:
 
 - [Recurring Email](Recurring Email)
-- [Template configuration](Template configuration)
+- [Templates configuration](Template configuration)
 - [XML Delivery parameters](XML Delivery parameters)
 - [XML Delivery queue](XML Delivery Queue)
 - [Setup (plug in)](Setup (plug in))
@@ -30,7 +30,7 @@ If **Yes** is selected, emails are also sent to customers who do not subscribe t
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Transactional emails](Transactional emails)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 - [Managing Recurring emails](Managing Recurring emails)
   
 ### Other links:
