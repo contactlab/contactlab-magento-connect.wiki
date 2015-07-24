@@ -30,10 +30,10 @@ The minimum wishlist monetary value before emails are sent.
 ### Wishlist maximum value
 The maximum wishlist monetary  value before emails are sent.
 
-### Wishlist minimum item number
+### Minimum number of items in wishlist
 The minimum number of products in the wishlist before emails are sent.
 
-### Wishlist maximum item number
+### Maximum number of items in wishlist
 The maximum number of products in the wishlist before emails are sent.
 
 ### And/or conditions value
