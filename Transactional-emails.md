@@ -16,7 +16,7 @@ The **Transactional emails** page is used to configure transactional emails that
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
