@@ -34,8 +34,8 @@ The **CONTACTLAB** entry in the **Magento Configuration** panel provides access 
   - XML Delivery queue
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
   - Abandoned cart
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
-  - Wishlist remind
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+  - Wishlist Reminder
 
 ### [GLOBAL] or [STORE VIEW] indicator
 Positioned to the right of every editable field in a dialog is a **[GLOBAL]** or **[STORE VIEW]** indicator. This shows whether the field is applied globally, or only used for the appropriate store view. The indicators are for information purposes only. You cannot change the displayed state.
