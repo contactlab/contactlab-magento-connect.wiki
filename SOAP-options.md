@@ -41,7 +41,7 @@ See [Queue options](Queue options) for more details.
 - [File Transfer configuration](File Transfer Configuration)
 - [SOAP configuration](SOAP configuration)
 - [Behavior](Behavior)
-- [Error notify email](Error notify email)
+- [Error notification email](Error notify email)
 - [Cron configuration example](Cron configuration example (Setup))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
