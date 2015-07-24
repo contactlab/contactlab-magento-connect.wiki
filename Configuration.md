@@ -13,7 +13,7 @@ The **CONTACTLAB** entry in the **Magento Configuration** panel provides access 
   - SOAP configuration
   - SOAP options
   - Behavior
-  - Error notify email
+  - Error notification email
   - Cron configuration example
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
   - Setup
