@@ -69,7 +69,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
   - [Transactional email configuration](Transactional email configuration)
   - [Queue parameters](Queue parameters (Transactional emails))
 - [Recurring Email](Recurring Email)
-  - [Template configuration](Template configuration)
+  - [Templates configuration](Template configuration)
   - [Generic email campaign](Generic email campaign)
   - [XML Delivery parameters](XML Delivery parameters)
   - [XML Delivery queue](XML Delivery Queue)
