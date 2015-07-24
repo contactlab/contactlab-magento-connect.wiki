@@ -30,7 +30,7 @@ Enter the number of check attempts.
 ## Related Pages:
 
 - [Recurring Email](Recurring Email)
-- [Template configuration](Template configuration)
+- [Templates configuration](Template configuration)
 - [Generic email campaign](Generic email campaign)
 - [XML Delivery parameters](XML Delivery parameters)
 - [Setup](Setup (plug in))
@@ -38,7 +38,7 @@ Enter the number of check attempts.
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Transactional emails](Transactional emails)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
