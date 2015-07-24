@@ -32,7 +32,7 @@ Provided to you when you set-up ContactLab.
 - [File Transfer configuration](File Transfer Configuration)
 - [SOAP options](SOAP options)
 - [Behavior](Behavior)
-- [Error notify email](Error notify email)
+- [Error notification email](Error notify email)
 - [Cron configuration example](Cron configuration example (Setup))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
