@@ -15,7 +15,7 @@ If **Yes** is selected, and an existing newsletter subscriber becomes a customer
 If the **Delete subscription if user does not confirm** field is set to **Yes**, you can select **Yes** here to send an unsubscribed notification email to the customer. 
 
 ***Next page:***  
-[Error notify email](Error notify email)
+[Error notification email](Error notify email)
 
 ----------
 
@@ -26,7 +26,7 @@ If the **Delete subscription if user does not confirm** field is set to **Yes**,
 - [File Transfer configuration](File Transfer Configuration)
 - [SOAP configuration](SOAP configuration)
 - [SOAP options](SOAP options)
-- [Error notify email](Error notify email)
+- [Error notification email](Error notify email)
 - [Cron configuration example](Cron configuration example (Setup))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
