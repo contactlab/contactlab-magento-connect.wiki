@@ -8,7 +8,7 @@ The **Recurring Email – Wishlist Reminder** page is used to configure reminder
 
 **The Wishlist Reminder dialog on the Recurring Email – Wishlist Reminder page**
 
-The **Wishlist Reminder** dialog allows you to define the parameters that are applied to wish list reminder emails.
+The **Wishlist Reminder** dialog allows you to define the parameters that are applied to Wishlist Reminder emails.
 
 ## Available fields
 
