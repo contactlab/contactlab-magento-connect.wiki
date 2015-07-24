@@ -64,7 +64,7 @@ This is the __cls*N* flag name of the Contact table in the ContactLab database. 
 ### Remote path for export
 The default setting is **incoming/updater**.
 
-### Data updater config identifier
+### DataUpdater configuration ID
 Provided to you when you set-up ContactLab (*ID DataUpdater*).
 
 ### Source identifier
