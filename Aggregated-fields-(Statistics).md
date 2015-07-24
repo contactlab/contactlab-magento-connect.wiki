@@ -29,16 +29,16 @@ Statistic        |Meaning
 
 The following fields are used if the statistic generation process fails:
 
-### Interval between statistic clear attempts
+### Interval between clear statistics attempts
 Enter the delay, in minutes, before the system tries to clear the statistics again.
 
-### Number of statistic clear attempts
+### Number of clear statistics attempts
 Enter the number of clear attempts.
 
-### Interval between statistic fill attempts
+### Interval between fill statistics attempts
 Enter the delay, in minutes, before the system tries to fill the statistics again.
 
-### Number of statistic fill attempts
+### Number of fill statistics attempts
 Enter the number of fill attempts.
 
 See [Queue options](Queue options) for more details.
