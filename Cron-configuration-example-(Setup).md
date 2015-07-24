@@ -9,7 +9,7 @@ Magento allows you to schedule custom tasks, in XML format, in a similar way to 
 -   Run the queue every minute
 -   Clear older completed tasks from the queue
 -   Send an alert email if an error occurs during data exchange
--   Scan Recurring Email templates, to check for pending abandoned cart or wishlist remind emails
+-   Scan Recurring Email templates, to check for pending abandoned cart or wishlist reminder emails
 
 Two other Cron jobs should be configured manually:
 
@@ -31,13 +31,13 @@ See [Cron configuration](Cron configuration) for the configuration details relat
 - [SOAP configuration](SOAP configuration)
 - [SOAP options](SOAP options)
 - [Behavior](Behavior)
-- [Error notify email](Error notify email)
+- [Error notification email](Error notify email)
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Transactional emails](Transactional emails)
 - [Recurring Email](Recurring Email)
 - [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Remind](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
 - [Cron configuration](Cron configuration)
 - [Cron configuration check](Cron configuration check)
 
