@@ -13,7 +13,7 @@ See [Queue options](Queue options) for more details.
 ### Interval between import attempts
 Enter the delay before the system tries to import again.
 
-### Total number of import attempts
+### Number of import attempts
 Enter the number of import attempts.
 
 ***Next page:***  
