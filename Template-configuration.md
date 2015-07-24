@@ -1,10 +1,10 @@
-# Template configuration
+# Templates configuration
 
-![Template configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_Temp_Config.png)
+![Template configurations dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_Temp_Config.png)
 
-**The Template configuration dialog on the Recurring Email page**
+**The Templates configuration dialog on the Recurring Email page**
 
-The **Template configuration** dialog allows your system administrator to configure ContactLab **XML Delivery** to send campaigns for the selected store using Cron.
+The **Templates configuration** dialog allows your system administrator to configure ContactLab **XML Delivery** to send campaigns for the selected store using Cron.
 
 ## Available fields
 
