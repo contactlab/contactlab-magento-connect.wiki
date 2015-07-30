@@ -1,7 +1,6 @@
 # Transactional email configuration
 
-![Transactional email configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/TransMail_Trans_Mail_Con.png)
-
+![Transactional email configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/TransMail_Trans_Mail_Con.png)  
 **The Transactional email configuration dialog on the Transactional emails page**
 
 The **Transactional email configuration** dialog allows you to enable Transactional emails and configure the SMTP server.
