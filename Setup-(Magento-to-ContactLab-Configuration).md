@@ -1,7 +1,6 @@
 # Setup
 
-![Setup dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Setup.png)
-
+![Setup dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Setup.png)  
 **The Setup dialog on the Magento to ContactLab Configuration page**
 
 The **Setup** dialog allows you to enable the **ContactLab Subscribers** module, and complete the basic Magento to ContactLab configuration tasks.
@@ -27,7 +26,7 @@ There are three options that determine the subscriber data that is exported:
 - Always all subscribers 
 - All subscribers only for the next export 
 - Only modified subscribers since last export
-  - If selected, the last export date can be modified to re-export these subscribers. 
+  - If selected, the last export date can be modified to re-export these subscribers 
 
 See [Export operation details](Export operation details) for more information.
 
