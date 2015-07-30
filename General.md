@@ -1,7 +1,6 @@
 # General
 
-![General dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_General.png)
-
+![General dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_General.png)  
 **The General dialog on the ContactLab Setup page**
 
 The **General** dialog allows you to:
