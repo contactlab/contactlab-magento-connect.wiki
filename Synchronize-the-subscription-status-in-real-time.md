@@ -2,16 +2,14 @@
 
 ## ContactLab to Magento
 
-![Subscriber Requests](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Subscriber_Request.png)
-
+![Subscriber Requests](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Subscriber_Request.png)  
 **Subscriber requests and subscription status data flow** 
 
 If **Receive subscription states using SOAP calls** has been enabled under **CONTACTLAB** > **Setup** > **SOAP options**, every time a user reviews their account information, Magento checks the subscription status in the ContactLab database with a SOAP call. If the user is not yet included in the  ContactLab database, or if a network error occurs during server communications, the Magento local subscription value is shown.
 
 ## Magento to ContactLab
 
-![Subscriber Updates](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Subscriber_Updates.png)
-
+![Subscriber Updates](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Subscriber_Updates.png)  
 **Subscriber updates and subscription status data flow** 
 
 A user can update their subscription status to subscribe or unsubscribe in the Magento account page. If **Set subscription states using SOAP calls** has been enabled under **CONTACTLAB** > **Setup** > **SOAP options**, a SOAP call to the ContactLab database updates the status of the subscriber.
