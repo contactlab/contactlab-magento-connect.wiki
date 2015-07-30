@@ -49,8 +49,7 @@ See [Magento to ContactLab Configuration](Magento to ContactLab Configuration) f
 
 ## Queue and run the export
 
-![Import/export subscribers panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Import_Export_Panel.png)
-
+![Import/export subscribers panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Import_Export_Panel.png)  
 **The Import/export subscribers panel on the Tasks page** 
 
 To manually queue the export, do the following:
