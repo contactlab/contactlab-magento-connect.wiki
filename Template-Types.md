@@ -1,12 +1,11 @@
 # Template types
 
-![Template types page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Types.png)
+![Template types page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Types.png)  
+**The Template Types page**
 
-**The Template types page**
+You can view and edit template types, and create new ones, by selecting **Newsletter** > **ContactLab** > **Template Types** in the **Magento Admin Panel** main menu.
 
-You can view and edit  template types, and create new ones, by selecting **Newsletter** > **ContactLab** > **Template types** in the **Magento Admin Panel** main menu.
-
-The **Template types** page displays a list of available types. You can:
+The **Template Types** page displays a list of available types. You can:
 
 - View all template types
 - Filter the list
@@ -33,7 +32,7 @@ Each row displays:
 ## Editing a Template type
 Click the appropriate Template type to open the **Edit Template Type** page. See [Editing Template types](Editing Template Types) for more details.
 
-## Configuring the default values for a emplate type
+## Configuring the default values for a template type
 Click the **Configure** link in the Template type row to open the appropriate page.
 
 **Note:**
