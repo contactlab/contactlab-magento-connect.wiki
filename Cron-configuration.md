@@ -23,7 +23,7 @@ To configure Cron jobs, edit the **local.xml** file in the **app/etc** folder of
 Using the same syntax as the GNU/Linux *crontab*, specify in the **cron_expr** tag how often and when the job will start. In this example:
 
 - The export of subscribers is scheduled every 30 minutes, throughout the day
-- The import operation is performed every day at 2:30 a.m.
+- The import operation is performed every day at 2:30 AM.
 
 **Note:**  
 The optional **store** tag with the value 1, ensures that the subscribers export is only generated for the store with the ID: 1.
