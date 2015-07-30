@@ -23,10 +23,10 @@ Defines the default Cron execution setting for templates based on this Template 
 
 ### Do not disturb values panel
 
-#### Dnd period length
-The period of time, in days, over which mailings count towards the **Dnd max mail number**.
+#### DND period length
+The period of time, in days, over which mailings count towards the **DND max mail number**.
 
-#### Dnd max mail number
+#### DND max mail number
 The maximum number of mailings that can be sent to a single recipient within the **DND period length**.
 
 ***Next page:***  
