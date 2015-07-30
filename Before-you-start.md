@@ -15,7 +15,7 @@ You need the following:
 
 - The appropriate administrator access permissions to be able to use the Magento admin panel  
 - The Cron task must be configured correctly on your Web server  
-  See [http://www.magentocommerce.com/wiki/1_-_installation_and_configuration/how_to_setup_a_cron_job](http://www.magentocommerce.com/wiki/1_-_installation_and_configuration/how_to_setup_a_cron_job) for more details. 
+  See the [Magento Community Edition User Guide​](http://merch.docs.magento.com/ce/user_guide/Magento_Community_Edition_User_Guide.html#system-operations/cron.html%3FTocPath%3DSystem%2520Operations%7CSystem%2520Tools%7C_____5​) for more details. 
 
 ***Next page:***  
 [Installation](Installation)
