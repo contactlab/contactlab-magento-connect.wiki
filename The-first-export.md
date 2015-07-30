@@ -63,8 +63,7 @@ To run the export if Cron has not been configured for Magento:
 
 Once the task is complete, check the status by clicking the corresponding row in the **Tasks** table to open the **Events** page.
 
-![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)
-
+![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)  
 **The Events page** 
 
 See [Tasks page - Managing the task queue](Tasks page Managing the task queue), [Events page](Events page) and [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
