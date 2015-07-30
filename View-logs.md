@@ -1,7 +1,6 @@
 # View logs
 
-![Logs page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Logs.png)
-
+![Logs page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Logs.png)  
 **The Logs page**
 
 The **Logs** page can be accessed by selecting **Newsletter** > **ContactLab** > **Logs** in the **Magento Admin Panel** main menu.
