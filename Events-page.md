@@ -1,7 +1,6 @@
 # Events page
 
-![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)
-
+![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)  
 **The Events page**
 
 If you click on a queued task on the **Task** page, the **Events** page displays. The **Events** page includes all events that are related to the selected task instance.
