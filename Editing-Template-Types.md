@@ -1,7 +1,6 @@
 # Editing Template types
 
-![Edit Template Type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Edit_Template_Type.png)
-
+![Edit Template Type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Edit_Template_Type.png)  
 **The Edit Template Type page**
 
 The Edit Template Type page allows you to change the settings that are applied to the selected Template type. Changes are applied to all templates that are based on the appropriate type.
@@ -12,8 +11,8 @@ If you select a user created Template type, you can permanently remove it by cli
 If you try to edit a system defined Template type, you can only change:
 
 - The Template type name
-- The Dnd period length
-- The Dnd max mail number
+- The DND period length
+- The DND max mail number
 
 You cannot delete a system defined Template type.
 
