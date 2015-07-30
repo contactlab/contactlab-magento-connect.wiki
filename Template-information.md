@@ -53,7 +53,7 @@ Allows you to select whether the email will be sent as html, text, or both.
 Defines the CSS to be used for html.
 
 ### Send to test recipients
-If **Yes** is selected, the template is used to send test email, Cron is disabled, and you must manually queue the task. See [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details
+If **Yes** is selected, the template is used to send test email, Cron is disabled, and you must manually queue the task. See [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
 
 ***Next page:***  
 [Product templates](Product templates)
