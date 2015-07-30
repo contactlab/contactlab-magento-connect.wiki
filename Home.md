@@ -10,11 +10,11 @@ This guide describes how to use the **ContactLab Connect** plug-in to integrate 
 These pages provide three levels of information:
 
 - A **[Quick Start Guide](Quick Start Guide)** 
-  - Includes basic installation and quick start steps only. 
+  - Includes basic installation and quick start steps only 
 - A full **[User Guide](User Guide)** 
-  - Provides full installation, configuration, debugging and day-to-day operational details.
+  - Provides full installation, configuration, debugging and day-to-day operational details
 - Reference material 
-  - Further information **[about the plug-in](Plug in overview)** and its use.
+  - Further information **[about the plug-in](Plug in overview)** and its use
 
 Each page has a **Related Pages** section with links to other relevant topics in the guide.
 
