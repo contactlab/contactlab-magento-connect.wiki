@@ -1,7 +1,6 @@
 # XML Delivery queue
 
-![XML Delivery queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Queue.png)
-
+![XML Delivery queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Queue.png)  
 **The XML Delivery queue dialog on the Recurring Email page**
 
 The **XML Delivery queue** dialog allows you to define the queue settings for **XML Delivery**, if the process fails. All intervals are in minutes.
