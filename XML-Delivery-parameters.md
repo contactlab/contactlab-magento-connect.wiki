@@ -1,7 +1,6 @@
 # XML Delivery parameters
 
-![XML Delivery parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Params.png)
-
+![XML Delivery parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Params.png)  
 **The XML Delivery parameters dialog on the Recurring Email page**
 
 The **XML Delivery parameters** dialog allows you to configure the ContactLab **XML Delivery** authentication parameters.
