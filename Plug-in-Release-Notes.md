@@ -1,7 +1,6 @@
 # Plug-in Release Notes
 
-![Release Notes page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Release_Notes.png)
-
+![Release Notes page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Release_Notes.png)  
 **The Release Notes page** 
 
 You can view the plug-in **Release Notes** by going to **Newsletter** > **ContactLab** > **Release notes**.
