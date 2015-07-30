@@ -1,7 +1,6 @@
 # SOAP options
 
-![SOAP options dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_SOAP_Options.png)
-
+![SOAP options dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_SOAP_Options.png)  
 **The SOAP options dialog on the ContactLab Setup page**
 
 The **SOAP options** dialog allows you to enable or disable synchronous calls to ContactLab, to:
