@@ -1,7 +1,6 @@
 # Aggregated fields (Statistics)
 
-![Aggregated fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Agg_Fields_Stats.png)
-
+![Aggregated fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Agg_Fields_Stats.png)  
 **The Aggregated fields (Statistics) dialog on the Magento to ContactLab Configuration page**
 
 The **Aggregated fields (Statistics)** dialog allows you to export newsletter subscriber statistics for two different time periods, for example, daily and weekly.
@@ -20,12 +19,12 @@ The following table shows an example of the statistics that are calculated with 
 
 Statistic        |Meaning                                           
 -----------------|---------------------------------------------------
-**period1_amount**   | Total number of closed orders during the day     
-**period1_products** | Number of products during the day                
-**period1_orders**   | Number of orders during the day                  
-**period2_amount**   | Total number of closed orders in the last 30 days 
-**period2_products** | Number of products in the last 30 days            
-**period2_orders**   | Number of orders in the last 30 days              
+**period1_amount**   | Total number of closed orders during the day.     
+**period1_products** | Number of products during the day.                
+**period1_orders**   | Number of orders during the day.                  
+**period2_amount**   | Total number of closed orders in the last 30 days. 
+**period2_products** | Number of products in the last 30 days.            
+**period2_orders**   | Number of orders in the last 30 days.              
 
 The following fields are used if the statistic generation process fails:
 
