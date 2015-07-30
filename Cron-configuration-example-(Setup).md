@@ -1,7 +1,6 @@
 # Cron configuration example
 
-![Cron configuration example dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Cron_Config.png)
-
+![Cron configuration example dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Cron_Config.png)  
 **The Cron configuration example dialog on the ContactLab Setup page**
 
 Magento allows you to schedule custom tasks, in XML format, in a similar way to the UNIX Cron tab style. A selection of Cron jobs are already configured:
