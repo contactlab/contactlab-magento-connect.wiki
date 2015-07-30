@@ -1,7 +1,6 @@
 # SOAP configuration
 
-![SOAP configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_SOAP_Config.png)
-
+![SOAP configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_SOAP_Config.png)  
 **The SOAP configuration dialog on the ContactLab Setup page**
 
 The **SOAP configuration** dialog allows you to set up event synchronization and real-time operations between Magento and ContactLab, which are managed using SOAP calls.
