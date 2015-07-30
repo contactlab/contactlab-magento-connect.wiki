@@ -11,7 +11,7 @@ Carry out these checks, before starting the export process:
 Do the following:
 
 1. Open the  **ContactLab** > **Setup** page. 
-2. Check the settings in the **File Transfer configuration** dialog and the **SOAP configuration** dialog
+2. Check the settings in the **File Transfer configuration** dialog and the **SOAP configuration** dialog.
 
 See [Setup](Setup (plug in)) for more details.
 
@@ -30,7 +30,7 @@ See **UK table** under [Tasks page - Manually queuing tasks](Tasks page Manually
 Do the following:
 
 1. Open the **Newsletter** > **ContactLab** > **Tasks** page in the **Magento Admin Panel** main menu.
-2. Click **Fill statistics** on the **Import/export subscribers** panel, positioned towards the bottom of the **Tasks** page
+2. Click **Fill statistics** on the **Import/export subscribers** panel, positioned towards the bottom of the **Tasks** page.
 
 See **Import/export subscribers** under [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
 
