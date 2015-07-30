@@ -1,7 +1,6 @@
 # Cron Information
 
-![Cron Information panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Cron_Information.png)
-
+![Cron Information panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Cron_Information.png)  
 **The Cron Information panel** 
 
 The **Cron Information** panel is used to configure the parameters that define how Cron is used to automatically send emails. 
