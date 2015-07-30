@@ -1,7 +1,6 @@
 # Manage queue
 
-![Manage queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/CtoM_Manage_Queue.png)
-
+![Manage queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/CtoM_Manage_Queue.png)  
 **The Manage queue dialog on the ContactLab to Magento Configuration page**
 
 The **Manage queue** dialog allows you to define the queue settings for ContactLab to Magento synchronization operations, if the import process fails. All intervals are in minutes. 
