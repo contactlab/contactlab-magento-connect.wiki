@@ -1,7 +1,6 @@
 # Customer filter options
 
-![Customer filter options panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Customer_Filter.png)
-
+![Customer filter options panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Customer_Filter.png)  
 **The Customer filter options panel** 
 
 The **Customer filter options** panel is used to configure the parameters that define whether an email should be sent to a customer. If **Generic template** is selected as the **Template type** in the **Template information** panel, the Customer filter options panel is not available.
