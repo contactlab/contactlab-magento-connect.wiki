@@ -1,7 +1,6 @@
 # Cron configuration example
 
-![Cron Configuration example dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Cron_Config.png)
-
+![Cron Configuration example dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Cron_Config.png)  
 **The Cron Configuration example dialog on the Magento to ContactLab Configuration page**
 
 The **Cron Configuration example** dialog displays a Cron configuration that is used to manage Magento to ContactLab synchronization jobs. This example shows an export subscriber job that is configured to run every day at 9:30 PM.
