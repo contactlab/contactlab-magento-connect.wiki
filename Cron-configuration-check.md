@@ -1,7 +1,6 @@
 # Cron configuration check
 
-![Cron configuration check page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Cron_Config_Check.png)
-
+![Cron configuration check page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Cron_Config_Check.png)  
 **The Cron configuration check page**
 
 You can view the the Cron configuration by selecting **Newsletter** > **ContactLab** > **Cron configuration check** in the **Magento Admin Panel** main menu.
