@@ -4,8 +4,7 @@ Once recurring email has been configured, you need to create one or more email t
 
 ## Template management
 
-![Newsletter Templates page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/News_Templates.png)
-
+![Newsletter Templates page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/News_Templates.png)  
 **The Newsletter Templates page** 
 
 The ContactLab plug-in modifies the standard **Newsletter Templates** page to include information about **XML Delivery** activity. The resulting **XML Delivery Status** column displays links to all **XML Delivery** tasks related to each email template. If you click a link, the relevant **Events** page opens.
