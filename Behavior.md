@@ -1,7 +1,6 @@
 # Behavior
 
-![Behavior dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Behavior.png)
-
+![Behavior dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Behavior.png)  
 **The Behavior dialog on the ContactLab Setup page**
 
 The **Behavior** dialog allows you to enable or disable two Magento operations that relate to standard  ContactLab procedures.
