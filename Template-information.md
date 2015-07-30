@@ -1,7 +1,6 @@
 # Template information
 
-![Template information panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Information.png)
-
+![Template information panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Information.png)  
 **The Template information panel of the Edit Newsletter Template page** 
 
 The **Template information** panel is used to configure the basic settings of the template. According to the selections you make here, other panels are hidden or displayed, and fields may automatically be completed.
