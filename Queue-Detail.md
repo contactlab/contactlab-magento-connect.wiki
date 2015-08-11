@@ -1,4 +1,4 @@
-# Queue Detail
+# Queue Detail page
 
 ![Queue Detail page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Queue_detail.png)  
 **The Queue Detail page**
