@@ -17,14 +17,14 @@ Each row includes:
 The Queue Detail page only displays information and cannot be edited.
 
 ***Next page:***  
-[XML Delivery Status](XML-Delivery-Status)
+[XML Delivery Status page](XML-Delivery-Status)
 
 ----------
 
 ## Related Pages:
 
 - [Managing Recurring emails](Managing Recurring emails)
-- [XML Delivery Status](XML-Delivery-Status)
+- [XML Delivery Status page](XML-Delivery-Status)
 
 ### Other links:
 - [Quick Start Guide](Quick Start Guide)
