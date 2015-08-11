@@ -7,7 +7,7 @@ If you click on an entry in the **XML Delivery Status** column of the **Newslett
 
 * The task ID
 * A task description  
-  Click a link to display the relevant [Events page](Events page).
+  Click a link to display the relevant [Events](Events page) page.
 * The Queue status  
   Click a link to display the relevant [Queue Detail](Queue-Detail) page.
 * The task status
