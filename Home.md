@@ -88,6 +88,8 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
 - [The first export](The first export)
 - [Synchronize the subscription status in real-time](Synchronize the subscription status in real time)
 - [Managing Recurring emails](Managing Recurring emails)
+  - [XML Delivery Status](XML-Delivery-Status)  
+  - [Queue Detail](Queue-Detail) 
   - [Template information](Template information)
   - [Product templates](Product templates)
   - [Customer filter options](Customer filter options)
