@@ -17,14 +17,14 @@ If you click on an entry in the **XML Delivery Status** column of the **Newslett
 The XML Delivery Status page only displays information and cannot be edited.
 
 ***Next page:***  
-[Queue Detail](Queue-Detail)
+[Queue Detail page](Queue-Detail)
 
 ----------
 
 ## Related Pages:
 
 - [Managing Recurring emails](Managing Recurring emails)
-- [Queue Detail](Queue-Detail)
+- [Queue Detail page](Queue-Detail)
 - [Events page](Events page)
 - [XML Delivery parameters](XML Delivery parameters)
 - [XML Delivery queue](XML Delivery Queue)
