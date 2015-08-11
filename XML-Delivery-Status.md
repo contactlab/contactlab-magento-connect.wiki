@@ -1,4 +1,4 @@
-# XML Delivery Status
+# XML Delivery Status page
 
 ![XML Delivery Status page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/XML_Delivery_Status.png)  
 **The XML Delivery Status page**
