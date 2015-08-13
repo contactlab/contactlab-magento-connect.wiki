@@ -3,7 +3,7 @@
 ![XML Delivery Status page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/XML_Delivery_Status.png)  
 **The XML Delivery Status page**
 
-If you click on an entry in the **XML Delivery Status** column of the **Newsletter Templates** page, the **XML Delivery Status** page displays. Each row includes:
+If you click on the link in the **XML Delivery Status** column of the **Newsletter Templates** page, the **XML Delivery Status** page displays. Each row includes:
 
 * The task ID
 * A task description  
