@@ -36,6 +36,7 @@ The following is a list of all available subscriber or customer attributes.
 - [Product templates](Product templates)
 - [Customer filter options](Customer filter options)
 - [Cron information](Cron information)
+- [Template text](Template text)
 - [Preview](Preview)
 - [Debug extraction queries](Debug extraction queries)
 - [Template types](Template Types)
