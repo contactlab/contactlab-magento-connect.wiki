@@ -1,22 +1,44 @@
 # Available attributes
 
 ## Customer or subscriber attributes
-To add a customer or subscriber attribute to a template, use the following syntax:
+
+Use the following syntax to add a subscriber or customer attribute to a template:
 
     {{var subscriber.getXxxxXxxxx()}}
 
-### Available Customer or subscriber attributes
+### Available subscriber or customer attributes
 
 The following is a list of all available subscriber or customer attributes.
 
-#### Most used
+#### Most used attributes
 
-||||
+|Attribute|Attribute|Attribute|
 |-----|----|-----------|
 |getDob()|getLastname()|getStoreId()|
 |getEmail()|getMiddlename()|getSuffix()|
 |getFirstname()|getPasswordHash()|getTaxvat()|
 |getGender()|getPrefix()|getWebsiteId()|
+
+#### General attributes
+
+
+
+getRpToken()
+getRpTokenCreatedAt()
+getGroupId()
+getConfirmation()
+getCreatedAt()
+getCreatedIn()
+getDefaultBilling()
+getDefaultShipping()
+getDisableAutoGroupChange()
+
+#### Attributes added by the plug-in
+
+getProductsNumber() 
+getUnsubscriptionLink()
+
+
 
 
 
