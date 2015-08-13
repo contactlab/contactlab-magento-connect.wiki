@@ -13,6 +13,9 @@ If **Yes** is selected, and an existing newsletter subscriber becomes a customer
 ### Send unsubscribed notification email
 If the **Delete subscription if user does not confirm** field is set to **Yes**, you can select **Yes** here to send an unsubscribed notification email to the customer. 
 
+### Enable multi-website subscription  
+If **Yes** is selected, an email address can be used to subscribe to more than one store hosted by the same Magento installation. This important option modifies the standard Magento behavior, by allowing a potential or existing customer to subscribe to more than one newsletter at the same time, with the same email address.
+
 ***Next page:***  
 [Error notification email](Error notify email)
 
