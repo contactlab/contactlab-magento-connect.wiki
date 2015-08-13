@@ -18,13 +18,13 @@ There are two specific objects in ContactLab **XML Delivery** templates - subscr
 
     {{var subscriber.getCustomerDob()}}
 
-The following attribute has been added by the Plugin to the subscriber objects:
+The following attribute has been added by the plug-in to the subscriber object:
 
     {{var subscriber.getProductsNumber()}}
 
 This includes the number of products in the basket for the customer being processed.
 
-The following is the syntax used to output the product template related to the nth product snippet:
+The following is the syntax used in the product template related to the nth product snippet:
 
     {{var products.getProduct1()}}
 
@@ -36,7 +36,7 @@ The following is the syntax used to output the product template related to the n
 
 ## Product snippets
 
-The following are examples of how product attributes are output in product snippets. Attribute names depend on the Magento attribute set, as there may be user-defined attributes:
+The following are examples of how product attributes are used in product snippets. Attribute names depend on the Magento attribute set, as there may be user-defined attributes:
 
     {{var product.getSku()}}
 
