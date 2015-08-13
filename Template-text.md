@@ -8,7 +8,7 @@ The following is an example of dynamic content:
 
 ## General attributes and objects
 
-There are two specific objects in ContactLab **XML Delivery** templates - subscribers and products. These contain the attributes for each customer or subscriber and the associated product data. The following are examples of these two objects:
+There are two specific objects in ContactLab **XML Delivery** templates - **subscriber** and **products**. These contain the attributes for each customer or subscriber and the associated product data. The following are examples of these two objects:
 
     {{var subscriber.getUnsubscriptionLink()}}
 
@@ -46,6 +46,8 @@ The following are examples of how product attributes are used in product snippet
 
     {{var product.getQty()}}
 
+See [Available attributes](Available-attributes) for more about the attributes you can use.
+
 ***Next page:***  
 [Preview](Preview)
 
@@ -59,6 +61,7 @@ The following are examples of how product attributes are used in product snippet
 - [Customer filter options](Customer filter options)
 - [Cron information](Cron information)
 - [Preview](Preview)
+- [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug extraction queries)
 - [Template types](Template Types)
 - [Setup (plug in)](Setup (plug in))

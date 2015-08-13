@@ -68,6 +68,7 @@ If **Yes** is selected, the template is used to send test email, Cron is disable
 - [Cron information](Cron information)
 - [Template text](Template text)
 - [Preview](Preview)
+- [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug extraction queries)
 - [Template types](Template Types)
 - [Generic email campaign](Generic email campaign)

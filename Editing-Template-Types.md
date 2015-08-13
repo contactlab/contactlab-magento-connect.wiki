@@ -29,6 +29,7 @@ You cannot delete a system defined Template type.
 - [Template information](Template information)
 - [Product templates](Product templates)
 - [Template text](Template text)
+- [Available attributes](Available-attributes)
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
 - [Transactional emails](Transactional emails)

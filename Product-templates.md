@@ -29,6 +29,7 @@ Used to prepare resized images before emails are sent.
 - [Cron information](Cron information)
 - [Template text](Template text)
 - [Preview](Preview)
+- [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug extraction queries)
 - [Template types](Template Types)
 - [Setup (plug in)](Setup (plug in))

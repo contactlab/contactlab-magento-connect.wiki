@@ -23,6 +23,7 @@ If you enter an email address in the **Debug an email address** field on the the
 - [Cron information](Cron information)
 - [Template text](Template text)
 - [Preview](Preview)
+- [Available attributes](Available-attributes)
 - [Setup (plug in)](Setup (plug in))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
 - [ContactLab to Magento Configuration](ContactLab to Magento Configuration)

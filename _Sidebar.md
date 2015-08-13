@@ -56,6 +56,7 @@
 [Cron information](Cron information)  
 [Template text](Template text)  
 [Preview](Preview)  
+[Available attributes](Available-attributes)  
 [Debug extraction queries](Debug extraction queries)  
 [**Template types**](Template Types)  
 [Editing Template types](Editing Template Types)  

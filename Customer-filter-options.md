@@ -43,6 +43,7 @@ Take into account the value ***and*** the number of products, or take into accou
 - [Cron information](Cron information)
 - [Template text](Template text)
 - [Preview](Preview)
+- [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug extraction queries)
 - [Setup (plug in)](Setup (plug in))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)

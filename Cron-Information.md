@@ -37,6 +37,7 @@ You can review the Cron configuration on the [Cron configuration check](Cron con
 - [Customer filter options](Customer filter options)
 - [Template text](Template text)
 - [Preview](Preview)
+- [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug extraction queries)
 - [Setup (plug in)](Setup (plug in))
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
