@@ -11,8 +11,8 @@ The ContactLab plug-in modifies the standard **Newsletter Templates** page to in
 
 - The task status
 - The number of associated records
-
-If you click an entry in the **XML Delivery Status** column, the relevant [XML Delivery Status](XML-Delivery-Status) page opens.
+- A **Full XML Delivery status** link  
+  Click to open the relevant [XML Delivery Status](XML-Delivery-Status) page.
 
 ## Newsletter template attributes
 
