@@ -2,7 +2,7 @@
 
 The template text syntax is the same as that used for the standard Magento template. See the Magento documentation for more details. 
 
-The follow is an example of dynamic content:
+The following is an example of dynamic content:
 
     {{var obj.getAttribute()}}
 
