@@ -18,7 +18,7 @@ There are two specific objects in ContactLab **XML Delivery** templates - subscr
 
     {{var subscriber.getCustomerDob()}}
 
-Another attribute has been added to the subscriber object:
+The following attribute has been added by the Plugin to the subscriber objects:
 
     {{var subscriber.getProductsNumber()}}
 
