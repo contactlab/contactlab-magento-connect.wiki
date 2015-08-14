@@ -49,24 +49,40 @@ Use the following syntax to add a product attribute to a product snippet templat
 
 The following lists all standard product attributes.
 
-|Attribute|Attribute|Attribute|Attribute|
-|-----|-----|-----|-----|
-|getCategoryIds()|getImage()|getNewsFromDate()|getSmallImageLabel()|
-|getColor()|getImageLabel()|getNewsToDate()|getSpecialFromDate()|
-|getCost()|getIsRecurring()|getOldId()|getSpecialPrice()|
-|getCountryOfManufacture()|getLinksExist()|getOptionsContainer()|getSpecialToDate()|
-|getCreatedAt()|getLinksPurchasedSeparately()|getPageLayout()|getStatus()|
-|getCustomDesign()|getLinksTitle()|getPrice()|getTaxClassId()|
-|getCustomDesignFrom()|getManufacturer()|getPriceType()|getThumbnail()|
-|getCustomDesignTo()|getMediaGallery()|getPriceView()|getThumbnailLabel()|
-|getCustomLayoutUpdate()|getMetaDescription()|getRecurringProfile()|getTierPrice()|
-|getDescription()|getMetaKeyword()|getRequiredOptions()|getUpdatedAt()|
-|getEnableGooglecheckout()|getMetaTitle()|getSamplesTitle()|getUrlKey()|
-|getGallery()|getMinimalPrice()|getShipmentType()|getUrlPath()|
-|getGiftCardImport()|getMsrp()|getShortDescription()|getVisibility()|
-|getGiftMessageAvailable()|getMsrpDisplayActualPriceType()|getSku()|getWeight()|
-|getGroupPrice()|getMsrpEnabled()|getSkuType()|getWeightType()|
-|getHasOptions()|getName()|getSmallImage()||
+|Attribute|Attribute|
+|-----|-----|
+|getCategoryIds()|getNewsFromDate()|
+|getColor()|getNewsToDate()|
+|getCost()|getOldId()|
+|getCountryOfManufacture()|getPageLayout()|
+|getCreatedAt()|getPrice()|
+|getCustomDesign()|getPriceType()|
+|getCustomDesignFrom()|getPriceView()|
+|getCustomDesignTo()|getRecurringProfile()|
+|getCustomLayoutUpdate()|getRequiredOptions()|
+|getDescription()|getSamplesTitle()|
+|getEnableGooglecheckout()|getShipmentType()|
+|getGallery()|getShortDescription()|
+|getGiftCardImport()|getSku()|
+|getGiftMessageAvailable()|getSkuType()|
+|getGroupPrice()|getSmallImage()|
+|getHasOptions()|getSmallImageLabel()|
+|getImage()|getSpecialFromDate()|
+|getImageLabel()|getSpecialPrice()|
+|getIsRecurring()|getSpecialToDate()|
+|getLinksExist()|getOptionsContainer()|
+|getLinksPurchasedSeparately()|getStatus()|
+|getLinksTitle()|getTaxClassId()|
+|getManufacturer()|getThumbnail()|
+|getMediaGallery()|getThumbnailLabel()|
+|getMetaDescription()|getTierPrice()|
+|getMetaKeyword()|getUpdatedAt()|
+|getMetaTitle()|getUrlKey()|
+|getMinimalPrice()|getUrlPath()|
+|getMsrp()|getVisibility()|
+|getMsrpDisplayActualPriceType()|getWeight()|
+|getMsrpEnabled()|getWeightType()|
+|getName()||
 
 ***Next page:***  
 [Debug extraction queries](Debug extraction queries)
