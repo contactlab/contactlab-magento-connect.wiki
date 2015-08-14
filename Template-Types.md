@@ -6,6 +6,7 @@ Template types enable you to:
   - **Generic**
   - **Wishlist**
   - **Abandoned cart**  
+
   Enables, for example, the system to readily identify customers that have products in their wishlist, by searching for the Wishlist template type.
 - Define different do-not-disturb (DND) policies for a range of template types of the same category  
   For example, several Wishlist template type versions can be created, each with different DND settings. See [Do-not-disturb policies](Do-not-disturb-policies) for more details.
