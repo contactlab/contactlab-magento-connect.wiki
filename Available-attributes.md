@@ -8,12 +8,12 @@ Use the following syntax to add a subscriber or customer attribute to a template
 
 ### Available subscriber or customer attributes
 
-The following is a list of all available subscriber or customer attributes.
+The following lists all available subscriber or customer attributes.
 
 #### Most used attributes
 
 |Attribute|Attribute|Attribute|
-|-----|----|-----------|
+|-----|-----|-----|
 |getDob()|getLastname()|getStoreId()|
 |getEmail()|getMiddlename()|getSuffix()|
 |getFirstname()|getPasswordHash()|getTaxvat()|
@@ -21,30 +21,52 @@ The following is a list of all available subscriber or customer attributes.
 
 #### General attributes
 
-
-
-getRpToken()
-getRpTokenCreatedAt()
-getGroupId()
-getConfirmation()
-getCreatedAt()
-getCreatedIn()
-getDefaultBilling()
-getDefaultShipping()
-getDisableAutoGroupChange()
+|Attribute|Attribute|Attribute|
+|-----|-----|-----|
+|getConfirmation()|getDefaultBilling()|getGroupId()|
+|getCreatedAt()|getDefaultShipping()|getRpToken()|
+|getCreatedIn()|getDisableAutoGroupChange()|getRpTokenCreatedAt()|
 
 #### Attributes added by the plug-in
 
-getProductsNumber() 
-getUnsubscriptionLink()
+|Attribute|Attribute|
+|-----|-----|
+|getProductsNumber()|getUnsubscriptionLink()|
 
+## Product snippets
 
+Use the following syntax to add a product snippet template:
 
+    {{var products.getProduct1()}}
 
+## Product attributes
 
+Use the following syntax to add a product attribute to a product snippet template:
 
+    {{var product.getXxxxx()}}
 
+### Available product attributes
 
+The following lists all standard product attributes.
+
+|Attribute|Attribute|Attribute|Attribute|
+|-----|-----|-----|-----|
+|getCategoryIds()|getImage()|getNewsFromDate()|getSmallImageLabel()|
+|getColor()|getImageLabel()|getNewsToDate()|getSpecialFromDate()|
+|getCost()|getIsRecurring()|getOldId()|getSpecialPrice()|
+|getCountryOfManufacture()|getLinksExist()|getOptionsContainer()|getSpecialToDate()|
+|getCreatedAt()|getLinksPurchasedSeparately()|getPageLayout()|getStatus()|
+|getCustomDesign()|getLinksTitle()|getPrice()|getTaxClassId()|
+|getCustomDesignFrom()|getManufacturer()|getPriceType()|getThumbnail()|
+|getCustomDesignTo()|getMediaGallery()|getPriceView()|getThumbnailLabel()|
+|getCustomLayoutUpdate()|getMetaDescription()|getRecurringProfile()|getTierPrice()|
+|getDescription()|getMetaKeyword()|getRequiredOptions()|getUpdatedAt()|
+|getEnableGooglecheckout()|getMetaTitle()|getSamplesTitle()|getUrlKey()|
+|getGallery()|getMinimalPrice()|getShipmentType()|getUrlPath()|
+|getGiftCardImport()|getMsrp()|getShortDescription()|getVisibility()|
+|getGiftMessageAvailable()|getMsrpDisplayActualPriceType()|getSku()|getWeight()|
+|getGroupPrice()|getMsrpEnabled()|getSkuType()|getWeightType()|
+|getHasOptions()|getName()|getSmallImage()||
 
 ***Next page:***  
 [Debug extraction queries](Debug extraction queries)
