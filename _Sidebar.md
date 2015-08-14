@@ -59,8 +59,9 @@
 [Available attributes](Available-attributes)  
 [Debug extraction queries](Debug extraction queries)  
 [**Template types**](Template Types)  
-[Editing Template types](Editing Template Types)  
-[Adding a new Template type](Adding a new Template type)  
+[Editing template types](Editing Template Types)  
+[Adding a new template type](Adding a new Template type)  
+[Do-not-disturb policies](Do-not-disturb-policies)  
 
 **Reference:**  
 [**Plug-in overview**](Plug in overview)  

@@ -99,5 +99,6 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
   - [Available attributes](Available-attributes)
   - [Debug extraction queries](Debug extraction queries)
 - [Template types](Template Types)  
-  - [Editing Template types](Editing Template Types)  
-  - [Adding a new Template type](Adding a new Template type)
+  - [Editing template types](Editing Template Types)  
+  - [Adding a new template type](Adding a new Template type)
+  - [Do-not-disturb policies](Do-not-disturb-policies)

@@ -1,43 +1,44 @@
-# Adding a new Template type
+# Adding a new template type
 
 ![New Template Type page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/New_Template_Type.png)  
 **The New Template Type page**
 
-The New Template Type page allows you to define additonal Template types.
+The **New Template Type** page allows you to define additional template types.
 
 ## Available fields
 
 ### Template Type Information panel
 
-#### Template type name
-The name of the Template type.
+#### Template type name  
+The name of the template type.
 
-#### Code of template type
-The code name of the Template type.
+#### Code of template type  
+For example, WISHLIST, CART or GENERIC. When you create your own template type, you can also define a custom template type code. 
 
-#### Is a system defined type
+#### Is a system defined type  
 Automatically set to **Custom**.
 
-#### Enable for Cron execution
-Defines the default Cron execution setting for templates based on this Template type.
+#### Enable for Cron execution  
+Defines the default Cron execution setting for templates based on this template type.
 
 ### Do not disturb values panel
 
-#### DND period length
-The period of time, in days, over which mailings count towards the **DND max mail number**.
+#### DND period length  
+The period of time, in days, over which mailings count towards the **DND max mail number**. See [Do-not-disturb policies](Do-not-disturb-policies) for more details.
 
-#### DND max mail number
-The maximum number of mailings that can be sent to a single recipient within the **DND period length**.
+#### DND max mail number  
+The maximum number of mailings that can be sent to a single recipient within the **DND period length**. See [Do-not-disturb policies](Do-not-disturb-policies) for more details.
 
 ***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)
+[Do-not-disturb policies](Do-not-disturb-policies)
 
 ----------
 
 ## Related Pages:
 
 - [Template types](Template Types)
-- [Editing Template types](Editing Template Types)
+- [Editing template types](Editing Template Types)
+- [Do-not-disturb policies](Do-not-disturb-policies)
 - [Managing Recurring emails](Managing Recurring emails)
 - [Template information](Template information)
 - [Product templates](Product templates)
