@@ -1,6 +1,6 @@
 # Do-not-disturb policies
 
-The Do-not-disturb (DND) policies define when and whether repeat emails are sent to customers. The policies are determined by the **DND period length** and **DND max mail number** settings for the appropriate template type, which are applied to all the relevant child templates. 
+The Do-not-disturb (DND) policies define when and whether repeat emails are sent to customers. The policies are determined by the **DND period length** and **DND max mail number** settings for the appropriate template type, which are applied to all relevant child templates. 
 
 The **DND period length** and **DND max mail number** settings are combined to filter the relevant emails added to the queue. The filter removes all customers that in the last **X** days (where **X** is the **DND period length**) have already been sent **Y** mails (where **Y** is the **DND max mail number**). 
 
