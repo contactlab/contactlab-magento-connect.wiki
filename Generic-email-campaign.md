@@ -14,25 +14,25 @@ If **Yes** is selected, ContactLab **XML Delivery** is enabled for generic campa
 If **Yes** is selected, emails are also sent to customers who do not subscribe to the newsletter.
 
 ***Next page:***  
-[XML Delivery parameters](XML Delivery parameters)
+[XML Delivery parameters](XML-Delivery-parameters)
 
 ----------
 
 ## Related Pages:
 
-- [Recurring Email](Recurring Email)
-- [Templates configuration](Template configuration)
-- [XML Delivery parameters](XML Delivery parameters)
-- [XML Delivery queue](XML Delivery Queue)
-- [Setup (plug in)](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
-- [Managing Recurring emails](Managing Recurring emails)
+- [Recurring Email](Recurring-Email)
+- [Templates configuration](Template-configuration)
+- [XML Delivery parameters](XML-Delivery-parameters)
+- [XML Delivery queue](XML-Delivery-Queue)
+- [Setup (plug in)](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
+- [Managing Recurring emails](Managing-Recurring-emails)
   
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

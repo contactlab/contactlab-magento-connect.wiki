@@ -17,18 +17,18 @@ A user can update their subscription status to subscribe or unsubscribe in the M
 
 
 ***Next page:***  
-[Managing Recurring emails](Managing Recurring emails)
+[Managing Recurring emails](Managing-Recurring-emails)
 
 ----------
 
 ## Related Pages:
 
-- [SOAP options](SOAP options)
-- [Setup (plug in)](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
+- [SOAP options](SOAP-options)
+- [Setup (plug in)](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

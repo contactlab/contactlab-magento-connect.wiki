@@ -25,9 +25,9 @@ You need the following:
 ## Related Pages:
 
 - [Installation](Installation)
-- [System requirements](System requirements)
+- [System requirements](System-requirements)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

@@ -14,16 +14,16 @@ The **ContactLab Connect** plug-in includes the following:
 -   A queue component to manage tasks 
 
 ***Next page:***  
-[Plug-in modules](Plug in modules)
+[Plug-in modules](Plug-in-modules)
 
 ----------
 
 ## Related Pages:
 
-- [Plug-in modules](Plug in modules)
-- [Task management](Task management)
+- [Plug-in modules](Plug-in-modules)
+- [Task management](Task-management)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

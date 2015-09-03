@@ -22,22 +22,22 @@ The relative path that is used during import operations. The default setting is 
 Provided to you when you set-up ContactLab (*ID DataExporter*).
 
 ***Next page:***  
-[Manage queue](Manage Queue)
+[Manage queue](Manage-Queue)
 
 ----------
 
 ## Related Pages:
 
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Manage queue](Manage Queue)
-- [Setup (plug in)](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Manage queue](Manage-Queue)
+- [Setup (plug in)](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

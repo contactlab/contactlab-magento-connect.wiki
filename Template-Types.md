@@ -45,7 +45,7 @@ Each row displays:
 Click the appropriate template type to open the **Edit Template Type** page. See [Editing template types](Editing-Template-Types) for more details.
 
 ## Configuring the default values for a template type
-Click the **Configure** link in the template type row to open the appropriate [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart) or [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind) page.
+Click the **Configure** link in the template type row to open the appropriate [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart) or [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind) page.
 
 **Note:**
 You can only configure the default values of **CART** and **WISHLIST** template types.
@@ -60,22 +60,22 @@ Click the **Add New** button to open the **New Template Type** page.  See [Addin
 
 ## Related Pages:
 
-- [Editing template types](Editing Template Types)
-- [Adding a new template type](Adding a new Template type)
+- [Editing template types](Editing-Template-Types)
+- [Adding a new template type](Adding-a-new-Template-type)
 - [Do-not-disturb policies](Do-not-disturb-policies)
-- [Managing Recurring emails](Managing Recurring emails)
-- [Template information](Template information)
-- [Product templates](Product templates)
-- [Template text](Template text)
+- [Managing Recurring emails](Managing-Recurring-emails)
+- [Template information](Template-information)
+- [Product templates](Product-templates)
+- [Template text](Template-text)
 - [Available attributes](Available-attributes)
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

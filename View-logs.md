@@ -10,7 +10,7 @@ The **Logs** page displays the status of the **Tasks** queue. There are report e
 The table can be truncated and all data it includes is deleted as a result.
 
 ***Next page:***  
-[Export operation details](Export operation details)
+[Export operation details](Export-operation-details)
 
 ----------
 
@@ -19,6 +19,6 @@ The table can be truncated and all data it includes is deleted as a result.
 - [General](General)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

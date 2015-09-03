@@ -32,16 +32,16 @@ While we take all reasonable steps to ensure the functionality of the plug-in, i
     -   Ability to override options in **.htaccess** files
 
 ***Next page:***  
-[Before you start](Before you start)
+[Before you start](Before-you-start)
 
 ----------
 
 ## Related Pages:
 
-- [Before you start](Before you start)
+- [Before you start](Before-you-start)
 - [Installation](Installation)
   
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

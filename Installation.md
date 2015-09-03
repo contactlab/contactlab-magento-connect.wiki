@@ -13,20 +13,20 @@ Once installed, the **Magento Admin** panel includes:
 - A **CONTACTLAB** entry in the **Magento Configuration** panel, under **System** > **Configuration** in the Magento main menu
 
 ***Next page:***  
-Quick Start Guide: [The first export](The first export)  
+Quick Start Guide: [The first export](The-first-export)  
 User Guide: [Configuration](Configuration)
 
 ----------
 
 ## Related Pages:
 
-- [System requirements](System requirements)
-- [Before you start](Before you start)
+- [System requirements](System-requirements)
+- [Before you start](Before-you-start)
 - [Configuration](Configuration)
-- [The first export](The first export)
-- [Cron configuration](Cron configuration)
+- [The first export](The-first-export)
+- [Cron configuration](Cron-configuration)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

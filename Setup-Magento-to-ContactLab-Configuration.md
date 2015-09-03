@@ -28,7 +28,7 @@ There are three options that determine the subscriber data that is exported:
 - Only modified subscribers since last export
   - If selected, the last export date can be modified to re-export these subscribers 
 
-See [Export operation details](Export operation details) for more information.
+See [Export operation details](Export-operation-details) for more information.
 
 ### Last export date and time
 Displays the last export date and time, which is automatically updated after every export. You can modify this field to force any subscriber data that has changed since the last export to be re-exported. 
@@ -81,25 +81,25 @@ Your system administrator can set a memory limit value in this field, which over
 Specify the number of bytes (for example, 1048576 = 1 megabyte), or use a shorthand value, such as **1M**, as described in: [http://php.net/manual/en/faq.using.php#faq.using.shorthandbytes](http://php.net/manual/en/faq.using.php#faq.using.shorthandbytes)
 
 ***Next page:***  
-[Custom fields](Custom fields)
+[Custom fields](Custom-fields)
 
 ----------
 
 ## Related Pages:
 
 - [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [Custom fields](Custom fields)
-- [Aggregated fields (Statistics)](Aggregated fields (Statistics))
-- [Queue parameters](Queue parameters (Magento to ContactLab Configuration))
-- [Cron configuration example](Cron configuration example (Magento to ContactLab Configuration))
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Setup (plug in)](Setup (plug in))
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Custom fields](Custom-fields)
+- [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
+- [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Setup (plug in)](Setup-plug-in)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

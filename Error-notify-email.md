@@ -23,27 +23,27 @@ The email addresses of the recipients. If the email is to be sent to more than o
 Select the appropriate template from the drop-down list.
 
 ***Next page:***  
-[Cron configuration example](Cron configuration example (Setup))
+[Cron configuration example](Cron-configuration-example-setup)
 
 ----------
 
 ## Related Pages:
 
-- [Setup](Setup (plug in))
+- [Setup](Setup-plug-in)
 - [General](General)
-- [File Transfer configuration](File Transfer Configuration)
-- [SOAP configuration](SOAP configuration)
-- [SOAP options](SOAP options)
+- [File Transfer configuration](File-Transfer-Configuration)
+- [SOAP configuration](SOAP-configuration)
+- [SOAP options](SOAP-options)
 - [Behavior](Behavior)
-- [Cron configuration example](Cron configuration example (Setup))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Cron configuration example](Cron-configuration-example-setup)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

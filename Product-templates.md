@@ -17,30 +17,30 @@ Defines the default Product template, if there are more than five snippets. Ente
 Used to prepare resized images before emails are sent.
 
 ***Next page:***  
-[Customer filter options](Customer filter options)
+[Customer filter options](Customer-filter-options)
 
 ----------
 
 ## Related Pages:
 
-- [Managing Recurring emails](Managing Recurring emails)
-- [Template information](Template information)
-- [Customer filter options](Customer filter options)
-- [Cron information](Cron information)
-- [Template text](Template text)
+- [Managing Recurring emails](Managing-Recurring-emails)
+- [Template information](Template-information)
+- [Customer filter options](Customer-filter-options)
+- [Cron information](Cron-Information)
+- [Template text](Template-text)
 - [Preview](Preview)
 - [Available attributes](Available-attributes)
-- [Debug extraction queries](Debug extraction queries)
-- [Template types](Template Types)
-- [Setup (plug in)](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Debug extraction queries](Debug-extraction-queries)
+- [Template types](Template-Types)
+- [Setup (plug in)](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

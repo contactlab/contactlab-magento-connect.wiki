@@ -20,27 +20,27 @@ Provided to you when you set-up ContactLab.
 Provided to you when you set-up ContactLab.
 
 ***Next page:***  
-[SOAP options](SOAP options)
+[SOAP options](SOAP-options)
 
 ----------
 
 ## Related Pages:
 
-- [Setup](Setup (plug in))
+- [Setup](Setup-plug-in)
 - [General](General)
-- [File Transfer configuration](File Transfer Configuration)
-- [SOAP options](SOAP options)
+- [File Transfer configuration](File-Transfer-Configuration)
+- [SOAP options](SOAP-options)
 - [Behavior](Behavior)
-- [Error notification email](Error notify email)
-- [Cron configuration example](Cron configuration example (Setup))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Error notification email](Error-notify-email)
+- [Cron configuration example](Cron-configuration-example-setup)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

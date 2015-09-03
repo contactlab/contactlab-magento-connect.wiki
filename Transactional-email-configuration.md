@@ -14,22 +14,22 @@ If **Yes** is selected, the **ContactLab Transactional Email** module is enabled
 Enter the SMTP server host name or IP address.
 
 ***Next page:***  
-[Queue parameters](Queue parameters (Transactional emails))
+[Queue parameters](Queue-parameters-Transactional-emails)
 
 ----------
 
 ## Related Pages:
 
-- [Transactional emails](Transactional emails)
-- [Queue parameters](Queue parameters (Transactional emails))
-- [Setup](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Transactional emails](Transactional-emails)
+- [Queue parameters](Queue-parameters-Transactional-emails)
+- [Setup](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

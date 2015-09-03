@@ -5,7 +5,7 @@
 
 The **Queue parameters** dialog allows you to define the queue settings for Transactional emails, if the process fails. All intervals are in minutes. 
 
-See [Queue options](Queue options) for more details.
+See [Queue options](Queue-options) for more details.
 
 ## Available fields
 
@@ -16,22 +16,22 @@ Enter the delay before the system tries to send Transactional emails again.
 Enter the number of Transactional email send attempts.
 
 ***Next page:***  
-[Recurring Email](Recurring Email)
+[Recurring Email](Recurring-Email)
 
 ----------
 
 ## Related Pages:
 
-- [Transactional emails](Transactional emails)
-- [Transactional email configuration](Transactional email configuration)
-- [Setup (plug in)](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Transactional emails](Transactional-emails)
+- [Transactional email configuration](Transactional-email-configuration)
+- [Setup (plug in)](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

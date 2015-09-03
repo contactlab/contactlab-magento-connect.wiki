@@ -56,23 +56,23 @@ The task is started.
 If you click a task row, the **Events** page displays. This includes the details of all events related to the selected task.
 
 ***Next page:***  
-[Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)  
-[Events page](Events page)
+[Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)  
+[Events page](Events-page)
 
 ----------
 
 ## Related Pages:
 
-- [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)
-- [Events page](Events page)
-- [Task management](Task management)
-- [Queue parameters (Magento to ContactLab Configuration)](Queue parameters (Magento to ContactLab Configuration))
-- [Manage Queue](Manage Queue)
-- [Queue parameters (Transactional emails)](Queue parameters (Transactional emails))
-- [XML Delivery Queue](XML Delivery Queue)
-- [Queue options](Queue options)
+- [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
+- [Events page](Events-page)
+- [Task management](Task-management)
+- [Queue parameters (Magento to ContactLab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Manage Queue](Manage-Queue)
+- [Queue parameters (Transactional emails)](Queue-parameters-Transactional-emails)
+- [XML Delivery Queue](XML-Delivery-Queue)
+- [Queue options](Queue-options)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

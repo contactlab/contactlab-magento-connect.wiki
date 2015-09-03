@@ -23,10 +23,10 @@ The Queue Detail page only displays information and cannot be edited.
 
 ## Related Pages:
 
-- [Managing Recurring emails](Managing Recurring emails)
+- [Managing Recurring emails](Managing-Recurring-emails)
 - [XML Delivery Status page](XML-Delivery-Status)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

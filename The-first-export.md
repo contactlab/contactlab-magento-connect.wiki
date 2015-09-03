@@ -13,7 +13,7 @@ Do the following:
 1. Open the  **ContactLab** > **Setup** page. 
 2. Check the settings in the **File Transfer configuration** dialog and the **SOAP configuration** dialog.
 
-See [Setup](Setup (plug in)) for more details.
+See [Setup](Setup-plug-in) for more details.
 
 ### UK table status
 
@@ -23,7 +23,7 @@ Do the following:
 2. Click **Check unique Keys** on the **UK table** panel, positioned towards the bottom of the **Tasks** page.
 3. If any errors are found, click **Update unique Keys** to queue a **UK table** update task.
 
-See **UK table** under [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
+See **UK table** under [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks) for more details.
 
 ### Statistics
 
@@ -32,7 +32,7 @@ Do the following:
 1. Open the **Newsletter** > **ContactLab** > **Tasks** page in the **Magento Admin Panel** main menu.
 2. Click **Fill statistics** on the **Import/export subscribers** panel, positioned towards the bottom of the **Tasks** page.
 
-See **Import/export subscribers** under [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
+See **Import/export subscribers** under [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks) for more details.
 
 ### Export configuration
 
@@ -45,7 +45,7 @@ Do the following:
 5. Check the setting used for the **Always export non-subscribed users**. 
 6. Set the **Reset export dates before next export** field to **Yes**.
 
-See [Magento to ContactLab Configuration](Magento to ContactLab Configuration) for more details.
+See [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration) for more details.
 
 ## Queue and run the export
 
@@ -66,7 +66,7 @@ Once the task is complete, check the status by clicking the corresponding row in
 ![Events page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Events.png)  
 **The Events page** 
 
-See [Tasks page - Managing the task queue](Tasks page Managing the task queue), [Events page](Events page) and [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks) for more details.
+See [Tasks page - Managing the task queue](Tasks-page-Managing-the-task-queue), [Events page](Events-page) and [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks) for more details.
 
 ## Retrying a failed export
 
@@ -81,25 +81,25 @@ If an export fails, do the following:
 6. Manually queue the export again and if there is no Cron, click **Run now**.
 
 ***Next page:***  
-Quick Start Guide: [Cron configuration](Cron configuration)  
-User Guide: [Synchronize the subscription status in real-time](Synchronize the subscription status in real time)
+Quick Start Guide: [Cron configuration](Cron-configuration)  
+User Guide: [Synchronize the subscription status in real-time](Synchronize-the-subscription-status-in-real-time)
 
 ----------
 
 ## Related Pages:
 
-- [Setup](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
-- [Cron configuration](Cron configuration)
-- [Tasks page - Managing the task queue](Tasks page Managing the task queue)
-- [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)
+- [Setup](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
+- [Cron configuration](Cron-configuration)
+- [Tasks page - Managing the task queue](Tasks-page-Managing-the-task-queue)
+- [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

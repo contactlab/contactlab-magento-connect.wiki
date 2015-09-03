@@ -20,14 +20,14 @@ The Cron configuration check page only displays information and cannot be edited
 
 ## Related Pages:
 
-- [Cron configuration](Cron configuration)
+- [Cron configuration](Cron-configuration)
 - [Configuration](Configuration)
-- [Cron configuration example (Setup)](Cron configuration example (Setup))
-- [Cron configuration example (Magento to ContactLab Configuration)](Cron configuration example (Magento to ContactLab Configuration))
-- [Cron information](Cron information)
+- [Cron configuration example (Setup)](Cron-configuration-example-setup)
+- [Cron configuration example (Magento to ContactLab Configuration)](Cron-configuration-example-Magento-to-ContactLab-Configuration)
+- [Cron information](Cron-Information)
 
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

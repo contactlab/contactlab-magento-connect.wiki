@@ -23,24 +23,24 @@ Select either **Automatic** or **Manual**.
 Provided to you when you set-up ContactLab.
 
 ***Next page:***  
-[XML Delivery queue](XML Delivery Queue)
+[XML Delivery queue](XML-Delivery-Queue)
 
 ----------
 
 ## Related Pages:
 
-- [Recurring Email](Recurring Email)
-- [Templates configuration](Template configuration)
-- [Generic email campaign](Generic email campaign)
-- [XML Delivery queue](XML Delivery Queue)
-- [Setup](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Recurring Email](Recurring-Email)
+- [Templates configuration](Template-configuration)
+- [Generic email campaign](Generic-email-campaign)
+- [XML Delivery queue](XML-Delivery-Queue)
+- [Setup](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
   
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

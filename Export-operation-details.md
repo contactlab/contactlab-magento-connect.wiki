@@ -19,16 +19,16 @@ Normally, the subscription flag entry is only synchronized the first time a cust
 In Incremental export mode, only customer or guest subscriber records that have been modified, added, or deleted since last export are synchronized. For example, if a customer changes their subscription status, it is included in the next incremental export.
 
 ***Next page:***  
-[UK table](UK table)
+[UK table](UK-table)
 
 ----------
 
 ## Related Pages:
 
-- [Setup (Magento to ContactLab Configuration)](Setup (Magento to ContactLab Configuration))
-- [UK table](UK table)
+- [Setup (Magento to ContactLab Configuration)](Setup-Magento-to-ContactLab-Configuration)
+- [UK table](UK-table)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

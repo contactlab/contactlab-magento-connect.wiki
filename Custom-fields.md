@@ -13,25 +13,25 @@ These fields are associated with the data related to a specific customer.
 The fields you configure in Magento must be the same as those configured in ContactLab. Before configuring the custom field list here, please check the ContactLab database setup with ContactLab customer support.
 
 ***Next page:***  
-[Aggregated fields (Statistics)](Aggregated fields (Statistics))
+[Aggregated fields (Statistics)](Aggregated-fields-Statistics)
 
 ----------
 
 ## Related Pages:
 
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [Setup (plug in)](Setup (plug in))
-- [Setup (Magento to ContactLab Configuration)](Setup (Magento to ContactLab Configuration))
-- [Aggregated fields (Statistics)](Aggregated fields (Statistics))
-- [Queue parameters](Queue parameters (Magento to ContactLab Configuration))
-- [Cron configuration example](Cron configuration example (Magento to ContactLab Configuration))
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Setup (plug in)](Setup-plug-in)
+- [Setup (Magento to ContactLab Configuration)](Setup-Magento-to-ContactLab-Configuration)
+- [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
+- [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

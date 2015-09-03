@@ -27,17 +27,17 @@ Import subscribers immediately.
 Export subscribers immediately.
 
 #### Fill statistics
-Truncate the statistics table and recalculate the whole table. Carry out this operation before the first export, or when the statistics configuration is changed. See [Aggregated fields (Statistics)](Aggregated fields (Statistics)) for more details.
+Truncate the statistics table and recalculate the whole table. Carry out this operation before the first export, or when the statistics configuration is changed. See [Aggregated fields (Statistics)](Aggregated-fields-Statistics) for more details.
 
 ## Recurring email
 
 ### Available buttons
 
 #### Scan templates
-Manually scan every configured **Abandoned Cart** and **Wishlist Remind** template. See [Debug extraction queries](Debug extraction queries) for more details.
+Manually scan every configured **Abandoned Cart** and **Wishlist Remind** template. See [Debug extraction queries](Debug-extraction-queries) for more details.
 
 ## UK table
-Carry out **UK table** management tasks. See [UK table](UK table) for more details.
+Carry out **UK table** management tasks. See [UK table](UK-table) for more details.
 
 ## Available buttons
 
@@ -54,26 +54,26 @@ Queue a **UK table** update task.
 Every reset operation needs to be agreed with ContactLab customer support.
 
 ***Next page:***  
-[Newsletter subscribers export format](Newsletter subscribers export format)
+[Newsletter subscribers export format](Newsletter-subscribers-export-format)
 
 ----------
 
 ## Related Pages:
 
-- [Aggregated fields (Statistics)](Aggregated fields (Statistics))
-- [Debug extraction queries](Debug extraction queries)
-- [UK table](UK table)
-- [Tasks page - Managing the task queue](Tasks page Managing the task queue)
-- [Events page](Events page)
-- [Task management](Task management)
-- [Queue parameters (Magento to ContactLab Configuration)](Queue parameters (Magento to ContactLab Configuration))
-- [Manage Queue](Manage Queue)
-- [Queue parameters (Transactional emails)](Queue parameters (Transactional emails))
-- [XML Delivery Queue](XML Delivery Queue)
-- [Queue options](Queue options)
+- [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
+- [Debug extraction queries](Debug-extraction-queries)
+- [UK table](UK-table)
+- [Tasks page - Managing the task queue](Tasks-page-Managing-the-task-queue)
+- [Events page](Events-page)
+- [Task management](Task-management)
+- [Queue parameters (Magento to ContactLab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Manage Queue](Manage-Queue)
+- [Queue parameters (Transactional emails)](Queue-parameters-Transactional-emails)
+- [XML Delivery Queue](XML-Delivery-Queue)
+- [Queue options](Queue-options)
 
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

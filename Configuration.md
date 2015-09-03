@@ -6,7 +6,7 @@
 ## Pages and dialogs
 The **CONTACTLAB** entry in the **Magento Configuration** panel provides access to a number of pages where you can configure the plug-in. Most of these pages include dialogs, which have a series of editable fields where you can make selections, or enter data as required. The following pages and dialogs are available:
 
-- [Setup](Setup (plug in))
+- [Setup](Setup-plug-in)
   - General
   - File Transfer configuration
   - SOAP configuration
@@ -14,26 +14,26 @@ The **CONTACTLAB** entry in the **Magento Configuration** panel provides access 
   - Behavior
   - Error notification email
   - Cron configuration example
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
   - Setup
   - Custom fields
   - Aggregated fields (Statistics)
   - Queue parameters
   - Cron configuration example
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
   - Setup
   - Manage queue
-- [Transactional emails](Transactional emails)
+- [Transactional emails](Transactional-emails)
   - Transactional email configuration
   - Queue parameters
-- [Recurring Email](Recurring Email)
+- [Recurring Email](Recurring-Email)
   - Templates configuration
   - Generic email campaign
   - XML Delivery parameters
   - XML Delivery queue
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
   - Abandoned cart
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
   - Wishlist Reminder
 
 ### [GLOBAL] or [STORE VIEW] indicator
@@ -47,21 +47,21 @@ Optionally, the value of the relevant fields can be defined for each Magento sto
 Follow the **Next page** link, or click the appropriate **Related Pages** entry to display the configuration steps for each **ContactLab** page displayed in the **Magento Configuration** panel. 
 
 ***Next page:***  
-[Setup](Setup (plug in))
+[Setup](Setup-plug-in)
 
 ----------
 
 ## Related Pages:
 
-- [Setup](Setup (plug in))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Setup](Setup-plug-in)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

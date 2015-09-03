@@ -39,28 +39,28 @@ If you try to edit a system defined template type, you can only change:
 - The DND max mail number
 
 ***Next page:***  
-[Adding a new template type](Adding a new Template type)
+[Adding a new template type](Adding-a-new-Template-type)
 
 ----------
 
 ## Related Pages:
 
-- [Template types](Template Types)
-- [Adding a new template type](Adding a new Template type)
+- [Template types](Template-Types)
+- [Adding a new template type](Adding-a-new-Template-type)
 - [Do-not-disturb policies](Do-not-disturb-policies)
-- [Managing Recurring emails](Managing Recurring emails)
-- [Template information](Template information)
-- [Product templates](Product templates)
-- [Template text](Template text)
+- [Managing Recurring emails](Managing-Recurring-emails)
+- [Template information](Template-information)
+- [Product templates](Product-templates)
+- [Template text](Template-text)
 - [Available attributes](Available-attributes)
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

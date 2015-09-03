@@ -37,20 +37,20 @@ If customer has transactional data associated with their account, the data is ad
 ![Optional Custom Fields](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Optional_Custom_Fields.png)  
 **Optional custom fields for a customer**
 
-If custom fields are defined and activated, and the newsletter subscriber also has a customer account, the data is added to the XML document root. In this example, three fields have been used. See [Custom fields](Custom fields) for more details. 
+If custom fields are defined and activated, and the newsletter subscriber also has a customer account, the data is added to the XML document root. In this example, three fields have been used. See [Custom fields](Custom-fields) for more details. 
 
 ***Next page:***  
-[View logs](View logs)
+[View logs](View-logs)
 
 ----------
 
 ## Related Pages:
 
-- [Cron configuration](Cron configuration)
-- [Custom fields](Custom fields)
-- [View logs](View logs)
+- [Cron configuration](Cron-configuration)
+- [Custom fields](Custom-fields)
+- [View logs](View-logs)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

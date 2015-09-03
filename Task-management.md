@@ -9,17 +9,17 @@ If retries exceed the allowed or defined maximum number, the task is marked as *
 You can suspend or cancel uncompleted tasks in the queue, provided they are not marked as failed.
 
 ***Next page:***  
-[Quick Start Guide](Quick Start Guide)  
-[User Guide](User Guide)
+[Quick Start Guide](Quick-Start-Guide)  
+[User Guide](User-Guide)
 
 ----------
 
 ## Related Pages:
 
-- [Plug-in overview](Plug in overview)
-- [Plug-in modules](Plug in modules)
+- [Plug-in overview](Plug-in-overview)
+- [Plug-in modules](Plug-in-modules)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

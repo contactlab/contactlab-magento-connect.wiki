@@ -12,5 +12,5 @@ All trademarks not owned by ContactLab S.p.A. that appear in this document, are 
 ## Related Pages:
 
 - [ContactLab Connect Plug-in for Magento Integration](Home)
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)

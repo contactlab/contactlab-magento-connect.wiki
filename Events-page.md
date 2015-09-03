@@ -19,16 +19,16 @@ For example: Cron
   - Indicates whether an error has occurred
 
 ***Next page:***  
-[Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)
+[Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
 
 ----------
 
 ## Related Pages:
 
-- [Tasks page - Managing the task queue](Tasks page Managing the task queue)
-- [Tasks page - Manually queuing tasks](Tasks page Manually queuing tasks)
+- [Tasks page - Managing the task queue](Tasks-page-Managing-the-task-queue)
+- [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

@@ -26,7 +26,7 @@ Enter the number of times the system should retry, in the event of a failed atte
 
 The SOAP operation runs synchronously within the http request.
 
-See [Queue options](Queue options) for more details.
+See [Queue options](Queue-options) for more details.
 
 ***Next page:***  
 [Behavior](Behavior)
@@ -35,21 +35,21 @@ See [Queue options](Queue options) for more details.
 
 ## Related Pages:
 
-- [Setup](Setup (plug in))
+- [Setup](Setup-plug-in)
 - [General](General)
-- [File Transfer configuration](File Transfer Configuration)
-- [SOAP configuration](SOAP configuration)
+- [File Transfer configuration](File-Transfer-Configuration)
+- [SOAP configuration](SOAP-configuration)
 - [Behavior](Behavior)
-- [Error notification email](Error notify email)
-- [Cron configuration example](Cron configuration example (Setup))
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Transactional emails](Transactional emails)
-- [Recurring Email](Recurring Email)
-- [Recurring Email – Abandoned Cart](Recurring Email – Abandoned Cart)
-- [Recurring Email – Wishlist Reminder](Recurring Email – Wishlist Remind)
+- [Error notification email](Error-notify-email)
+- [Cron configuration example](Cron-configuration-example-setup)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Transactional emails](Transactional-emails)
+- [Recurring Email](Recurring-Email)
+- [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
+- [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

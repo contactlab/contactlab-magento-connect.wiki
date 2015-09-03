@@ -12,11 +12,11 @@ You can view the version number of each enabled **ContactLab Connect Plug-in** m
 
 ## Related Pages:
 
-- [Plug-in overview](Plug in overview)
-- [Plug-in modules](Plug in modules)
-- [Plug-in Release Notes](Plug in Release Notes)  
+- [Plug-in overview](Plug-in-overview)
+- [Plug-in modules](Plug-in-modules)
+- [Plug-in Release Notes](Plug-in-Release-Notes)  
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

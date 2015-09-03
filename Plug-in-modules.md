@@ -29,16 +29,16 @@ The **ContactLab Templates** module:
 Cron, together with the task management functionality, is used to schedule and automatically carry out jobs in a production environment. You can also use the administration section of the Magento user interface to schedule and carry out tasks manually, such as importing and exporting data during set-up and debugging activities.
 
 ***Next page:***  
-[Task management](Task management)
+[Task management](Task-management)
 
 ----------
 
 ## Related Pages:
 
-- [Plug-in overview](Plug in overview)
-- [Task management](Task management)
+- [Plug-in overview](Plug-in-overview)
+- [Task management](Task-management)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

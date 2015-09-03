@@ -12,10 +12,10 @@ You can view the plug-in **Release Notes** by going to **Newsletter** > **Contac
 
 ## Related Pages:
 
-- [Plug-in overview](Plug in overview)
-- [Show plug-in version](Show plugin version)
+- [Plug-in overview](Plug-in-overview)
+- [Show plug-in version](Show-plugin-version)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)

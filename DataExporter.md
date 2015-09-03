@@ -24,11 +24,11 @@ ContactLab allows you to schedule DataExporter. Because this operation is always
 
 ## Related Pages:
 
-- [ContactLab to Magento Configuration](ContactLab to Magento Configuration)
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
-- [Cron information](Cron information)
+- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Cron information](Cron-Information)
 
 ### Other links:
-- [Quick Start Guide](Quick Start Guide)
-- [User Guide](User Guide)
+- [Quick Start Guide](Quick-Start-Guide)
+- [User Guide](User-Guide)
 - [ContactLab Connect Plug-in for Magento Integration](Home)
