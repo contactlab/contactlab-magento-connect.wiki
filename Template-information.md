@@ -22,6 +22,9 @@ The email address of the sender.
 ### Use XML Delivery
 If **Yes** is selected, **XML Delivery** is enabled. If disabled, the default Magento behavior is used.
 
+### Store View
+The [store view](Configuration) this template will be made available to. Choose **Any** to make it available to all store views.
+
 ### Reply to
 The address for the reply mail header field.
 
