@@ -22,7 +22,7 @@ Send delay, in minutes, after the template is queued (optional).
 ### Priority
 If more than one valid template is available for **Abandoned Cart** or **Wishlist Reminder** recurring emails, the template with the highest priority is used first.
 
-You can review the Cron configuration on the [Cron configuration check](Cron-configuration-check) page.
+You can review the Cron configuration on the [Configuration Check](Configuration-check) page.
 
 ***Next page:***  
 [Template text](Template-text)
@@ -46,7 +46,7 @@ You can review the Cron configuration on the [Cron configuration check](Cron-con
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
 - [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
-- [Cron configuration check](Cron-configuration-check)
+- [Configuration Check](Configuration-check)
   
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)

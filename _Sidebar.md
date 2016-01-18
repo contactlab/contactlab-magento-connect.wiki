@@ -36,7 +36,7 @@
 [**Recurring Email – Abandoned Cart**](Recurring-Email-Abandoned-Cart)  
 [**Recurring Email – Wishlist Reminder**](Recurring-Email-Wishlist-Remind)  
 [**Cron configuration**](Cron-configuration)  
-[Cron configuration check](Cron-configuration-check)  
+[**Configuration Check**](Configuration-check)  
 [**Queue options**](Queue-options)  
 [**Tasks page - Managing the task queue**](Tasks-page-Managing-the-task-queue)  
 [Events page](Events-page)  
@@ -62,6 +62,7 @@
 [Editing template types](Editing-Template-Types)  
 [Adding a new template type](Adding-a-new-Template-type)  
 [Do-not-disturb policies](Do-not-disturb-policies)  
+[**Newsletter Subscribers**](Newsletter-Subscribers)  
 
 **Reference:**  
 [**Plug-in overview**](Plug-in-overview)  

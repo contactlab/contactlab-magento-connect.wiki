@@ -106,8 +106,8 @@
 <p class="chapter-ref" id="Cron-configuration-chapter-ref"></p>
 {{Cron-configuration.md}}
   
-<p class="chapter-ref" id="Cron-configuration-check-chapter-ref"></p>
-{{Cron-configuration-check.md}}
+<p class="chapter-ref" id="Configuration-check-chapter-ref"></p>
+{{Configuration-check.md}}
   
 <p class="chapter-ref" id="Queue-options-chapter-ref"></p>
 {{Queue-options.md}}
@@ -183,6 +183,9 @@
   
 <p class="chapter-ref" id="Do-not-disturb-policies-chapter-ref"></p>
 {{Do-not-disturb-policies.md}}
+  
+<p class="chapter-ref" id="Newsletter-Subscribers-chapter-ref"></p>
+{{Newsletter-Subscribers.md}}
   
 <p class="chapter-ref" id="Plug-in-overview-chapter-ref"></p>
 {{Plug-in-overview.md}}

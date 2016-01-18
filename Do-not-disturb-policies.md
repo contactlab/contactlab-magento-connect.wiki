@@ -9,7 +9,7 @@ For example, if a template type has a **DND period length** of 30 and a **DND ma
 The system also ensures that there is no mail of the same type for the same customer in the queue, which is scheduled to be sent at the same time.
 
 ***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)
+[Newsletter Subscribers](Newsletter-Subscribers)
 
 ----------
 

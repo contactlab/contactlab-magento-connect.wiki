@@ -46,9 +46,10 @@ If custom fields are defined and activated, and the newsletter subscriber also h
 
 ## Related Pages:
 
-- [Cron configuration](Cron-configuration)
-- [Custom fields](Custom-fields)
-- [View logs](View-logs)
+- [Cron configuration](Cron-configuration)  
+- [Custom fields](Custom-fields)  
+- [View logs](View-logs)  
+- [Newsletter Subscribers](Newsletter-Subscribers)  
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)

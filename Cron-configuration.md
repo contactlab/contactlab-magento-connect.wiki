@@ -28,7 +28,7 @@ Using the same syntax as the GNU/Linux *crontab*, specify in the **cron_expr** t
 **Note:**  
 The optional **store** tag with the value 1, ensures that the subscribers export is only generated for the store with the ID: 1.
 
-You can review the Cron configuration on the [Cron configuration check](Cron-configuration-check) page.
+You can review the Cron configuration on the [Configuration Check](Configuration-check) page.
 
 ***Next page:***  
 Quick Start Guide: [User Guide](User-Guide)  
@@ -42,7 +42,7 @@ User Guide: [Queue options](Queue-options)
 - [Cron configuration example (Setup)](Cron-configuration-example-setup)
 - [Cron configuration example (Magento to ContactLab Configuration)](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [Cron information](Cron-Information)
-- [Cron configuration check](Cron-configuration-check)
+- [Configuration Check](Configuration-check)
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
