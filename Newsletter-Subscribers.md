@@ -5,7 +5,7 @@
 
 You can view the **Newsletter Subscribers** page by selecting **Newsletter** > **Newsletter Subscribers** in the **Magento Admin Panel** main menu. The **Newsletter Subscribers** page includes information about each user and, for example, whether they are a guest or a customer.  
 
-The ContactLab plug-in modifies the standard **Newsletter Subscribers** page, to include further subscriber information fields, in addition to the existing customer-related fields. These fields are managed by a specially-designed table and allow other details besides the email address to be stored. None of the new fields are mandatory.  
+The ContactLab plug-in modifies the standard **Newsletter Subscribers** page, to include further subscriber information fields, in addition to the existing customer-related ones. These fields are managed by a specially-designed table and allow other details, besides the email address, to be stored. None of the new fields are mandatory.  
 
 ## Available fields
 
