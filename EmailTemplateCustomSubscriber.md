@@ -1,9 +1,9 @@
 # Email template for custom subscriber fields edit  
 
-![Queue parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoCEmailTemplate.png)  
+![Email template for custom subscriber fields edit dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoCEmailTemplate.png)  
 **The Email template for custom subscriber fields edit dialog on the Magento to ContactLab Configuration page**
 
-The **Email template for custom subscriber fields edit** dialog allows you to configure the email that is sent to a **Guest** newsletter subscriber, to invite them to modify their data, if the additional newsletter subscriber fields option is used. See [[Additional newsletter subscriber fields](NLFields) for more details.
+The **Email template for custom subscriber fields edit** dialog allows you to configure the email that is sent to a **Guest** newsletter subscriber, to invite them to modify their data, if the additional newsletter subscriber fields option is used. See [Additional newsletter subscriber fields](NLFields) for more details.
 
 ## Available fields  
 
