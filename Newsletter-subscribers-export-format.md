@@ -50,6 +50,7 @@ If custom fields are defined and activated, and the newsletter subscriber also h
 - [Custom fields](Custom-fields)  
 - [View logs](View-logs)  
 - [Newsletter Subscribers](Newsletter-Subscribers)  
+- [Additional newsletter subscriber fields](NLFields)
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
