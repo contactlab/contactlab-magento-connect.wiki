@@ -33,6 +33,7 @@ Enter the number of SOAP Call attempts.
 - [Setup (Magento to ContactLab Configuration)](Setup-Magento-to-ContactLab-Configuration)
 - [Custom fields](Custom-fields)
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
+- [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)

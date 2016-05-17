@@ -19,6 +19,7 @@ You can review the Cron configuration on the [Configuration Check](Configuration
 - [Setup (Magento to ContactLab Configuration)](Setup-Magento-to-ContactLab-Configuration)
 - [Custom fields](Custom-fields)
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
+- [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)

@@ -43,7 +43,7 @@ Enter the number of fill attempts.
 See [Queue options](Queue-options) for more details.
 
 ***Next page:***  
-[Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+[Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 
 ----------
 
@@ -53,6 +53,7 @@ See [Queue options](Queue-options) for more details.
 - [Setup (plug-in)](Setup-plug-in)
 - [Setup (Magento to ContactLab Configuration)](Setup-Magento-to-ContactLab-Configuration)
 - [Custom fields](Custom-fields)
+- [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)

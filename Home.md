@@ -62,6 +62,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
     - [Setup](Setup-Magento-to-ContactLab-Configuration)
     - [Custom fields](Custom-fields)
     - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
+    - [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
     - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
     - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
@@ -105,3 +106,4 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
     - [Adding a new template type](Adding-a-new-Template-type)
     - [Do-not-disturb policies](Do-not-disturb-policies)  
 - [Newsletter Subscribers](Newsletter-Subscribers)  
+  - [Additional newsletter subscriber fields](NLFields)
