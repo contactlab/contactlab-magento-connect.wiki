@@ -30,7 +30,10 @@ While we take all reasonable steps to ensure the functionality of the plug-in, i
 -   Server hosting set-up:
     -   Ability to run scheduled jobs (crontab) with PHP 5
     -   Ability to override options in **.htaccess** files
-
+  
+**Note:**  
+ContactLab Connect for Magento is intended for use with a standard Magento installation. If you use other plug-ins with the same installation, there may be compatibility issues that require system integration updates.  
+  
 ***Next page:***  
 [Before you start](Before-you-start)
 
