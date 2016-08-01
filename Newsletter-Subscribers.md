@@ -46,12 +46,13 @@ If an existing newsletter subscriber registers as a customer using the same emai
 If a user attempts to subscribe to the newsletter with an existing email address, an error message is displayed.  
 
 ***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)
+[Additional newsletter subscriber fields](NLFields)  
 
 ----------
 
 ## Related Pages:
 
+- [Additional newsletter subscriber fields](NLFields)  
 - [Newsletter subscribers export format](Newsletter-subscribers-export-format)
 
 ### Other links:
