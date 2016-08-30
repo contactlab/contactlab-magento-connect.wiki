@@ -1,9 +1,13 @@
 # Transactional email configuration
 
-![Transactional email configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/TransMail_Trans_Mail_Con.png)  
+![Transactional email configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/TransMail_Trans_Mail_Con_2.png)  
 **The Transactional email configuration dialog on the Transactional emails page**
 
-The **Transactional email configuration** dialog allows you to enable Transactional emails and configure the SMTP server.
+The **Transactional email configuration** dialog allows you to:  
+
+- Enable Transactional emails  
+- Configure the SMTP server
+- Run transactional email tasks immediately, or schedule them as a Cron job in the normal way
 
 ## Available fields
 
@@ -12,6 +16,9 @@ If **Yes** is selected, the **ContactLab Transactional Email** module is enabled
 
 ### SMTP Server
 Enter the SMTP server host name or IP address.
+
+### Run task immediately after the insertion  
+If **Yes** is selected, transactional emails are sent as soon as the relevant task is created. If **No** is selected, the task is run according to the system-defined Cron settings, with a frequency equal to or greater than one minute.
 
 ***Next page:***  
 [Queue parameters](Queue-parameters-Transactional-emails)

@@ -22,7 +22,7 @@ Enter the delay before the system tries to run the SOAP Calls again.
 Enter the number of SOAP Call attempts.
 
 ***Next page:***  
-[Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
+[Newsletter custom block](NewsletterCustomBlock)
 
 ----------
 
@@ -34,6 +34,7 @@ Enter the number of SOAP Call attempts.
 - [Custom fields](Custom-fields)
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
 - [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
+- [Newsletter custom block](NewsletterCustomBlock)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)

@@ -36,6 +36,7 @@ Select the template to use for the email.
 - [Custom fields](Custom-fields)
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
 - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Newsletter custom block](NewsletterCustomBlock)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)

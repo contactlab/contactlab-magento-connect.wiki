@@ -92,6 +92,7 @@ Specify the number of bytes (for example, 1048576 = 1 megabyte), or use a shorth
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
 - [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Newsletter custom block](NewsletterCustomBlock)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Setup (plug in)](Setup-plug-in)

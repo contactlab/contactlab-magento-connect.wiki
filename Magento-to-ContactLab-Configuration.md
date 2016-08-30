@@ -7,6 +7,7 @@ The **Magento to ContactLab Configuration** page is used to configure Magento to
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
 - [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Newsletter custom block](NewsletterCustomBlock)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 
 ***Next page:***  
