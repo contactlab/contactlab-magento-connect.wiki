@@ -1,16 +1,16 @@
 # Plug-in overview 
 
-The **ContactLab Connect** plug-in includes the following:
+The **Contactsend Connect** plug-in includes the following:
 
 -   A configuration section
 -   An export newsletter subscribers component 
-  -   Sends newsletter subscriber details from Magento to the ContactLab platform 
+  -   Sends newsletter subscriber details from Magento to Contactsend 
 -   An import newsletter unsubscribe requests component 
   -   Imports newsletter unsubscribe requests that are made through a link in an email
 -   A send transactional email component 
-  - Sends transactional emails using ContactLab **Smart Relay** 
+  - Sends transactional emails using Contactsend **SmartRelay**
 -   Send Magento campaigns, Abandoned Cart and Wishlist Reminder email components
-  - Sends recurring emails using ContactLab **XML Delivery**  
+  - Sends recurring emails using Contactsend **XMLDelivery**  
 -   A queue component to manage tasks 
 
 ***Next page:***  
@@ -26,4 +26,4 @@ The **ContactLab Connect** plug-in includes the following:
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

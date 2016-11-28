@@ -1,7 +1,7 @@
 # File Transfer configuration
 
 ![File Transfer configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_File_Trans_Con.png)  
-**The File Transfer configuration dialog on the ContactLab Setup page**
+**The File Transfer configuration dialog on the Contactlab Setup page**
 
 The **File Transfer configuration** dialog enables you to select the correct type of server connection and enter the relevant operational parameters.
 
@@ -44,8 +44,8 @@ If **Remote server** is selected, complete the following fields:
 - [Behavior](Behavior)
 - [Error notification email](Error-notify-email)
 - [Cron configuration example](Cron-configuration-example-setup)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -54,4 +54,4 @@ If **Remote server** is selected, complete the following fields:
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

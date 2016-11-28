@@ -23,8 +23,8 @@ The system also ensures that there is no mail of the same type for the same cust
 - [Product templates](Product-templates)
 - [Template text](Template-text)
 - [Available attributes](Available-attributes)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -33,4 +33,4 @@ The system also ensures that there is no mail of the same type for the same cust
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

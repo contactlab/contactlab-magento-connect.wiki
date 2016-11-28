@@ -3,10 +3,10 @@
 ![Release Notes page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Release_Notes.png)  
 **The Release Notes page** 
 
-You can view the plug-in **Release Notes** by going to **Newsletter** > **ContactLab** > **Release notes**.
+You can view the plug-in **Release Notes** by going to **Newsletter** > **Contactlab** > **Release notes**.
 
 ***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)
+[Contactsend Connect plug-in for Magento integration](Home)
 
 ----------
 
@@ -18,4 +18,4 @@ You can view the plug-in **Release Notes** by going to **Newsletter** > **Contac
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

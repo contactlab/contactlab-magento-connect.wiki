@@ -22,4 +22,4 @@ You can suspend or cancel uncompleted tasks in the queue, provided they are not 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

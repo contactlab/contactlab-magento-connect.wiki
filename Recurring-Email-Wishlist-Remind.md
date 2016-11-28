@@ -12,7 +12,7 @@ The **Wishlist Reminder** dialog allows you to define the parameters that are ap
 ## Available fields
 
 ### Enable Wishlist Reminder
-If one or more **Wishlist Remind** templates have been configured, and **Yes** is selected, Wishlist Reminder emails using ContactLab **XML Delivery** are enabled. See [Template information](Template-information) for more details.
+If one or more **Wishlist Remind** templates have been configured, and **Yes** is selected, Wishlist Reminder emails using Contactsend **XMLDelivery** are enabled. See [Template information](Template-information) for more details.
 
 ### Send Wishlist Reminder email to non-subscribed customers
 If **Yes** is selected, Wishlist Reminder emails are also sent to customers who do not subscribe to the newsletter. 
@@ -49,8 +49,8 @@ The defined options are used as the default values for all **Wishlist Remind** t
 
 - [Managing Recurring emails](Managing-Recurring-emails)
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -58,4 +58,4 @@ The defined options are used as the default values for all **Wishlist Remind** t
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

@@ -9,7 +9,7 @@ To install the plug-in, do the following:
 
 Once installed, the **Magento Admin** panel includes:
 
-- A **ContactLab** sub-menu under **Newsletter** in the Magento main menu
+- A **Contactlab** sub-menu under **Newsletter** in the Magento main menu
 - A **CONTACTLAB** entry in the **Magento Configuration** panel, under **System** > **Configuration** in the Magento main menu
 
 ***Next page:***  
@@ -29,4 +29,4 @@ User Guide: [Configuration](Configuration)
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

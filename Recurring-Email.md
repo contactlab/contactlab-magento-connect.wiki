@@ -8,8 +8,8 @@ It is subdivided into the following dialogs:
 
 - [Templates configuration](Template-configuration)
 - [Generic email campaign](Generic-email-campaign)
-- [XML Delivery parameters](XML-Delivery-parameters)
-- [XML Delivery queue](XML-Delivery-Queue)
+- [XMLDelivery parameters](XML-Delivery-parameters)
+- [XMLDelivery queue](XML-Delivery-Queue)
 
 ***Next page:***  
 [Templates configuration](Template-configuration)
@@ -20,11 +20,11 @@ It is subdivided into the following dialogs:
 
 - [Templates configuration](Template-configuration)
 - [Generic email campaign](Generic-email-campaign)
-- [XML Delivery parameters](XML-Delivery-parameters)
-- [XML Delivery queue](XML-Delivery-Queue)
+- [XMLDelivery parameters](XML-Delivery-parameters)
+- [XMLDelivery queue](XML-Delivery-Queue)
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
 - [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
@@ -33,4 +33,4 @@ It is subdivided into the following dialogs:
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

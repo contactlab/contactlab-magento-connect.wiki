@@ -7,16 +7,16 @@ Once recurring email has been configured, you need to create one or more email t
 ![Newsletter Templates page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/News_Templates.png)  
 **The Newsletter Templates page** 
 
-The ContactLab plug-in modifies the standard **Newsletter Templates** page to include information about **XML Delivery** activity. The resulting **XML Delivery Status** column displays the following for each template entry:
+The Contactlab plug-in modifies the standard **Newsletter Templates** page to include information about **XMLDelivery** activity. The resulting **XMLDelivery Status** column displays the following for each template entry:
 
 - The task status
 - The number of associated records
-- A **Full XML Delivery status** link  
-  Click to open the relevant [XML Delivery Status](XML-Delivery-Status) page.
+- A **Full XMLDelivery status** link  
+  Click to open the relevant [XMLDelivery Status](XML-Delivery-Status) page.
 
 ## Newsletter template attributes
 
-To configure a template for **XML Delivery**, click the appropriate template entry in the **Newsletter Template** page to display the **Edit Newsletter Template** page. The following panels need to be completed:
+To configure a template for **XMLDelivery**, click the appropriate template entry in the **Newsletter Template** page to display the **Edit Newsletter Template** page. The following panels need to be completed:
 
 - [Template information](Template-information)  
   General template details. 
@@ -41,8 +41,8 @@ The same panels must be completed on the **New Newsletter Template** page, which
 - [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug-extraction-queries)
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -51,4 +51,4 @@ The same panels must be completed on the **New Newsletter Template** page, which
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

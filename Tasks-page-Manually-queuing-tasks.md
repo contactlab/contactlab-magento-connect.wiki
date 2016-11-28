@@ -51,7 +51,7 @@ Check the integrity of the **UK table**. If errors are found, queue a **UK table
 Queue a **UK table** update task.
 
 **Note:**  
-Every reset operation needs to be agreed with ContactLab customer support.
+Every reset operation needs to be agreed with Contactlab customer support.
 
 ***Next page:***  
 [Newsletter subscribers export format](Newsletter-subscribers-export-format)
@@ -66,14 +66,14 @@ Every reset operation needs to be agreed with ContactLab customer support.
 - [Tasks page - Managing the task queue](Tasks-page-Managing-the-task-queue)
 - [Events page](Events-page)
 - [Task management](Task-management)
-- [Queue parameters (Magento to ContactLab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Queue parameters (Magento to Contactlab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
 - [Manage Queue](Manage-Queue)
 - [Queue parameters (Transactional emails)](Queue-parameters-Transactional-emails)
-- [XML Delivery Queue](XML-Delivery-Queue)
+- [XMLDelivery Queue](XML-Delivery-Queue)
 - [Queue options](Queue-options)
 
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

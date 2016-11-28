@@ -19,8 +19,8 @@ The name of the sender.
 ### Sender Email
 The email address of the sender.
 
-### Use XML Delivery
-If **Yes** is selected, **XML Delivery** is enabled. If disabled, the default Magento behavior is used.
+### Use XMLDelivery
+If **Yes** is selected, **XMLDelivery** is enabled. If disabled, the default Magento behavior is used.
 
 ### Store View
 The [store view](Configuration) this template will be made available to. Choose **Any** to make it available to all store views.
@@ -77,8 +77,8 @@ If **Yes** is selected, the template is used to send test email, Cron is disable
 - [Generic email campaign](Generic-email-campaign)
 - [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -87,4 +87,4 @@ If **Yes** is selected, the template is used to send test email, Cron is disable
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

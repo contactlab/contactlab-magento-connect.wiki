@@ -1,10 +1,10 @@
-# ContactLab Connect Plug-in for Magento Integration
+# Contactsend Connect plug-in for Magento integration
 
 ***
 
 ## Introduction 
 
-This guide describes how to use the **ContactLab Connect** plug-in to integrate Magento with the ContactLab platform. The plug-in enables, for example, subscriber data to be sent to the ContactLab database.  
+This guide describes how to use the **Contactsend Connect** plug-in to integrate Magento with Contactsend. The plug-in enables, for example, subscriber data to be sent to the Contactsend database.  
 
 ## Using this guide
 These pages provide three levels of information:
@@ -20,7 +20,7 @@ Each page has a **Related Pages** section with links to other relevant topics in
 
 The **Related Pages** section of this page is a **Table of Contents** for all pages in this guide. It can be used to quickly find any information you may need. The sidebar also includes links to all pages.
 
-You can navigate back to this page at any time, by clicking the **ContactLab Connect Plug-in for Magento Integration** link that appears in all  **Related Pages** sections. 
+You can navigate back to this page at any time, by clicking the **Contactsend Connect plug-in for Magento integration** link that appears in all  **Related Pages** sections. 
 
 Click the appropriate link to go to the **Quick Start Guide** or the **User Guide**, or use the **Related Pages** links to navigate to individual pages, including **Copyright** information.
 
@@ -58,7 +58,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
     - [Behavior](Behavior)
     - [Error notification email](Error-notify-email)
     - [Cron configuration example](Cron-configuration-example-setup)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
     - [Setup](Setup-Magento-to-ContactLab-Configuration)
     - [Custom fields](Custom-fields)
     - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
@@ -66,7 +66,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
     - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
     - [Newsletter custom block](NewsletterCustomBlock)
     - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
     - [Setup](Setup-ContactLab-to-Magento-Configuration) 
     - [Manage queue](Manage-Queue)
 - [Transactional emails](Transactional-emails)
@@ -75,8 +75,8 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
 - [Recurring Email](Recurring-Email)
     - [Templates configuration](Template-configuration)
     - [Generic email campaign](Generic-email-campaign)
-    - [XML Delivery parameters](XML-Delivery-parameters)
-    - [XML Delivery queue](XML-Delivery-Queue)
+    - [XMLDelivery parameters](XML-Delivery-parameters)
+    - [XMLDelivery queue](XML-Delivery-Queue)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
 - [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
 - [Cron configuration](Cron-configuration)
@@ -92,7 +92,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
 - [The first export](The-first-export)
 - [Synchronize the subscription status in real-time](Synchronize-the-subscription-status-in-real-time)
 - [Managing Recurring emails](Managing-Recurring-emails)
-    - [XML Delivery Status page](XML-Delivery-Status)  
+    - [XMLDelivery Status page](XML-Delivery-Status)  
     - [Queue Detail page](Queue-Detail) 
     - [Template information](Template-information)
     - [Product templates](Product-templates)

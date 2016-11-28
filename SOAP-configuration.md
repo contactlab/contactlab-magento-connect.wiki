@@ -1,9 +1,9 @@
 # SOAP configuration
 
 ![SOAP configuration dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_SOAP_Config.png)  
-**The SOAP configuration dialog on the ContactLab Setup page**
+**The SOAP configuration dialog on the Contactlab Setup page**
 
-The **SOAP configuration** dialog allows you to set up event synchronization and real-time operations between Magento and ContactLab, which are managed using SOAP calls.
+The **SOAP configuration** dialog allows you to set up event synchronization and real-time operations between Magento and Contactlab, which are managed using SOAP calls.
 
 ## Available fields
 
@@ -14,10 +14,10 @@ If **Yes** is selected, Soap calls are enabled, as well as event synchronization
 Preconfigured, but can be changed if required.
 
 ### UID
-Provided to you when you set-up ContactLab.
+Provided to you when you set-up Contactsend.
 
 ### API key
-Provided to you when you set-up ContactLab.
+Provided to you when you set-up Contactsend.
 
 ***Next page:***  
 [SOAP options](SOAP-options)
@@ -33,8 +33,8 @@ Provided to you when you set-up ContactLab.
 - [Behavior](Behavior)
 - [Error notification email](Error-notify-email)
 - [Cron configuration example](Cron-configuration-example-setup)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -43,4 +43,4 @@ Provided to you when you set-up ContactLab.
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

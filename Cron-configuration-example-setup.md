@@ -1,7 +1,7 @@
 # Cron configuration example
 
 ![Cron configuration example dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Cron_Config.png)  
-**The Cron configuration example dialog on the ContactLab Setup page**
+**The Cron configuration example dialog on the Contactlab Setup page**
 
 Magento allows you to schedule custom tasks, in XML format, in a similar way to the UNIX Cron tab style. A selection of Cron jobs are already configured:
 
@@ -13,12 +13,12 @@ Magento allows you to schedule custom tasks, in XML format, in a similar way to 
 Two other Cron jobs should be configured manually:
 
 -   Start the daily export of newsletter subscriptions
--   Import daily unsubscribe data from ContactLab
+-   Import daily unsubscribe data from Contactlab
 
 See [Cron configuration](Cron-configuration) for the configuration details related to these two jobs. You can review the Cron configuration on the [Configuration Check](Configuration-check) page.
 
 ***Next page:***  
-[Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+[Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
 
 ----------
 
@@ -31,8 +31,8 @@ See [Cron configuration](Cron-configuration) for the configuration details relat
 - [SOAP options](SOAP-options)
 - [Behavior](Behavior)
 - [Error notification email](Error-notify-email)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -43,4 +43,4 @@ See [Cron configuration](Cron-configuration) for the configuration details relat
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

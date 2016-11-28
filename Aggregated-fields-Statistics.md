@@ -1,7 +1,7 @@
 # Aggregated fields (Statistics)
 
 ![Aggregated fields dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Agg_Fields_Stats.png)  
-**The Aggregated fields (Statistics) dialog on the Magento to ContactLab Configuration page**
+**The Aggregated fields (Statistics) dialog on the Magento to Contactlab Configuration page**
 
 The **Aggregated fields (Statistics)** dialog allows you to export newsletter subscriber statistics for two different time periods, for example, daily and weekly.
 
@@ -15,7 +15,7 @@ If, for example, you enter '7', the first statistical figures include data from 
 Enter the number of days that should be included in the second statistical calculation.  
 If, for example, you enter '30', the second statistical figures include data from the last 30 days.
 
-The following table shows an example of the statistics that are calculated with the settings shown in **Figure 11**:
+The following table shows an example of the statistics that are calculated:
 
 Statistic        |Meaning                                           
 -----------------|---------------------------------------------------
@@ -49,15 +49,15 @@ See [Queue options](Queue-options) for more details.
 
 ## Related Pages:
 
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
 - [Setup (plug-in)](Setup-plug-in)
-- [Setup (Magento to ContactLab Configuration)](Setup-Magento-to-ContactLab-Configuration)
+- [Setup (Magento to Contactlab Configuration)](Setup-Magento-to-ContactLab-Configuration)
 - [Custom fields](Custom-fields)
 - [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
 - [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
 - [Newsletter custom block](NewsletterCustomBlock)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -66,4 +66,4 @@ See [Queue options](Queue-options) for more details.
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

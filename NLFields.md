@@ -81,10 +81,10 @@ All of these links in the XML file, as well as the *.phtml files that are used f
 
 ## Mail notification  
 
-Any email that is to be sent to a **Guest** newsletter subscriber to invite them to modify their data, can be created in Magento, using the email template setup tools. Click **System** > **Configuration**, then in the sidebar, under **ContactLab**, select **Magento to ContactLab Configuration** > **Email template for custom subscriber fields edit** to proceed.  
+Any email that is to be sent to a **Guest** newsletter subscriber to invite them to modify their data, can be created in Magento, using the email template setup tools. Click **System** > **Configuration**, then in the sidebar, under **Contactlab**, select **Magento to Contactlab Configuration** > **Email template for custom subscriber fields edit** to proceed.  
 
 ***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)  
+[Contactsend Connect plug-in for Magento integration](Home)  
 
 ----------
 
@@ -95,4 +95,4 @@ Any email that is to be sent to a **Guest** newsletter subscriber to invite them
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)  
 - [User Guide](User-Guide)  
-- [ContactLab Connect Plug-in for Magento Integration](Home)  
+- [Contactsend Connect plug-in for Magento integration](Home)  

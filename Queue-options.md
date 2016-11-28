@@ -14,12 +14,12 @@ If the task does not succeed in defined numbers of attempts, the task is marked 
 - [Tasks page - Managing the task queue](Tasks-page-Managing-the-task-queue)
 - [Events page](Events-page)
 - [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
-- [Queue parameters (Magento to ContactLab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Queue parameters (Magento to Contactlab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
 - [Manage Queue](Manage-Queue)
 - [Queue parameters (Transactional emails)](Queue-parameters-Transactional-emails)
-- [XML Delivery Queue](XML-Delivery-Queue)
+- [XMLDelivery Queue](XML-Delivery-Queue)
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

@@ -40,11 +40,11 @@ User Guide: [Queue options](Queue-options)
 
 - [Configuration](Configuration)
 - [Cron configuration example (Setup)](Cron-configuration-example-setup)
-- [Cron configuration example (Magento to ContactLab Configuration)](Cron-configuration-example-Magento-to-ContactLab-Configuration)
+- [Cron configuration example (Magento to Contactlab Configuration)](Cron-configuration-example-Magento-to-ContactLab-Configuration)
 - [Cron information](Cron-Information)
 - [Configuration Check](Configuration-check)
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

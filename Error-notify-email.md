@@ -1,7 +1,7 @@
 # Error notification email
 
 ![Error notification email dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Error_Note_Mail.png)  
-**The Error notification email dialog on the ContactLab Setup page**
+**The Error notification email dialog on the Contactlab Setup page**
 
 The **Error notification email** dialog allows you to send notification emails, which list failed tasks, to defined addresses. The failed tasks listed in the email are the ones that are accumulated between Cron jobs.
 
@@ -36,8 +36,8 @@ Select the appropriate template from the drop-down list.
 - [SOAP options](SOAP-options)
 - [Behavior](Behavior)
 - [Cron configuration example](Cron-configuration-example-setup)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -46,4 +46,4 @@ Select the appropriate template from the drop-down list.
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

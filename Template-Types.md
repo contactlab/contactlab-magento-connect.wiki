@@ -12,7 +12,7 @@ Template types enable you to:
   For example, several Wishlist template type versions can be created, each with different DND settings. See [Do-not-disturb policies](Do-not-disturb-policies) for more details.
 - Create your own custom template types as required
 
-You can view and edit template types, and create new ones, by selecting **Newsletter** > **ContactLab** > **Template Types** in the **Magento Admin Panel** main menu.
+You can view and edit template types, and create new ones, by selecting **Newsletter** > **Contactlab** > **Template Types** in the **Magento Admin Panel** main menu.
 
 ![Template types page](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Template_Types.png)  
 **The Template Types page**
@@ -68,8 +68,8 @@ Click the **Add New** button to open the **New Template Type** page.  See [Addin
 - [Product templates](Product-templates)
 - [Template text](Template-text)
 - [Available attributes](Available-attributes)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -78,4 +78,4 @@ Click the **Add New** button to open the **New Template Type** page.  See [Addin
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

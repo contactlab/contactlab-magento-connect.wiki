@@ -1,9 +1,9 @@
 # Behavior
 
 ![Behavior dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Setup_Behavior.png)  
-**The Behavior dialog on the ContactLab Setup page**
+**The Behavior dialog on the Contactlab Setup page**
 
-The **Behavior** dialog allows you to enable or disable two Magento operations that relate to standard  ContactLab procedures.
+The **Behavior** dialog allows you to enable or disable two Magento operations that relate to standard  Contactsend procedures.
 
 ## Available fields
 
@@ -30,8 +30,8 @@ If **Yes** is selected, an email address can be used to subscribe to more than o
 - [SOAP options](SOAP-options)
 - [Error notification email](Error-notify-email)
 - [Cron configuration example](Cron-configuration-example-setup)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -40,4 +40,4 @@ If **Yes** is selected, an email address can be used to subscribe to more than o
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

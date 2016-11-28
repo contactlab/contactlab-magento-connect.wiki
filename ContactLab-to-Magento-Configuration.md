@@ -1,6 +1,6 @@
-# ContactLab to Magento Configuration
+# Contactlab to Magento Configuration
 
-The **ContactLab to Magento Configuration** page is used to configure the parameters that control importing subscriber data from the ContactLab database to Magento. It is subdivided into the following dialogs:
+The **Contactlab to Magento Configuration** page is used to configure the parameters that control importing subscriber data from the Contactsend database to Magento. It is subdivided into the following dialogs:
 
 - [Setup](Setup-ContactLab-to-Magento-Configuration) 
 - [Manage queue](Manage-Queue)
@@ -13,7 +13,7 @@ The **ContactLab to Magento Configuration** page is used to configure the parame
 ## Related Pages:
 
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -22,4 +22,4 @@ The **ContactLab to Magento Configuration** page is used to configure the parame
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

@@ -1,5 +1,5 @@
 # User Guide
-Follow the links below for a detailed guide to installing, configuring, and using the ContactLab Connect Plug-in for Magento integration. The links are divided into two categories:
+Follow the links below for a detailed guide to installing, configuring, and using the Contactsend Connect plug-in for Magento integration. The links are divided into two categories:
 
 - Installation and configuration steps
 - Reference material, such as, for example:
@@ -19,8 +19,8 @@ Follow the links below for a detailed guide to installing, configuring, and usin
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Setup](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -39,5 +39,5 @@ Follow the links below for a detailed guide to installing, configuring, and usin
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)
 - [Copyright](Copyright)

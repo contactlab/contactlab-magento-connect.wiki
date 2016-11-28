@@ -1,17 +1,17 @@
-# XML Delivery parameters
+# XMLDelivery parameters
 
-![XML Delivery parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Params.png)  
-**The XML Delivery parameters dialog on the Recurring Email page**
+![XMLDelivery parameters dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Params.png)  
+**The XMLDelivery parameters dialog on the Recurring Email page**
 
-The **XML Delivery parameters** dialog allows you to configure the ContactLab **XML Delivery** authentication parameters.
+The **XMLDelivery parameters** dialog allows you to configure the Contactsend **XMLDelivery** authentication parameters.
 
 ## Available fields
 
 ### API Authentication UID
-Provided to you when you set-up ContactLab.
+Provided to you when you set-up Contactsend.
 
 ### API Authentication key
-Provided to you when you set-up ContactLab.
+Provided to you when you set-up Contactsend.
 
 ### Remote path for export
 The default setting is **incoming/xmid**.
@@ -20,10 +20,10 @@ The default setting is **incoming/xmid**.
 Select either **Automatic** or **Manual**.
 
 ### Email group ID
-Provided to you when you set-up ContactLab.
+Provided to you when you set-up Contactsend.
 
 ***Next page:***  
-[XML Delivery queue](XML-Delivery-Queue)
+[XMLDelivery queue](XML-Delivery-Queue)
 
 ----------
 
@@ -32,10 +32,10 @@ Provided to you when you set-up ContactLab.
 - [Recurring Email](Recurring-Email)
 - [Templates configuration](Template-configuration)
 - [Generic email campaign](Generic-email-campaign)
-- [XML Delivery queue](XML-Delivery-Queue)
+- [XMLDelivery queue](XML-Delivery-Queue)
 - [Setup](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
 - [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
@@ -43,4 +43,4 @@ Provided to you when you set-up ContactLab.
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

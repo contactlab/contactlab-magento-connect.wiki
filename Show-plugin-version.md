@@ -3,10 +3,10 @@
 ![Installed version panel](https://github.com/contactlab/contactlab-magento-connect/wiki/image/Installed_Version_Panel.png)  
 **The Installed version panel** 
 
-You can view the version number of each enabled **ContactLab Connect Plug-in** module. Go to **Newsletter** > **ContactLab** > **Tasks** and locate the **Installed version** panel, positioned towards the bottom of the page.
+You can view the version number of each enabled **Contactsend Connect Plug-in** module. Go to **Newsletter** > **Contactlab** > **Tasks** and locate the **Installed version** panel, positioned towards the bottom of the page.
 
 ***Next page:***  
-[ContactLab Connect Plug-in for Magento Integration](Home)
+[Contactsend Connect plug-in for Magento integration](Home)
 
 ----------
 
@@ -19,4 +19,4 @@ You can view the version number of each enabled **ContactLab Connect Plug-in** m
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

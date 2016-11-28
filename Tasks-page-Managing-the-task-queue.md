@@ -1,5 +1,5 @@
 # Tasks page - Managing the task queue
-You can view  and manage the task queue by selecting **Newsletter** > **ContactLab** > **Tasks** in the **Magento Admin Panel** main menu.
+You can view  and manage the task queue by selecting **Newsletter** > **Contactlab** > **Tasks** in the **Magento Admin Panel** main menu.
 
 ## Task queue operations
 
@@ -66,13 +66,13 @@ If you click a task row, the **Events** page displays. This includes the details
 - [Tasks page - Manually queuing tasks](Tasks-page-Manually-queuing-tasks)
 - [Events page](Events-page)
 - [Task management](Task-management)
-- [Queue parameters (Magento to ContactLab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Queue parameters (Magento to Contactlab Configuration)](Queue-parameters-Magento-to-ContactLab-Configuration)
 - [Manage Queue](Manage-Queue)
 - [Queue parameters (Transactional emails)](Queue-parameters-Transactional-emails)
-- [XML Delivery Queue](XML-Delivery-Queue)
+- [XMLDelivery Queue](XML-Delivery-Queue)
 - [Queue options](Queue-options)
 
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

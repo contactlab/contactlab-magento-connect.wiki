@@ -1,14 +1,14 @@
 # Setup
 
 ![Setup dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/MtoC_Setup.png)  
-**The Setup dialog on the Magento to ContactLab Configuration page**
+**The Setup dialog on the Magento to Contactlab Configuration page**
 
-The **Setup** dialog allows you to enable the **ContactLab Subscribers** module, and complete the basic Magento to ContactLab configuration tasks.
+The **Setup** dialog allows you to enable the **Contactsend Subscribers** module, and complete the basic Magento to Contactsend configuration tasks.
 
 ## Available fields
 
 ### Enable
-If **Yes** is selected, the **ContactLab Subscribers** module is enabled.
+If **Yes** is selected, the **Contactsend Subscribers** module is enabled.
 
 ### Export filename
 You must set the file name for newsletter subscriber export operations.  
@@ -55,25 +55,25 @@ Checks the consistency of the UK table after every export. If the UK table is in
 Checking the UK table may slow down the export process.
 
 ### Enable import execution after export
-If **Yes** is selected, a SOAP call is configured to instruct the ContactLab platform to start the import process, once the export process is complete and the file has been copied to the destination server.
+If **Yes** is selected, a SOAP call is configured to instruct Contactsend to start the import process, once the export process is complete and the file has been copied to the destination server.
 
 ### Subscribed flag name
-This is the __cls*N* flag name of the Contact table in the ContactLab database. By default, it is set to **__cls1**, but it can be changed if required.
+This is the __cls*N* flag name of the Contact table in the Contactsend database. By default, it is set to **__cls1**, but it can be changed if required.
 
 ### Remote path for export
 The default setting is **incoming/updater**.
 
 ### DataUpdater configuration ID
-Provided to you when you set-up ContactLab (*ID DataUpdater*).
+Provided to you when you set-up Contactsend (*ID DataUpdater*).
 
 ### Source identifier
-Provided to you when you set-up ContactLab (*ID DB*).
+Provided to you when you set-up Contactsend (*ID DB*).
 
 ### WebFormCode
-Provided to you when you set-up ContactLab.
+Provided to you when you set-up Contactsend.
 
 ### Memory limit
-Defined by the PHP environment (the *php.ini* or *.htaccess* file). However, this setting is often too low to allow some of the more complex Magento to ContactLab processes to be completed.
+Defined by the PHP environment (the *php.ini* or *.htaccess* file). However, this setting is often too low to allow some of the more complex Magento to Contactlab processes to be completed.
 
 Your system administrator can set a memory limit value in this field, which overrides the system default.  
   
@@ -87,14 +87,14 @@ Specify the number of bytes (for example, 1048576 = 1 megabyte), or use a shorth
 
 ## Related Pages:
 
-- [Magento to ContactLab Configuration](Magento to ContactLab Configuration)
+- [Magento to Contactlab Configuration](Magento to ContactLab Configuration)
 - [Custom fields](Custom-fields)
 - [Aggregated fields (Statistics)](Aggregated-fields-Statistics)
 - [Email template for custom subscriber fields edit](EmailTemplateCustomSubscriber)
-- [Queue parameters](Queue-parameters-Magento-to-ContactLab-Configuration)
+- [Queue parameters](Queue-parameters-Magento-to-Contactlab-Configuration)
 - [Newsletter custom block](NewsletterCustomBlock)
 - [Cron configuration example](Cron-configuration-example-Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Setup (plug in)](Setup-plug-in)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
@@ -104,4 +104,4 @@ Specify the number of bytes (for example, 1048576 = 1 megabyte), or use a shorth
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

@@ -1,9 +1,9 @@
-# XML Delivery queue
+# XMLDelivery queue
 
-![XML Delivery queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Queue.png)  
-**The XML Delivery queue dialog on the Recurring Email page**
+![XMLDelivery queue dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/RecurrMail_XML_Deliv_Queue.png)  
+**The XMLDelivery queue dialog on the Recurring Email page**
 
-The **XML Delivery queue** dialog allows you to define the queue settings for **XML Delivery**, if the process fails. All intervals are in minutes.
+The **XMLDelivery queue** dialog allows you to define the queue settings for **XMLDelivery**, if the process fails. All intervals are in minutes.
 
 See [Queue options](Queue-options) for more details.
 
@@ -31,10 +31,10 @@ Enter the number of check attempts.
 - [Recurring Email](Recurring-Email)
 - [Templates configuration](Template-configuration)
 - [Generic email campaign](Generic-email-campaign)
-- [XML Delivery parameters](XML-Delivery-parameters)
+- [XMLDelivery parameters](XML-Delivery-parameters)
 - [Setup](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
 - [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
@@ -42,4 +42,4 @@ Enter the number of check attempts.
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

@@ -1,6 +1,6 @@
-# Magento to ContactLab Configuration
+# Magento to Contactlab Configuration
 
-The **Magento to ContactLab Configuration** page is used to configure Magento to ContactLab integration. It is subdivided into the following dialogs:
+The **Magento to Contactlab Configuration** page is used to configure Magento to Contactlab integration. It is subdivided into the following dialogs:
 
 - [Setup](Setup-Magento-to-ContactLab-Configuration)
 - [Custom fields](Custom-fields)
@@ -18,7 +18,7 @@ The **Magento to ContactLab Configuration** page is used to configure Magento to
 ## Related Pages:
 
 - [Setup (plug in)](Setup-plug-in)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -27,4 +27,4 @@ The **Magento to ContactLab Configuration** page is used to configure Magento to
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

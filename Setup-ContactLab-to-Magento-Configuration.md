@@ -1,9 +1,9 @@
 # Setup
 
 ![Setup dialog](https://github.com/contactlab/contactlab-magento-connect/wiki/image/CtoM_Setup.png)  
-**The Setup dialog on the ContactLab to Magento Configuration page**
+**The Setup dialog on the Contactlab to Magento Configuration page**
 
-The **Setup** dialog allows you to enable the import of subscribers from ContactLab to Magento and define the appropriate parameters.
+The **Setup** dialog allows you to enable the import of subscribers from Contactsend to Magento and define the appropriate parameters.
 
 ## Available fields
 
@@ -19,7 +19,7 @@ You can also include a user-formatted date (Ymd) in the file name. The date form
 The relative path that is used during import operations. The default setting is **incoming/exporter**.
 
 ### DataExporter configuration ID
-Provided to you when you set-up ContactLab (*ID DataExporter*).
+Provided to you when you set-up Contactsend (*ID DataExporter*).
 
 ***Next page:***  
 [Manage queue](Manage-Queue)
@@ -28,10 +28,10 @@ Provided to you when you set-up ContactLab (*ID DataExporter*).
 
 ## Related Pages:
 
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Manage queue](Manage-Queue)
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -40,4 +40,4 @@ Provided to you when you set-up ContactLab (*ID DataExporter*).
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

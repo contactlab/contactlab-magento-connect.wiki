@@ -12,7 +12,7 @@ The **Transactional email configuration** dialog allows you to:
 ## Available fields
 
 ### Enable
-If **Yes** is selected, the **ContactLab Transactional Email** module is enabled.
+If **Yes** is selected, the **Contactsend Transactional Email** module is enabled.
 
 ### SMTP Server
 Enter the SMTP server host name or IP address.
@@ -30,8 +30,8 @@ If **Yes** is selected, transactional emails are sent as soon as the relevant ta
 - [Transactional emails](Transactional-emails)
 - [Queue parameters](Queue-parameters-Transactional-emails)
 - [Setup](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
 - [Recurring Email – Wishlist Reminder](Recurring-Email-Wishlist-Remind)
@@ -39,4 +39,4 @@ If **Yes** is selected, transactional emails are sent as soon as the relevant ta
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)

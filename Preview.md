@@ -1,6 +1,6 @@
 # Preview
 
-The last column of the table on the **Newsletter Templates** page includes a drop-down list in each row, which contains a **Preview** option. If this is selected for templates that use **XML Delivery**, the email addresses that are defined under **Recurring Email** > **Templates configuration** > **Test recipient** are used. The products shown in the mail will be those selected by the test recipients.
+The last column of the table on the **Newsletter Templates** page includes a drop-down list in each row, which contains a **Preview** option. If this is selected for templates that use **XMLDelivery**, the email addresses that are defined under **Recurring Email** > **Templates configuration** > **Test recipient** are used. The products shown in the mail will be those selected by the test recipients.
 
 ***Next page:***  
 [Available attributes](Available-attributes)
@@ -18,8 +18,8 @@ The last column of the table on the **Newsletter Templates** page includes a dro
 - [Available attributes](Available-attributes)
 - [Debug extraction queries](Debug-extraction-queries)
 - [Setup (plug in)](Setup-plug-in)
-- [Magento to ContactLab Configuration](Magento-to-ContactLab-Configuration)
-- [ContactLab to Magento Configuration](ContactLab-to-Magento-Configuration)
+- [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)
+- [Contactlab to Magento Configuration](ContactLab-to-Magento-Configuration)
 - [Transactional emails](Transactional-emails)
 - [Recurring Email](Recurring-Email)
 - [Recurring Email – Abandoned Cart](Recurring-Email-Abandoned-Cart)
@@ -28,4 +28,4 @@ The last column of the table on the **Newsletter Templates** page includes a dro
 ### Other links:
 - [Quick Start Guide](Quick-Start-Guide)
 - [User Guide](User-Guide)
-- [ContactLab Connect Plug-in for Magento Integration](Home)
+- [Contactsend Connect plug-in for Magento integration](Home)
