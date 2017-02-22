@@ -19,6 +19,9 @@
 <p class="chapter-ref" id="Installation-chapter-ref"></p>
 {{Installation.md}}
     
+<p class="chapter-ref" id="Upgrading-the-plug-in-chapter-ref"></p>
+{{Upgrading.md}}
+    
 <p class="chapter-ref" id="Configuration-chapter-ref"></p>
 {{Configuration.md}}
     

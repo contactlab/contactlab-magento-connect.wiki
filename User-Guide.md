@@ -1,5 +1,5 @@
 # User Guide
-Follow the links below for a detailed guide to installing, configuring, and using the Contactsend Connect plug-in for Magento integration. The links are divided into two categories:
+Follow the links below for a detailed guide to installing, upgrading, configuring and using the Contactsend Connect plug-in for Magento integration. The links are divided into two categories:
 
 - Installation and configuration steps
 - Reference material, such as, for example:
@@ -17,6 +17,7 @@ Follow the links below for a detailed guide to installing, configuring, and usin
 - [System requirements](System-requirements)
 - [Before you start](Before-you-start)
 - [Installation](Installation)
+- [Upgrading the plug-in](Upgrading)
 - [Configuration](Configuration)
 - [Setup](Setup-plug-in)
 - [Magento to Contactlab Configuration](Magento-to-ContactLab-Configuration)

@@ -49,6 +49,7 @@ Click the appropriate link to go to the **Quick Start Guide** or the **User Guid
 - [System requirements](System-requirements)
 - [Before you start](Before-you-start)
 - [Installation](Installation)
+- [Upgrading the plug-in](Upgrading)
 - [Configuration](Configuration)
 - [Setup](Setup-plug-in) 
     - [General](General)

@@ -1,6 +1,6 @@
-Documentation version: 2.0
+Documentation version: 2.1
 
-Copyright © 2016 Contactlab S.p.A. All rights reserved.  
+Copyright © 2017 Contactlab S.p.A. All rights reserved.  
 
 While every effort has been made to ensure that the information contained in this document is true and correct, the products, specifications and services described here, together with the document content in general, are subject to continuous improvement. Contactlab S.p.A. reserves the right to make such changes as it sees fit, without prior notice, and cannot accept liability for any loss or damage, of any nature whatsoever, arising or resulting from the use of the information or particulars contained here.  
 Contactlab S.p.A. does not warrant that the material contained in this document is free of errors. Any errors found in this document should be reported to Contactlab S.p.A. in writing.  

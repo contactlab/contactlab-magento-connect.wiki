@@ -14,7 +14,7 @@ Once installed, the **Magento Admin** panel includes:
 
 ***Next page:***  
 Quick Start Guide: [The first export](The-first-export)  
-User Guide: [Configuration](Configuration)
+User Guide: [Upgrading the plug-in](Upgrading)
 
 ----------
 
@@ -22,6 +22,7 @@ User Guide: [Configuration](Configuration)
 
 - [System requirements](System-requirements)
 - [Before you start](Before-you-start)
+- [Upgrading the plug-in](Upgrading)
 - [Configuration](Configuration)
 - [The first export](The-first-export)
 - [Cron configuration](Cron-configuration)
